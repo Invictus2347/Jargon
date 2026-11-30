@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-composition-ipc"
+description = "Enables the composition_ipc command without any pre-configured scope."
+commands.allow = ["composition_ipc"]
+
+[[permission]]
+identifier = "deny-composition-ipc"
+description = "Denies the composition_ipc command without any pre-configured scope."
+commands.deny = ["composition_ipc"]

@@ -1,0 +1,448 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ScreenshotView",
+  "type": "object",
+  "required": [
+    "consent_granted",
+    "notice",
+    "requested",
+    "snapshot"
+  ],
+  "properties": {
+    "consent_granted": {
+      "type": "boolean"
+    },
+    "grant_proposal": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ImageGrant"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notice": {
+      "type": "string"
+    },
+    "preview": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ImagePreview"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reply_stance": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ReplyStance"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "requested": {
+      "type": "boolean"
+    },
+    "snapshot": {
+      "$ref": "#/definitions/DictationSnapshot"
+    }
+  },
+  "definitions": {
+    "DictationFault": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationPhase": {
+      "type": "string",
+      "enum": [
+        "idle",
+        "requesting_permission",
+        "loading_model",
+        "arming",
+        "recording",
+        "transcribing",
+        "ready",
+        "cancelled",
+        "failed"
+      ]
+    },
+    "DictationSnapshot": {
+      "type": "object",
+      "required": [
+        "event_sequence",
+        "generation",
+        "monotonic_time_ms",
+        "phase",
+        "retry_available",
+        "schema_version"
+      ],
+      "properties": {
+        "draft": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationFault"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "mapping_summary": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/MappingSummary"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mode_entry": {
+          "description": "Native entry receipt for this session; absent for ordinary selected-mode starts.",
+          "default": null,
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ModeEntry"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "monotonic_time_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/DictationPhase"
+        },
+        "retry_available": {
+          "type": "boolean"
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationSource": {
+      "type": "string",
+      "enum": [
+        "captured_speech",
+        "selected_code_phrase",
+        "restored_history",
+        "selection"
+      ]
+    },
+    "ImageGrant": {
+      "type": "object",
+      "required": [
+        "binding",
+        "consent_revision",
+        "generation",
+        "image_id",
+        "permission_revision",
+        "profile_id",
+        "profile_revision"
+      ],
+      "properties": {
+        "binding": {
+          "$ref": "#/definitions/ModelBinding"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "image_id": {
+          "type": "string"
+        },
+        "permission_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "profile_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "ImagePreview": {
+      "type": "object",
+      "required": [
+        "byte_count",
+        "crop_points",
+        "height",
+        "image_id",
+        "mime",
+        "pixels_per_point_x",
+        "pixels_per_point_y",
+        "preview_confirmed",
+        "remaining_ms",
+        "session",
+        "source_app",
+        "width"
+      ],
+      "properties": {
+        "byte_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "crop_points": {
+          "$ref": "#/definitions/Rect"
+        },
+        "height": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "image_id": {
+          "type": "string"
+        },
+        "mime": {
+          "type": "string"
+        },
+        "pixels_per_point_x": {
+          "type": "number",
+          "format": "double"
+        },
+        "pixels_per_point_y": {
+          "type": "number",
+          "format": "double"
+        },
+        "preview_confirmed": {
+          "type": "boolean"
+        },
+        "remaining_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "source_app": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      }
+    },
+    "MappingSummary": {
+      "type": "object",
+      "required": [
+        "applied_count",
+        "requires_review",
+        "version_ids"
+      ],
+      "properties": {
+        "applied_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "notice": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requires_review": {
+          "type": "boolean"
+        },
+        "version_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModeEntry": {
+      "type": "string",
+      "enum": [
+        "plain",
+        "prompt"
+      ]
+    },
+    "ModelBinding": {
+      "type": "object",
+      "required": [
+        "adapter_revision",
+        "connection_id",
+        "model_id",
+        "origin",
+        "route_revision"
+      ],
+      "properties": {
+        "adapter_revision": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": "string"
+        },
+        "route_revision": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Rect": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ReplyStance": {
+      "type": "string",
+      "enum": [
+        "unspecified",
+        "accept",
+        "decline",
+        "noncommittal",
+        "custom"
+      ]
+    }
+  }
+}

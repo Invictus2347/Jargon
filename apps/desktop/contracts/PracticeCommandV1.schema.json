@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PracticeCommandV1",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "practice_consent"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "begin"
+          ]
+        },
+        "practice_consent": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "stop"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/SessionKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "cancel"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/SessionKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "dismiss"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get_session_snapshot"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "SessionKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

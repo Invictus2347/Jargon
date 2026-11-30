@@ -1,0 +1,197 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ApiResponseV1",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "outcome",
+        "snapshot"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "accepted"
+          ]
+        },
+        "snapshot": {
+          "$ref": "#/definitions/SessionSnapshotV1"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "error",
+        "outcome"
+      ],
+      "properties": {
+        "error": {
+          "$ref": "#/definitions/ApiError"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "rejected"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "ApiError": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "$ref": "#/definitions/ErrorCode"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ErrorCode": {
+      "type": "string",
+      "enum": [
+        "malformed_command",
+        "oversized_command",
+        "consent_required",
+        "session_active",
+        "stale_session",
+        "invalid_transition",
+        "authority_unavailable"
+      ]
+    },
+    "OriginalSource": {
+      "type": "string",
+      "enum": [
+        "synthetic_practice"
+      ]
+    },
+    "OriginalV1": {
+      "type": "object",
+      "required": [
+        "fixture_id",
+        "source",
+        "text"
+      ],
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/definitions/OriginalSource"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "PracticePhase": {
+      "type": "string",
+      "enum": [
+        "idle",
+        "practising",
+        "processing",
+        "ready",
+        "cancelled"
+      ]
+    },
+    "SchemaVersion": {
+      "type": "string",
+      "enum": [
+        "1"
+      ]
+    },
+    "SessionKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SessionSnapshotV1": {
+      "type": "object",
+      "required": [
+        "event_sequence",
+        "generation",
+        "monotonic_time_ms",
+        "phase",
+        "schema_version",
+        "scope"
+      ],
+      "properties": {
+        "event_sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "monotonic_time_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "original": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/OriginalV1"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/PracticePhase"
+        },
+        "schema_version": {
+          "$ref": "#/definitions/SchemaVersion"
+        },
+        "scope": {
+          "$ref": "#/definitions/OriginalSource"
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SessionKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,161 @@
+/* The three-modes list. Colours are the recording pill's bar colours. */
+.mode-summary,
+.mode-pill-note {
+  --mode-dictation: var(--pill-dictate, #ffffff);
+  --mode-prompt: var(--pill-prompt, #0a84ff);
+  --mode-command: var(--pill-command, #ff9f0a);
+  --mode-success: var(--pill-success, #30d158);
+}
+.mode-summary {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.mode-item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  min-height: var(--row-min-h);
+}
+.mode-item + .mode-item {
+  border-top: 0.5px solid var(--separator);
+}
+.mode-dot {
+  width: 10px;
+  height: 10px;
+  margin-top: 5px;
+  border-radius: var(--r-full);
+  background: var(--mode-dictation);
+  /* The white Dictation dot is invisible on a light surface without a real
+     edge: a solid ring in text colour, not the faint hairline. */
+  box-shadow: inset 0 0 0 1.5px var(--text-secondary);
+  flex: none;
+}
+@media (prefers-color-scheme: dark) {
+  /* White on a dark surface already reads; keep only a soft edge. */
+  .mode-dot {
+    box-shadow: 0 0 0 1px var(--border-strong);
+  }
+}
+.mode-dot[data-mode="prompt"] {
+  background: var(--mode-prompt);
+  box-shadow: none;
+}
+.mode-dot[data-mode="command"] {
+  background: var(--mode-command);
+  box-shadow: none;
+}
+.mode-dot[data-mode="success"] {
+  background: var(--mode-success);
+  box-shadow: none;
+  margin-top: 0;
+}
+.mode-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.mode-text strong {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+.mode-blurb {
+  font-size: var(--fs-footnote);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+}
+.mode-needs {
+  font-size: var(--fs-footnote);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+}
+.mode-setup {
+  justify-self: start;
+  margin-top: var(--sp-1);
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: none;
+  font: inherit;
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.mode-setup:hover {
+  color: var(--text-secondary);
+}
+.mode-key {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--control-h);
+}
+.mode-unset {
+  font-size: var(--fs-footnote);
+  color: var(--text-tertiary);
+}
+.mode-pill-note {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin: var(--sp-2) 0 var(--sp-3);
+  padding: 0 var(--sp-1);
+  font-size: var(--fs-footnote);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+}
+.mode-pill-note .mode-dot {
+  background: var(--mode-success);
+}
+[data-variant="firstrun"] + .mode-pill-note {
+  justify-content: center;
+}
+
+/* First run: the same list, floating on the page instead of in a card. */
+.mode-summary[data-variant="firstrun"] {
+  width: min(520px, 100%);
+  margin: var(--sp-5) auto 0;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-1);
+}
+.mode-summary[data-variant="firstrun"] .mode-text strong {
+  font-size: var(--fs-title3);
+}
+.mode-summary[data-variant="firstrun"] .mode-blurb {
+  font-size: var(--fs-body);
+}
+.mode-summary[data-variant="firstrun"] .keycap {
+  min-width: 26px;
+  height: 26px;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}
+/* Settings: the recorders sit in one column. Prompt and Command carry a clear
+   button; Dictation cannot be cleared, so it reserves the same space and the
+   three fields line up. */
+.mode-summary.group .mode-item[data-mode="dictation"] .mode-key {
+  padding-right: calc(var(--control-h) + var(--sp-1));
+}
+@media (max-width: 480px) {
+  .mode-item {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .mode-key {
+    grid-column: 2;
+  }
+}
+/* Not registered with macOS: said on the row itself, in the caution colour. */
+.mode-warning {
+  font-size: var(--fs-footnote);
+  line-height: var(--lh-body);
+  color: var(--caution);
+}

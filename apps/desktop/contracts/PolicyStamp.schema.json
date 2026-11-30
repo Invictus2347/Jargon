@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PolicyStamp",
+  "type": "object",
+  "required": [
+    "built_in_policy_version",
+    "consent_revision",
+    "perspective_policy_version",
+    "workspace_policy_digest"
+  ],
+  "properties": {
+    "built_in_policy_version": {
+      "type": "string"
+    },
+    "consent_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "perspective_policy_version": {
+      "type": "string"
+    },
+    "workspace_policy_digest": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

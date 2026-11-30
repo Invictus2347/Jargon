@@ -1,0 +1,293 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvocationHostView",
+  "type": "object",
+  "required": [
+    "executable_selected",
+    "invocation",
+    "notice",
+    "session"
+  ],
+  "properties": {
+    "executable_selected": {
+      "type": "boolean"
+    },
+    "invocation": {
+      "$ref": "#/definitions/InvocationView"
+    },
+    "notice": {
+      "type": "string"
+    },
+    "profile_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    },
+    "skill_review": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/InvocationSkillReview"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "InvocationApproval": {
+      "type": "object",
+      "required": [
+        "can_approve",
+        "command",
+        "cwd",
+        "reason",
+        "request_id",
+        "thread_id",
+        "turn_id"
+      ],
+      "properties": {
+        "can_approve": {
+          "type": "boolean"
+        },
+        "command": {
+          "type": "string"
+        },
+        "cwd": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "thread_id": {
+          "type": "string"
+        },
+        "turn_id": {
+          "type": "string"
+        }
+      }
+    },
+    "InvocationError": {
+      "type": "string",
+      "enum": [
+        "invalid_plan",
+        "stale_authority",
+        "already_consumed",
+        "unavailable",
+        "account_changed",
+        "capability_changed",
+        "policy_changed",
+        "transport",
+        "protocol",
+        "deadline",
+        "approval_denied",
+        "cancelled"
+      ]
+    },
+    "InvocationPhase": {
+      "type": "string",
+      "enum": [
+        "prepared",
+        "checking",
+        "submitted",
+        "awaiting_approval",
+        "completed",
+        "failed",
+        "cancelled_before_dispatch",
+        "cancelled",
+        "outcome_unknown"
+      ]
+    },
+    "InvocationReceipt": {
+      "type": "object",
+      "required": [
+        "notice",
+        "operation_id",
+        "phase",
+        "plan_id"
+      ],
+      "properties": {
+        "approval": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/InvocationApproval"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/InvocationError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notice": {
+          "type": "string"
+        },
+        "operation_id": {
+          "type": "string"
+        },
+        "output": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/InvocationPhase"
+        },
+        "plan_id": {
+          "type": "string"
+        },
+        "thread_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "turn_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "InvocationReview": {
+      "type": "object",
+      "required": [
+        "account",
+        "expires_in_ms",
+        "plan_id",
+        "project",
+        "request",
+        "scope",
+        "session",
+        "skill_name"
+      ],
+      "properties": {
+        "account": {
+          "type": "string"
+        },
+        "expires_in_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "plan_id": {
+          "type": "string"
+        },
+        "project": {
+          "type": "string"
+        },
+        "request": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "skill_name": {
+          "type": "string"
+        }
+      }
+    },
+    "InvocationSkillReview": {
+      "type": "object",
+      "required": [
+        "body",
+        "expires_in_ms",
+        "id",
+        "model",
+        "name",
+        "source"
+      ],
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "expires_in_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "InvocationView": {
+      "type": "object",
+      "properties": {
+        "receipt": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/InvocationReceipt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "review": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/InvocationReview"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

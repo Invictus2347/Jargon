@@ -1,0 +1,457 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CompositionCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "connection"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "consent",
+        "kind",
+        "model",
+        "origin",
+        "output_tokens"
+      ],
+      "properties": {
+        "consent": {
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "connect"
+          ]
+        },
+        "model": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        },
+        "output_tokens": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "protocol": {
+          "$ref": "#/definitions/LocalProtocol"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "description": "Asks loopback model servers which models they offer. With no origin it tries the default Ollama and LM Studio addresses; only on explicit request.",
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "discover_local"
+          ]
+        },
+        "origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "description": "Starts an installed Ollama (`ollama serve`) or LM Studio (`lms server start`). Sent only from the button the user clicks; nothing starts one on its own.",
+      "type": "object",
+      "required": [
+        "kind",
+        "runtime"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "start_local_runtime"
+          ]
+        },
+        "runtime": {
+          "$ref": "#/definitions/LocalRuntimeId"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "description": "One minimal real request to the connected local model, timed.",
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "test_local"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "disconnect"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "options",
+        "rewrite_expanded_prompt",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "compose"
+          ]
+        },
+        "options": {
+          "$ref": "#/definitions/ComposeOptions"
+        },
+        "rewrite_expanded_prompt": {
+          "type": "boolean"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "preview_id",
+        "session"
+      ],
+      "properties": {
+        "always_send": {
+          "description": "Opt in to sending this provider's hotkey rewrites without asking.",
+          "default": false,
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "send"
+          ]
+        },
+        "preview_id": {
+          "type": "string"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "retry"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "cancel"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "acknowledged",
+        "attempt_id",
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "acknowledged": {
+          "type": "boolean"
+        },
+        "attempt_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "use_result"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "acknowledged",
+        "attempt_id",
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "acknowledged": {
+          "type": "boolean"
+        },
+        "attempt_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "copy_result"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "keep_original"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "choice_id",
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "choice_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "choose"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "ComposeOptions": {
+      "type": "object",
+      "required": [
+        "format",
+        "intent",
+        "length",
+        "locale",
+        "tone"
+      ],
+      "properties": {
+        "format": {
+          "$ref": "#/definitions/Format"
+        },
+        "intent": {
+          "$ref": "#/definitions/Intent"
+        },
+        "length": {
+          "$ref": "#/definitions/Length"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "tone": {
+          "$ref": "#/definitions/Tone"
+        },
+        "use_profile_style": {
+          "default": true,
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "LocalProtocol": {
+      "description": "Which API a user-run loopback model server speaks.",
+      "oneOf": [
+        {
+          "description": "llama.cpp's native server API.",
+          "type": "string",
+          "enum": [
+            "llama_cpp"
+          ]
+        },
+        {
+          "description": "OpenAI-compatible `/v1`: Ollama, LM Studio and similar.",
+          "type": "string",
+          "enum": [
+            "openai"
+          ]
+        }
+      ]
+    },
+    "LocalRuntimeId": {
+      "description": "A local model app Jargon can start for the user, only on their click.",
+      "type": "string",
+      "enum": [
+        "ollama",
+        "lm_studio"
+      ]
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    }
+  }
+}

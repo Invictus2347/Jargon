@@ -1,0 +1,8 @@
+{
+  "corpus_sha256": "88348150f34679e8192d3824fbca675c62f87dd12943d29a61f84f2fea663b33",
+  "generator_sha256": "9534191946f586706ffbc6d6b60c3ff7f6201fa77592a3b3b7141a72804557b6",
+  "cases": 80,
+  "families": 16,
+  "heldout_cases": 20,
+  "heldout_families": 4
+}

@@ -1,0 +1,9 @@
+[[permission]]
+identifier = "allow-practice-ipc"
+description = "Closed, bounded synthetic Practice envelope; no device, provider, or file operations."
+commands.allow = ["practice_ipc", "dry_run_available", "dry_run_compile"]
+
+[[permission]]
+identifier = "allow-dictation-ipc"
+description = "Native dictation, model management and device discovery; archive access only through the native picker."
+commands.allow = ["dictation_ipc", "input_devices", "speech_ipc", "setup_permission_status", "setup_request_permission", "setup_relaunch", "settings_ipc", "library_ipc", "phrase_ipc", "insertion_ipc", "composition_ipc", "model_availability_ipc", "preparation_ipc", "diagnostics_ipc", "reply_ipc", "screenshot_ipc", "ocr_ipc", "invocation_ipc", "update_recovery_ipc", "router_ipc", "window_ipc", "direct_ipc", "anthropic_ipc", "chatgpt_ipc", "local_cli_ipc", "history_ipc", "bundled_ipc", "recognition_ipc", "selection_ipc", "profile_ipc", "capability_registry_ipc", "portability_ipc", "shell_status", "shortcut_capture", "dictation_insert_result"]

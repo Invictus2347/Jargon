@@ -1,0 +1,242 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OutputView",
+  "type": "object",
+  "required": [
+    "can_insert",
+    "output_revision",
+    "permission_granted",
+    "reason_message",
+    "session"
+  ],
+  "properties": {
+    "can_insert": {
+      "type": "boolean"
+    },
+    "destination": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/DestinationSummary"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "output_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "permission_granted": {
+      "type": "boolean"
+    },
+    "reason_message": {
+      "type": "string"
+    },
+    "receipt": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/InsertionReceipt"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "selection_preview": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/SelectionPreview"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    }
+  },
+  "definitions": {
+    "AdapterId": {
+      "type": "string",
+      "enum": [
+        "text_edit_plain_text",
+        "synthetic_native_field",
+        "unsupported"
+      ]
+    },
+    "DestinationSummary": {
+      "type": "object",
+      "required": [
+        "adapter",
+        "display_name",
+        "qualified",
+        "reason",
+        "selection_replacement_required"
+      ],
+      "properties": {
+        "adapter": {
+          "$ref": "#/definitions/AdapterId"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "qualified": {
+          "type": "boolean"
+        },
+        "reason": {
+          "$ref": "#/definitions/Reason"
+        },
+        "selection_replacement_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "InsertionReceipt": {
+      "type": "object",
+      "required": [
+        "adapter",
+        "clipboard_recovery_available",
+        "operation_id",
+        "original_recovery_available",
+        "outcome",
+        "reason",
+        "strategy",
+        "verification"
+      ],
+      "properties": {
+        "adapter": {
+          "$ref": "#/definitions/AdapterId"
+        },
+        "clipboard_recovery_available": {
+          "type": "boolean"
+        },
+        "clipboard_restored": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "operation_id": {
+          "type": "string"
+        },
+        "original_recovery_available": {
+          "type": "boolean"
+        },
+        "outcome": {
+          "$ref": "#/definitions/Outcome"
+        },
+        "reason": {
+          "$ref": "#/definitions/Reason"
+        },
+        "strategy": {
+          "$ref": "#/definitions/Strategy"
+        },
+        "verification": {
+          "$ref": "#/definitions/Verification"
+        }
+      }
+    },
+    "Outcome": {
+      "type": "string",
+      "enum": [
+        "verified_inserted",
+        "attempted_unverified",
+        "not_inserted"
+      ]
+    },
+    "Reason": {
+      "type": "string",
+      "enum": [
+        "none",
+        "permission_required",
+        "target_unavailable",
+        "unsupported_target",
+        "executable_target",
+        "secure_field",
+        "read_only",
+        "proof_incomplete",
+        "target_changed",
+        "process_exited",
+        "selection_requires_consent",
+        "adapter_unqualified",
+        "clipboard_unsupported",
+        "clipboard_changed",
+        "busy",
+        "cancelled_before_dispatch",
+        "authorization_rejected",
+        "already_dispatched",
+        "text_unsupported",
+        "dispatch_unconfirmed",
+        "readback_mismatch",
+        "recovery_unavailable",
+        "recovery_changed",
+        "expired",
+        "native_unavailable",
+        "activation_failed"
+      ]
+    },
+    "SelectionPreview": {
+      "type": "object",
+      "required": [
+        "selected_utf16_length",
+        "text",
+        "truncated"
+      ],
+      "properties": {
+        "selected_utf16_length": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        },
+        "text": {
+          "type": "string"
+        },
+        "truncated": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Strategy": {
+      "type": "string",
+      "enum": [
+        "direct_accessibility",
+        "clipboard_paste"
+      ]
+    },
+    "Verification": {
+      "type": "string",
+      "enum": [
+        "readback",
+        "user_confirmation",
+        "none"
+      ]
+    }
+  }
+}

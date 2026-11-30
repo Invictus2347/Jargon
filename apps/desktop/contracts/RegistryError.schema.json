@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RegistryError",
+  "type": "string",
+  "enum": [
+    "invalid",
+    "too_large",
+    "duplicate",
+    "foreign_scope",
+    "unsupported_metadata",
+    "unsafe_source",
+    "source_changed",
+    "cancelled",
+    "expired",
+    "conflict",
+    "storage",
+    "unavailable"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DictationReply",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "outcome",
+        "snapshot"
+      ],
+      "properties": {
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "accepted"
+          ]
+        },
+        "snapshot": {
+          "$ref": "#/definitions/DictationSnapshot"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "error",
+        "outcome"
+      ],
+      "properties": {
+        "error": {
+          "$ref": "#/definitions/DictationFault"
+        },
+        "outcome": {
+          "type": "string",
+          "enum": [
+            "rejected"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "DictationFault": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationPhase": {
+      "type": "string",
+      "enum": [
+        "idle",
+        "requesting_permission",
+        "loading_model",
+        "arming",
+        "recording",
+        "transcribing",
+        "ready",
+        "cancelled",
+        "failed"
+      ]
+    },
+    "DictationSnapshot": {
+      "type": "object",
+      "required": [
+        "event_sequence",
+        "generation",
+        "monotonic_time_ms",
+        "phase",
+        "retry_available",
+        "schema_version"
+      ],
+      "properties": {
+        "draft": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationFault"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "mapping_summary": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/MappingSummary"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mode_entry": {
+          "description": "Native entry receipt for this session; absent for ordinary selected-mode starts.",
+          "default": null,
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ModeEntry"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "monotonic_time_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/DictationPhase"
+        },
+        "retry_available": {
+          "type": "boolean"
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationSource": {
+      "type": "string",
+      "enum": [
+        "captured_speech",
+        "selected_code_phrase",
+        "restored_history",
+        "selection"
+      ]
+    },
+    "MappingSummary": {
+      "type": "object",
+      "required": [
+        "applied_count",
+        "requires_review",
+        "version_ids"
+      ],
+      "properties": {
+        "applied_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "notice": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requires_review": {
+          "type": "boolean"
+        },
+        "version_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModeEntry": {
+      "type": "string",
+      "enum": [
+        "plain",
+        "prompt"
+      ]
+    }
+  }
+}

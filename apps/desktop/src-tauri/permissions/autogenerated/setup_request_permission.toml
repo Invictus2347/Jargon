@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-setup-request-permission"
+description = "Enables the setup_request_permission command without any pre-configured scope."
+commands.allow = ["setup_request_permission"]
+
+[[permission]]
+identifier = "deny-setup-request-permission"
+description = "Denies the setup_request_permission command without any pre-configured scope."
+commands.deny = ["setup_request_permission"]

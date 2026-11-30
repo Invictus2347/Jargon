@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "FeatureAvailability",
+  "type": "object",
+  "required": [
+    "capture_allowed",
+    "capture_reasons",
+    "dispatch_allowed",
+    "dispatch_reasons",
+    "feature",
+    "repair_actions",
+    "state",
+    "warnings"
+  ],
+  "properties": {
+    "capture_allowed": {
+      "type": "boolean"
+    },
+    "capture_reasons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/BlockReason"
+      }
+    },
+    "dispatch_allowed": {
+      "type": "boolean"
+    },
+    "dispatch_reasons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/BlockReason"
+      }
+    },
+    "feature": {
+      "$ref": "#/definitions/ModelFeature"
+    },
+    "profile_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "profile_revision": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "repair_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "state": {
+      "$ref": "#/definitions/FeatureState"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "definitions": {
+    "BlockReason": {
+      "type": "string",
+      "enum": [
+        "no_model",
+        "text_input_unsupported",
+        "image_input_unsupported",
+        "adapter_unsupported",
+        "capability_unverified",
+        "profile_unqualified",
+        "disconnected",
+        "authentication_expired",
+        "model_unavailable",
+        "quota_exhausted",
+        "route_disallowed",
+        "permission_missing",
+        "source_scope_missing",
+        "text_consent_missing",
+        "image_consent_missing",
+        "preview_confirmation_missing",
+        "image_limits_unknown",
+        "probe_authorization_missing",
+        "capability_changed"
+      ]
+    },
+    "FeatureState": {
+      "type": "string",
+      "enum": [
+        "available",
+        "experimental",
+        "unavailable"
+      ]
+    },
+    "ModelFeature": {
+      "type": "string",
+      "enum": [
+        "dictation",
+        "exact_expansion",
+        "text_rewrite",
+        "selected_text_reply",
+        "screenshot_understanding",
+        "synthetic_image_probe"
+      ]
+    }
+  }
+}

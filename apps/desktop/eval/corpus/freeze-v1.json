@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "revision": "semantic-v1",
+  "corpus_sha256": "5ea882b7e848ef361c2a4ee79435c780875f846d57b866a73a63097fb737cff4",
+  "source_files": {
+    "seed-v1.json": "8fc041b34060417a537743d55b849d6b724412d2aa0ce893b823cf15215a3f7d",
+    "reply-v1.json": "77c231297a033481fa8d4a3d27c6a3b98ae7cd01dd6d3d5387eb5aa1e994b849",
+    "corpus/authored-v1.txt": "d49c6fffba249d5a6328b490d43998d499feef49e1e05a972a333934d3606e79"
+  },
+  "cases": 304,
+  "held_out_cases": 76,
+  "families": 40,
+  "held_out_families": 10,
+  "human_review": "UNKNOWN",
+  "audio_speakers": 0,
+  "audio_utterances": 0,
+  "pilot_tasks": 0
+}

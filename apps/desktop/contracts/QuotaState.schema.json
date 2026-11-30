@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QuotaState",
+  "type": "string",
+  "enum": [
+    "unknown",
+    "available",
+    "exhausted",
+    "not_applicable"
+  ]
+}

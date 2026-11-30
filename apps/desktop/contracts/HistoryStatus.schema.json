@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HistoryStatus",
+  "type": "object",
+  "required": [
+    "clock_rollback",
+    "count",
+    "effective_max_age_ms",
+    "enabled",
+    "generation",
+    "retention"
+  ],
+  "properties": {
+    "clock_rollback": {
+      "type": "boolean"
+    },
+    "count": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "effective_max_age_ms": {
+      "type": "integer",
+      "format": "uint64",
+      "maximum": 9007199254740991.0,
+      "minimum": 0.0
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "generation": {
+      "type": "integer",
+      "format": "uint64",
+      "maximum": 9007199254740991.0,
+      "minimum": 0.0
+    },
+    "retention": {
+      "$ref": "#/definitions/HistoryRetention"
+    }
+  },
+  "definitions": {
+    "HistoryRetention": {
+      "type": "string",
+      "enum": [
+        "one_day",
+        "seven_days",
+        "thirty_days"
+      ]
+    }
+  }
+}

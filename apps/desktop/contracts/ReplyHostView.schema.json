@@ -1,0 +1,423 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplyHostView",
+  "type": "object",
+  "required": [
+    "consent_granted",
+    "context",
+    "native_source_available",
+    "snapshot"
+  ],
+  "properties": {
+    "connection": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/SelectionConnection"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "consent_granted": {
+      "type": "boolean"
+    },
+    "context": {
+      "$ref": "#/definitions/ReplyView"
+    },
+    "native_source_available": {
+      "type": "boolean"
+    },
+    "snapshot": {
+      "$ref": "#/definitions/DictationSnapshot"
+    }
+  },
+  "definitions": {
+    "DictationFault": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationPhase": {
+      "type": "string",
+      "enum": [
+        "idle",
+        "requesting_permission",
+        "loading_model",
+        "arming",
+        "recording",
+        "transcribing",
+        "ready",
+        "cancelled",
+        "failed"
+      ]
+    },
+    "DictationSnapshot": {
+      "type": "object",
+      "required": [
+        "event_sequence",
+        "generation",
+        "monotonic_time_ms",
+        "phase",
+        "retry_available",
+        "schema_version"
+      ],
+      "properties": {
+        "draft": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationFault"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "event_sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "mapping_summary": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/MappingSummary"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mode_entry": {
+          "description": "Native entry receipt for this session; absent for ordinary selected-mode starts.",
+          "default": null,
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ModeEntry"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "model_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "monotonic_time_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/DictationPhase"
+        },
+        "retry_available": {
+          "type": "boolean"
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationSource"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "DictationSource": {
+      "type": "string",
+      "enum": [
+        "captured_speech",
+        "selected_code_phrase",
+        "restored_history",
+        "selection"
+      ]
+    },
+    "MappingSummary": {
+      "type": "object",
+      "required": [
+        "applied_count",
+        "requires_review",
+        "version_ids"
+      ],
+      "properties": {
+        "applied_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "notice": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "requires_review": {
+          "type": "boolean"
+        },
+        "version_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModeEntry": {
+      "type": "string",
+      "enum": [
+        "plain",
+        "prompt"
+      ]
+    },
+    "ReplyPhase": {
+      "type": "string",
+      "enum": [
+        "off",
+        "choose_source",
+        "choose_stance",
+        "ready",
+        "expired",
+        "unavailable"
+      ]
+    },
+    "ReplySourceKind": {
+      "type": "string",
+      "enum": [
+        "message",
+        "email",
+        "chat",
+        "document",
+        "unknown"
+      ]
+    },
+    "ReplySourceView": {
+      "type": "object",
+      "required": [
+        "age_ms",
+        "context_id",
+        "label",
+        "method",
+        "source_kind",
+        "text"
+      ],
+      "properties": {
+        "age_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "chosen_end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "chosen_start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "context_id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string"
+        },
+        "source_kind": {
+          "$ref": "#/definitions/ReplySourceKind"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "ReplyStance": {
+      "type": "string",
+      "enum": [
+        "unspecified",
+        "accept",
+        "decline",
+        "noncommittal",
+        "custom"
+      ]
+    },
+    "ReplyView": {
+      "type": "object",
+      "required": [
+        "copy_only",
+        "notice",
+        "phase",
+        "sequence",
+        "session",
+        "stance"
+      ],
+      "properties": {
+        "copy_only": {
+          "type": "boolean"
+        },
+        "custom_stance": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notice": {
+          "type": "string"
+        },
+        "phase": {
+          "$ref": "#/definitions/ReplyPhase"
+        },
+        "sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ReplySourceView"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stance": {
+          "$ref": "#/definitions/ReplyStance"
+        }
+      }
+    },
+    "SelectionConnection": {
+      "description": "Renderer may approve only the exact native-selected connection it was shown.",
+      "type": "object",
+      "required": [
+        "connection_nonce",
+        "consent_revision",
+        "model",
+        "model_revision",
+        "origin",
+        "profile_id",
+        "route",
+        "settings_revision"
+      ],
+      "properties": {
+        "connection_nonce": {
+          "type": "string"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "origin": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "settings_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

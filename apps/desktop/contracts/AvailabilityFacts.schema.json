@@ -1,0 +1,123 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AvailabilityFacts",
+  "type": "object",
+  "required": [
+    "accessibility_allowed",
+    "authentication",
+    "connection",
+    "consent_revision",
+    "experimental_text_requested",
+    "image_consent",
+    "local_preview_requested",
+    "microphone_allowed",
+    "permission_revision",
+    "policy_revision",
+    "preview_confirmed",
+    "quota",
+    "route_allowed",
+    "screen_recording_allowed",
+    "session_generation",
+    "source_scope_allowed",
+    "speech_installed",
+    "synthetic_probe_authorized",
+    "text_consent"
+  ],
+  "properties": {
+    "accessibility_allowed": {
+      "type": "boolean"
+    },
+    "authentication": {
+      "$ref": "#/definitions/AuthenticationMethod"
+    },
+    "connection": {
+      "$ref": "#/definitions/ConnectionState"
+    },
+    "consent_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "experimental_text_requested": {
+      "type": "boolean"
+    },
+    "image_consent": {
+      "type": "boolean"
+    },
+    "local_preview_requested": {
+      "type": "boolean"
+    },
+    "microphone_allowed": {
+      "type": "boolean"
+    },
+    "permission_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "policy_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "preview_confirmed": {
+      "type": "boolean"
+    },
+    "quota": {
+      "$ref": "#/definitions/QuotaState"
+    },
+    "route_allowed": {
+      "type": "boolean"
+    },
+    "screen_recording_allowed": {
+      "type": "boolean"
+    },
+    "session_generation": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "source_scope_allowed": {
+      "type": "boolean"
+    },
+    "speech_installed": {
+      "type": "boolean"
+    },
+    "synthetic_probe_authorized": {
+      "type": "boolean"
+    },
+    "text_consent": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "AuthenticationMethod": {
+      "type": "string",
+      "enum": [
+        "local",
+        "api_key",
+        "o_auth"
+      ]
+    },
+    "ConnectionState": {
+      "type": "string",
+      "enum": [
+        "disconnected",
+        "configured",
+        "connected",
+        "expired",
+        "unavailable"
+      ]
+    },
+    "QuotaState": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "available",
+        "exhausted",
+        "not_applicable"
+      ]
+    }
+  }
+}

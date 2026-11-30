@@ -1,0 +1,26 @@
+# app: com.google.Chrome
+# title: Intro call - sam.ortega@example.invalid - Gmail
+# target.index: 2/2
+# target.from_user: true
+# target.sender: me
+# basis: latest
+# rendered_contains: (you)
+# participant: Noor Haddad
+# participant_absent: me
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Noor Haddad"
+    AXStaticText .go "<noor.haddad@example.invalid>"
+    AXStaticText .g3 "Oct 15, 8:00 AM"
+    AXStaticText .g2 "to me"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Could you send over the deck before our call?"
+  AXGroup .adn
+    AXStaticText .gD "me"
+    AXStaticText .go "<sam.ortega@example.invalid>"
+    AXStaticText .g3 "Oct 15, 8:20 AM"
+    AXStaticText .g2 "to Noor"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Sending it over now."

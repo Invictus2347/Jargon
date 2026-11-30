@@ -1,0 +1,32 @@
+# app: com.google.Chrome
+# title: Vendor invoice - sam.ortega@example.invalid - Gmail
+# target.index: 2/3
+# target.sender: Hollis Grant
+# basis: focused
+# target.body_contains: invoice number
+# rendered_contains: [REPLY TARGET: the message the user has open]
+# excerpt_has: 3
+# excerpt_has: 1
+AXWebArea
+  AXHeading .hP "Vendor invoice"
+  AXGroup .adn
+    AXStaticText .gD "Tamsin Fry"
+    AXStaticText .go "<tamsin.fry@example.invalid>"
+    AXStaticText .g3 "Oct 9, 10:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Attaching the September invoice for review."
+  AXGroup .adn
+    AXStaticText .gD "Hollis Grant"
+    AXStaticText .go "<hollis.grant@example.invalid>"
+    AXStaticText .g3 "Oct 10, 8:45 AM"
+    AXGroup .a3s
+      AXGroup *
+        AXStaticText "Please confirm the invoice number before we pay."
+  AXGroup .adn
+    AXStaticText .gD "Tamsin Fry"
+    AXStaticText .go "<tamsin.fry@example.invalid>"
+    AXStaticText .g3 "Oct 11, 1:15 PM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Following up on the above."

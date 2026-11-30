@@ -1,0 +1,62 @@
+# app: com.google.Chrome
+# title: Q3 offsite logistics - sam.ortega@example.invalid - Gmail
+# url: https://mail.google.com/mail/u/0/#inbox/FMfcgzExample
+# target.index: 3/3
+# target.sender: Priya Nair
+# target.email: priya.nair@example.invalid
+# target.from_user: false
+# target.sent: Oct 14, 4:02 PM
+# target.body_contains: Thursday at 3
+# target.body_excludes: Original agenda
+# target.body_excludes: On Mon
+# basis: reply_box
+# user: sam.ortega@example.invalid
+# subject: Q3 offsite logistics
+# participant: Priya Nair
+# participant: Marcus Webb
+# rendered_contains: [REPLY TARGET: the message the user's reply box is under]
+# rendered_excludes: typed in the compose box
+AXWebArea
+  AXHeading .hP "Q3 offsite logistics"
+  AXGroup .adn
+    AXGroup .gs
+      AXLink
+        AXStaticText .gD "Marcus Webb"
+      AXStaticText .go "<marcus.webb@example.invalid>"
+      AXStaticText .g3 "Oct 12, 9:14 AM"
+      AXStaticText .g2 "to me, Priya"
+      AXGroup .a3s
+        AXGroup
+          AXStaticText "Hi Sam, Priya,"
+        AXGroup
+          AXStaticText "Original agenda attached. Can we lock the venue this week?"
+  AXGroup .adn
+    AXGroup .gs
+      AXStaticText .gD "me"
+      AXStaticText .go "<sam.ortega@example.invalid>"
+      AXStaticText .g3 "Oct 13, 11:30 AM"
+      AXStaticText .g2 "to Marcus, Priya"
+      AXGroup .a3s
+        AXGroup
+          AXStaticText "Looks fine to me. Priya, any conflicts?"
+  AXGroup .adn
+    AXGroup .gs
+      AXLink
+        AXStaticText .gD "Priya Nair"
+      AXStaticText .go "<priya.nair@example.invalid>"
+      AXStaticText .g3 "Oct 14, 4:02 PM"
+      AXStaticText .g2 "to me, Marcus"
+      AXGroup .a3s
+        AXGroup
+          AXStaticText "Hi Sam,"
+        AXGroup
+          AXStaticText "I can do Thursday at 3 for the walkthrough, but not Friday. Does that work for you?"
+        AXGroup .gmail_quote
+          AXGroup .gmail_attr
+            AXStaticText "On Mon, Oct 13, 2026 at 11:30 AM Sam Ortega <sam.ortega@example.invalid> wrote:"
+          AXGroup
+            AXStaticText "Looks fine to me. Priya, any conflicts?"
+          AXGroup
+            AXStaticText "Original agenda attached. Can we lock the venue this week?"
+  AXTextArea * "Message Body"
+    AXStaticText "typed in the compose box"

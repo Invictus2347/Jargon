@@ -1,0 +1,11 @@
+// Copy to Local.xcconfig (which git ignores). Needed only to run on a device; simulator builds work without it.
+
+// Your Apple developer team ID.
+DEVELOPMENT_TEAM = YOURTEAMID
+
+// The defaults are registered to the maintainer's Apple team and cannot be registered by anyone else. Set both to values
+// of your own, for example com.example.jargon and group.com.example.jargon. The app, keyboard, action and widgets
+// targets use <prefix>, <prefix>.keyboard, <prefix>.action and <prefix>.widgets; the shared Keychain group is
+// <team>.<prefix>.shared.
+// JARGON_BUNDLE_ID_PREFIX = com.example.jargon
+// JARGON_APP_GROUP = group.com.example.jargon

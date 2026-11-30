@@ -1,0 +1,223 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OutputCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "request_permission"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "choose_destination"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "preview_selection"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "replace_selection",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "prepare"
+          ]
+        },
+        "replace_selection": {
+          "type": "boolean"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session",
+        "token"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "commit"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "token": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "operation_id",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "restore_original"
+          ]
+        },
+        "operation_id": {
+          "type": "string"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "operation_id",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "confirm_inserted"
+          ]
+        },
+        "operation_id": {
+          "type": "string"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_checked",
+        "kind",
+        "operation_id",
+        "session"
+      ],
+      "properties": {
+        "destination_checked": {
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "restore_clipboard"
+          ]
+        },
+        "operation_id": {
+          "type": "string"
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

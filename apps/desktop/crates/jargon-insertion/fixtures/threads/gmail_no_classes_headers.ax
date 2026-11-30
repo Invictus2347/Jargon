@@ -1,0 +1,39 @@
+# app: com.apple.Safari
+# title: Team lunch - sam.ortega@example.invalid - Gmail
+# url: https://mail.google.com/mail/u/0/#inbox/FMfcgzOther
+# target.index: 3/3
+# target.sender: Joon Park
+# target.email: joon.park@example.invalid
+# target.body_contains: vegetarian
+# target.body_excludes: typed reply draft
+# rendered_excludes: typed reply draft
+# basis: latest
+# subject: Team lunch
+# participant: Joon Park
+# participant: Mireille Duval
+AXWebArea
+  AXHeading "Team lunch"
+  AXGroup
+    AXGroup
+      AXStaticText "Mireille Duval"
+      AXStaticText "<mireille.duval@example.invalid>"
+    AXStaticText "to me"
+    AXStaticText "Oct 18, 12:01 PM"
+    AXGroup
+      AXStaticText "Where should we eat on Friday?"
+  AXGroup
+    AXGroup
+      AXStaticText "Sam Ortega"
+      AXStaticText "<sam.ortega@example.invalid>"
+    AXStaticText "to Mireille, Joon"
+    AXStaticText "Oct 18, 12:30 PM"
+    AXGroup
+      AXStaticText "Anywhere downtown. Joon, any dietary needs?"
+  AXGroup
+    AXStaticText "Joon Park <joon.park@example.invalid>"
+    AXStaticText "to me, Mireille"
+    AXStaticText "Oct 18, 1:05 PM (3 hours ago)"
+    AXGroup
+      AXStaticText "I need somewhere with vegetarian options. Thai would be great."
+  AXTextArea "Message Body"
+    AXStaticText "typed reply draft that must stay out"

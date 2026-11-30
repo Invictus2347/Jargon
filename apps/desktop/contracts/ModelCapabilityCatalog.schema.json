@@ -1,0 +1,252 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ModelCapabilityCatalog",
+  "type": "object",
+  "required": [
+    "profiles",
+    "revision"
+  ],
+  "properties": {
+    "profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ModelCapabilityProfile"
+      }
+    },
+    "revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "CapabilityEvidence": {
+      "type": "object",
+      "required": [
+        "state"
+      ],
+      "properties": {
+        "recorded_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "state": {
+          "$ref": "#/definitions/EvidenceState"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityKnowledge": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "supported",
+        "unsupported"
+      ]
+    },
+    "EvidenceState": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "passed",
+        "failed"
+      ]
+    },
+    "ImageCapabilityLimits": {
+      "type": "object",
+      "required": [
+        "estimator_revision",
+        "max_bytes",
+        "max_edge",
+        "max_images",
+        "max_pixels",
+        "max_wire_bytes",
+        "mime_types",
+        "preprocessing_revision"
+      ],
+      "properties": {
+        "estimator_revision": {
+          "type": "string"
+        },
+        "max_bytes": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "max_edge": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "max_images": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "max_pixels": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "max_wire_bytes": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "mime_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preprocessing_revision": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModelBinding": {
+      "type": "object",
+      "required": [
+        "adapter_revision",
+        "connection_id",
+        "model_id",
+        "origin",
+        "route_revision"
+      ],
+      "properties": {
+        "adapter_revision": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": "string"
+        },
+        "route_revision": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModelCapabilityProfile": {
+      "type": "object",
+      "required": [
+        "adapter_images",
+        "adapter_text",
+        "binding",
+        "declared_images",
+        "declared_text",
+        "id",
+        "image_probe",
+        "image_quality",
+        "output_protocol_revision",
+        "revision",
+        "structured_output",
+        "text_probe",
+        "text_quality"
+      ],
+      "properties": {
+        "adapter_images": {
+          "type": "boolean"
+        },
+        "adapter_text": {
+          "type": "boolean"
+        },
+        "binding": {
+          "$ref": "#/definitions/ModelBinding"
+        },
+        "context_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "declared_images": {
+          "$ref": "#/definitions/CapabilityKnowledge"
+        },
+        "declared_text": {
+          "$ref": "#/definitions/CapabilityKnowledge"
+        },
+        "documentation_checked_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "documentation_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "image_limits": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ImageCapabilityLimits"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "image_probe": {
+          "$ref": "#/definitions/CapabilityEvidence"
+        },
+        "image_quality": {
+          "$ref": "#/definitions/CapabilityEvidence"
+        },
+        "output_protocol_revision": {
+          "type": "string"
+        },
+        "output_tokens": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "structured_output": {
+          "$ref": "#/definitions/CapabilityKnowledge"
+        },
+        "text_probe": {
+          "$ref": "#/definitions/CapabilityEvidence"
+        },
+        "text_quality": {
+          "$ref": "#/definitions/CapabilityEvidence"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

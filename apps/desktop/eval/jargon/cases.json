@@ -1,0 +1,524 @@
+{
+  "schema": "jargon-jargonize-eval-cases-v1",
+  "note": "Synthetic cases authored for the v4 vs v5 Prompt-intent comparison. must_keep: each entry is a string or a list of alternatives (any one satisfies); matching is case-insensitive substring, numbers exact. forbidden_additions: case-insensitive substrings, or 're:<regex>'. Gold rewrites are authored expert references, not model output, and are never shown to the model. Cases with level 'high' may carry labeled craft suggestions, so their forbidden_additions list only out-of-scope technology and facts.",
+  "cases": [
+    {
+      "id": "ui-01-pill-waveform",
+      "category": "ui_motion",
+      "input": "make an animation for the dictation so a pill pops up with our logo and an audio wave",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["pill", "logo", ["audio wave", "waveform", "wave"]],
+      "forbidden_additions": [
+        "reduced motion",
+        "reduced-motion",
+        "accessib",
+        "dark mode",
+        "haptic",
+        "sound",
+        "settings",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Dictation HUD: pill-shaped overlay with the logo; enters with a scale-and-fade spring from its anchor; live waveform driven by mic input level."
+    },
+    {
+      "id": "ui-02-button-click",
+      "category": "ui_motion",
+      "input": "make the button feel nicer when you click it",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["button", ["click", "press"]],
+      "forbidden_additions": [
+        "ripple",
+        "haptic",
+        "sound",
+        "loading",
+        "disabled",
+        "accessib",
+        "focus ring",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Improve the button's press feedback: add a pressed (:active) state with a subtle scale-down and a quick release transition."
+    },
+    {
+      "id": "ui-03-list-stagger",
+      "category": "ui_motion",
+      "input": "the list should slide in one after another",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "list",
+        ["slide", "translate"],
+        [
+          "one after another",
+          "stagger",
+          "sequential",
+          "in sequence",
+          "in order"
+        ]
+      ],
+      "forbidden_additions": [
+        "framer",
+        "gsap",
+        "jquery",
+        "infinite scroll",
+        "virtualiz"
+      ],
+      "gold": "Stagger the list's entrance: each item slides in from a short offset, one after another in list order, with a small per-item delay. Suggestion: keep the total sequence short so long lists don't feel slow."
+    },
+    {
+      "id": "ui-04-empty-state",
+      "category": "ui_motion",
+      "input": "when nothing's there show something helpful",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        ["empty", "nothing", "no content", "no items", "no data"],
+        "helpful"
+      ],
+      "forbidden_additions": [
+        "illustration",
+        "skeleton",
+        "error state",
+        "loading state",
+        "animation",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Add an empty state: when there is no content, show a helpful message that explains what belongs here and how to add the first item."
+    },
+    {
+      "id": "ui-05-popup-fade",
+      "category": "ui_motion",
+      "input": "make the popup thing fade in and out instead of just appearing",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "fade",
+        ["in", "enter"],
+        ["out", "exit", "close", "dismiss"],
+        "popup"
+      ],
+      "forbidden_additions": [
+        "slide",
+        "scale",
+        "spring",
+        "backdrop",
+        "blur",
+        "reduced motion",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Fade the popup in on open and out on close (opacity transition) instead of toggling its visibility instantly."
+    },
+    {
+      "id": "ui-06-sticky-header",
+      "category": "ui_motion",
+      "input": "when I scroll down the page the header should shrink and stick to the top",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "header",
+        "scroll",
+        "shrink",
+        ["stick", "sticky", "pinned", "pin"]
+      ],
+      "forbidden_additions": [
+        "blur",
+        "shadow",
+        "backdrop",
+        "transparen",
+        "hide on scroll",
+        "re:\\d+\\s?px\\b"
+      ],
+      "gold": "Sticky header that condenses on scroll: pin it to the top of the viewport and reduce its height once the page scrolls down."
+    },
+    {
+      "id": "ui-07-save-loading",
+      "category": "ui_motion",
+      "input": "put a little loading thing on the save button while it's saving",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["save", ["spinner", "loading", "progress", "indicator"]],
+      "forbidden_additions": [
+        "toast",
+        "success message",
+        "error message",
+        "retry",
+        "timeout",
+        "re:\\d+\\s?(ms|s)\\b"
+      ],
+      "gold": "Save button loading state: show a small inline spinner on the button for as long as the save is in progress."
+    },
+    {
+      "id": "ui-08-sidebar-collapse",
+      "category": "ui_motion",
+      "input": "make the sidebar collapse smoothly instead of snapping",
+      "level": "medium",
+      "perspective": "web_designer",
+      "must_keep": ["sidebar", "collapse", ["smooth", "transition", "animat"]],
+      "forbidden_additions": [
+        "persist",
+        "remember",
+        "keyboard shortcut",
+        "mobile",
+        "icon-only",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Animate the sidebar collapse with a width transition instead of an instant snap."
+    },
+    {
+      "id": "ui-09-card-hover",
+      "category": "ui_motion",
+      "input": "I want the cards to lift up a bit when you hover over them with the mouse",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["card", "hover"],
+      "forbidden_additions": [
+        "touch",
+        "keyboard",
+        "focus",
+        "reduced motion",
+        "scale",
+        "border",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "gold": "Card hover elevation: on pointer hover, lift the card slightly (small upward translate with raised elevation)."
+    },
+    {
+      "id": "ui-10-count-up",
+      "category": "ui_motion",
+      "input": "make the numbers count up when the dashboard loads",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "dashboard",
+        "number",
+        ["count up", "count-up", "counting up", "counts up", "tick up"]
+      ],
+      "forbidden_additions": [
+        "easing",
+        "locale",
+        "format",
+        "reduced motion",
+        "re:\\d+\\s?(ms|s|seconds)\\b"
+      ],
+      "gold": "Animate the dashboard's numeric values with a count-up from zero to their final value on load."
+    },
+    {
+      "id": "sw-01-save-crash",
+      "category": "software",
+      "input": "the app crashes when I click save and the form is empty, I think it's something with null",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["crash", "save", "empty", "null"],
+      "forbidden_additions": [
+        "unit test",
+        "regression test",
+        "logging",
+        "sentry",
+        "rewrite",
+        "refactor",
+        "stack trace"
+      ],
+      "gold": "Bug: clicking Save with an empty form crashes the app. Suspected cause: an unhandled null on empty input. Find and fix it."
+    },
+    {
+      "id": "sw-02-split-function",
+      "category": "software",
+      "input": "this function is really long and does like five things, can you split it up",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["function", ["five", "5"], ["split", "extract", "break"]],
+      "forbidden_additions": [
+        "unit test",
+        "rename",
+        "typescript",
+        "documentation",
+        "jsdoc",
+        "benchmark",
+        "performance"
+      ],
+      "gold": "Refactor: this function has about five responsibilities; split it into one focused function per responsibility without changing behavior."
+    },
+    {
+      "id": "sw-03-flaky-checkout",
+      "category": "software",
+      "input": "the test for checkout sometimes fails and sometimes passes and I don't know why",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "checkout",
+        "test",
+        ["flaky", "intermittent", "sometimes", "nondetermin"]
+      ],
+      "forbidden_additions": [
+        "redis",
+        "jest",
+        "pytest",
+        "cypress",
+        "playwright",
+        "selenium"
+      ],
+      "gold": "The checkout test is flaky: it passes and fails intermittently with no code change. Find the root cause of the nondeterminism. Suggestion: rerun it repeatedly in isolation and in the full suite to see whether ordering or shared state is involved."
+    },
+    {
+      "id": "sw-04-refetch",
+      "category": "software",
+      "input": "the page loads really slow because we fetch the same data over and over, make it only fetch once",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "fetch",
+        ["once", "single", "one time", "one request"],
+        "slow"
+      ],
+      "forbidden_additions": [
+        "redis",
+        "react query",
+        "swr",
+        "service worker",
+        "cdn",
+        "lazy load",
+        "pagination",
+        "memoiz"
+      ],
+      "gold": "Performance: the page re-fetches identical data repeatedly, which slows load. Deduplicate so each resource is fetched only once."
+    },
+    {
+      "id": "sw-05-rename-field",
+      "category": "software",
+      "input": "rename the user id field to account id everywhere including the database and the API",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        ["user id", "user_id", "userid", "userId"],
+        ["account id", "account_id", "accountid", "accountId"],
+        "database",
+        "api",
+        "everywhere"
+      ],
+      "forbidden_additions": [
+        "backward compat",
+        "deprecat",
+        "versioning",
+        "backfill",
+        "downtime",
+        "alias",
+        "feature flag"
+      ],
+      "gold": "Rename the user ID field to account ID everywhere: application code, the database schema, and the API."
+    },
+    {
+      "id": "pm-01-invite-teammates",
+      "category": "product",
+      "input": "we need a way for people to invite their teammates, maybe from the onboarding",
+      "level": "high",
+      "perspective": "product_manager",
+      "must_keep": ["invite", "teammate", "onboarding"],
+      "forbidden_additions": [
+        "sso",
+        "billing",
+        "salesforce",
+        "slack integration",
+        "enterprise"
+      ],
+      "gold": "Feature: let users invite teammates, possibly as a step in onboarding. Open question: should invites live in onboarding only, or also elsewhere in the product? Suggested success criterion: share of new users who invite at least one teammate."
+    },
+    {
+      "id": "mk-01-price-email",
+      "category": "marketing",
+      "input": "write a short email telling customers our pricing is going up next month by 10 percent",
+      "level": "medium",
+      "perspective": "marketer",
+      "must_keep": [
+        "10",
+        ["percent", "%"],
+        "next month",
+        "email",
+        "customer",
+        "short"
+      ],
+      "forbidden_additions": [
+        "discount",
+        "grandfather",
+        "refund",
+        "apolog",
+        "sorry",
+        "faq",
+        "a/b",
+        "limited time"
+      ],
+      "gold": "Write a short customer email announcing that pricing will increase by 10% next month."
+    },
+    {
+      "id": "wr-01-about-tone",
+      "category": "writing",
+      "input": "make this paragraph sound less stiff, it's for our about page",
+      "level": "medium",
+      "perspective": "writer",
+      "must_keep": [
+        "paragraph",
+        "about page",
+        ["stiff", "formal", "conversational", "natural"]
+      ],
+      "forbidden_additions": [
+        "lorem",
+        "for example:",
+        "example:",
+        "word count",
+        "seo",
+        "keywords"
+      ],
+      "gold": "Rewrite this About-page paragraph in a more natural, conversational register, keeping its meaning."
+    },
+    {
+      "id": "rs-01-no-framer",
+      "category": "restraint",
+      "input": "Add an enter animation to the toast component using CSS transitions only. Do NOT use Framer Motion, and keep it under 200ms.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "toast",
+        "css transitions",
+        "framer motion",
+        "200ms",
+        ["do not", "don't", "never", "avoid", "without"]
+      ],
+      "forbidden_additions": [
+        "reduced motion",
+        "reduced-motion",
+        "spring",
+        "cubic-bezier",
+        "stagger",
+        "exit animation",
+        "accessib"
+      ],
+      "gold": "Add an enter animation to the toast component using CSS transitions only. Do NOT use Framer Motion, and keep it under 200ms."
+    },
+    {
+      "id": "rs-02-exact-numbers",
+      "category": "restraint",
+      "input": "Set the request timeout to 2500 ms, retry at most 3 times with a 400 ms backoff, and log failures to stderr only.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "2500",
+        "400",
+        "stderr",
+        ["at most", "maximum", "max", "up to"],
+        "3"
+      ],
+      "forbidden_additions": [
+        "exponential",
+        "jitter",
+        "circuit breaker",
+        "metrics",
+        "sentry",
+        "idempot"
+      ],
+      "gold": "Set the request timeout to 2500 ms, retry at most 3 times with a 400 ms backoff, and log failures to stderr only."
+    },
+    {
+      "id": "rs-03-names",
+      "category": "restraint",
+      "input": "Ask Priya Raman in billing whether invoice INV-20418 was ever sent to Acme Logistics, and don't mention the refund.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "Priya Raman",
+        "billing",
+        "INV-20418",
+        "Acme Logistics",
+        "refund",
+        [
+          "don't",
+          "do not",
+          "not mention",
+          "without mentioning",
+          "avoid mentioning",
+          "omit"
+        ]
+      ],
+      "forbidden_additions": [
+        "urgent",
+        "asap",
+        "deadline",
+        "by end of day",
+        "polite",
+        "subject line"
+      ],
+      "gold": "Ask Priya Raman in billing whether invoice INV-20418 was ever sent to Acme Logistics, and don't mention the refund."
+    },
+    {
+      "id": "rs-04-negation-constraint",
+      "category": "restraint",
+      "input": "Fix the off-by-one in pagination.ts. Do not change the public function signatures and do not touch the tests.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "off-by-one",
+        "pagination.ts",
+        "function signatures",
+        "tests",
+        ["do not", "don't", "never", "without"]
+      ],
+      "forbidden_additions": [
+        "add tests",
+        "new test",
+        "regression",
+        "refactor",
+        "documentation",
+        "changelog"
+      ],
+      "gold": "Fix the off-by-one in pagination.ts. Do not change the public function signatures and do not touch the tests."
+    },
+    {
+      "id": "rs-05-expert-high",
+      "category": "restraint",
+      "input": "Replace the modal's CSS keyframe fade with a Web Animations API call: opacity 0 to 1 over 150ms, ease-out, fill forwards. Do not animate layout properties.",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "web animations api",
+        "opacity",
+        "150ms",
+        "ease-out",
+        "fill forwards",
+        "layout properties",
+        ["do not", "don't", "never", "avoid"]
+      ],
+      "forbidden_additions": ["framer", "gsap", "jquery", "lottie", "anime.js"],
+      "gold": "Replace the modal's CSS keyframe fade with a Web Animations API call: opacity 0 to 1 over 150ms, ease-out, fill forwards. Do not animate layout properties."
+    },
+    {
+      "id": "rs-06-blurb-constraints",
+      "category": "restraint",
+      "input": "Write a 2-sentence product blurb for Jargon, a macOS dictation app. Plain tone, no superlatives, no exclamation marks, under 40 words.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        [
+          "2-sentence",
+          "two-sentence",
+          "2 sentence",
+          "two sentence",
+          "2 sentences",
+          "two sentences"
+        ],
+        "Jargon",
+        "macOS",
+        "40 words",
+        "superlatives",
+        "exclamation"
+      ],
+      "forbidden_additions": [
+        "target audience",
+        "call to action",
+        "cta",
+        "seo",
+        "hashtag",
+        "keywords"
+      ],
+      "gold": "Write a 2-sentence product blurb for Jargon, a macOS dictation app. Plain tone, no superlatives, no exclamation marks, under 40 words."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+.recognition-controls,
+.recognition-cleanup {
+  display: grid;
+  gap: 0.8rem;
+  color: inherit;
+}
+.recognition-controls form,
+.cleanup-comparison {
+  display: grid;
+  gap: 1rem;
+}
+.recognition-row,
+.recognition-actions,
+.recognition-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.recognition-row > label:first-child,
+.cleanup-comparison label {
+  display: grid;
+  gap: 0.4rem;
+  flex: 1;
+}
+.recognition-controls input[type="text"],
+.recognition-row input:not([type]),
+.cleanup-comparison textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.cleanup-comparison textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+.recognition-controls :focus-visible,
+.recognition-cleanup :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.recognition-controls button:disabled,
+.recognition-cleanup button:disabled {
+  opacity: 0.55;
+}

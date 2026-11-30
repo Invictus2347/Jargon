@@ -1,0 +1,16 @@
+# app: com.google.Chrome
+# title: Budget - sam.ortega@example.invalid - Gmail
+# target.index: 1/1
+# target.sender: Ansel Brooks
+# rendered_excludes: my unsent reply
+# basis: reply_box
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Ansel Brooks"
+    AXStaticText .go "<ansel.brooks@example.invalid>"
+    AXStaticText .g3 "Oct 20, 9:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Can you share the updated budget figures today?"
+  AXTextArea * "Message Body"
+    AXStaticText "my unsent reply with private numbers"

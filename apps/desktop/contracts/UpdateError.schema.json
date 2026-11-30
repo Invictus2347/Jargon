@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UpdateError",
+  "type": "string",
+  "enum": [
+    "unavailable",
+    "invalid_manifest",
+    "wrong_origin",
+    "signature",
+    "identity",
+    "downgrade",
+    "incompatible_schema",
+    "hash_mismatch",
+    "unsafe_path",
+    "too_large",
+    "disk_full",
+    "cancelled",
+    "conflict",
+    "io",
+    "recovery_required",
+    "helper_rejected",
+    "store_unavailable"
+  ]
+}

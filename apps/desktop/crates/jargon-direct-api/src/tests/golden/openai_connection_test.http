@@ -1,0 +1,9 @@
+POST /v1/responses HTTP/1.1
+authorization: Bearer sk-synthetic-secret-never-live
+content-type: application/json
+accept: application/json
+accept-encoding: identity
+host: loopback
+content-length: 145
+
+{"input":"Reply with the single word OK.","max_output_tokens":16,"model":"gpt-6-luna","reasoning":{"effort":"none"},"store":false,"stream":false}

@@ -1,0 +1,287 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ModelResultV1",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "additions",
+        "applied_mapping_refs",
+        "assumptions",
+        "capability_suggestions",
+        "change_categories",
+        "resolved_perspective",
+        "status",
+        "text",
+        "used_context_ids",
+        "warnings"
+      ],
+      "properties": {
+        "additions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Addition"
+          }
+        },
+        "applied_mapping_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/MappingRef"
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "capability_suggestions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/CapabilitySuggestion"
+          }
+        },
+        "change_categories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ChangeCategory"
+          }
+        },
+        "resolved_perspective": {
+          "$ref": "#/definitions/ResolvedPerspective"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "proposed"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "used_context_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "reason_code",
+        "resolved_perspective",
+        "status"
+      ],
+      "properties": {
+        "reason_code": {
+          "$ref": "#/definitions/UnchangedReason"
+        },
+        "resolved_perspective": {
+          "$ref": "#/definitions/ResolvedPerspective"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "unchanged"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "choices",
+        "question",
+        "status"
+      ],
+      "properties": {
+        "choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Choice"
+          }
+        },
+        "question": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "needs_choice"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "reason_code",
+        "status"
+      ],
+      "properties": {
+        "reason_code": {
+          "$ref": "#/definitions/UnavailableReason"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "unavailable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "Addition": {
+      "type": "object",
+      "required": [
+        "category",
+        "id",
+        "occurrence",
+        "rationale",
+        "text"
+      ],
+      "properties": {
+        "category": {
+          "$ref": "#/definitions/AdditionCategory"
+        },
+        "id": {
+          "type": "string"
+        },
+        "occurrence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "AdditionCategory": {
+      "type": "string",
+      "enum": [
+        "method",
+        "sequence",
+        "tradeoff",
+        "success_criterion"
+      ]
+    },
+    "CapabilitySuggestion": {
+      "type": "object",
+      "required": [
+        "arguments_json",
+        "capability_id",
+        "reason"
+      ],
+      "properties": {
+        "arguments_json": {
+          "type": "string"
+        },
+        "capability_id": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ChangeCategory": {
+      "type": "string",
+      "enum": [
+        "spelling",
+        "punctuation",
+        "grammar",
+        "terminology",
+        "structure",
+        "style",
+        "suggested_approach"
+      ]
+    },
+    "Choice": {
+      "type": "object",
+      "required": [
+        "evidence_refs",
+        "interpretation"
+      ],
+      "properties": {
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interpretation": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "MappingRef": {
+      "type": "object",
+      "required": [
+        "mapping_id",
+        "version"
+      ],
+      "properties": {
+        "mapping_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "ResolvedPerspective": {
+      "type": "string",
+      "enum": [
+        "neutral",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "UnavailableReason": {
+      "type": "string",
+      "enum": [
+        "unsupported_request",
+        "insufficient_context"
+      ]
+    },
+    "UnchangedReason": {
+      "type": "string",
+      "enum": [
+        "already_clear",
+        "insufficient_support",
+        "literal_preserved"
+      ]
+    }
+  }
+}

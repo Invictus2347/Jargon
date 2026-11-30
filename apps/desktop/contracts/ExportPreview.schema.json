@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExportPreview",
+  "type": "object",
+  "required": [
+    "bytes",
+    "exact_json",
+    "id"
+  ],
+  "properties": {
+    "bytes": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "destination": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "destination_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exact_json": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    }
+  }
+}

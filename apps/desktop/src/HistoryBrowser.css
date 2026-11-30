@@ -1,0 +1,182 @@
+.history-page {
+  color: var(--text-body);
+}
+.history-off {
+  text-align: center;
+  padding: var(--sp-8) var(--sp-6);
+  margin-bottom: var(--sp-4);
+}
+.history-off h2 {
+  font-size: var(--fs-title2);
+  margin-bottom: var(--sp-2);
+}
+.history-off p {
+  color: var(--text-secondary);
+  max-width: 380px;
+  margin: 0 auto var(--sp-5);
+  text-wrap: balance;
+}
+.history-entry {
+  gap: var(--sp-3);
+}
+.history-row {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--sp-3);
+  height: auto;
+  padding: var(--sp-1) 0;
+  text-align: left;
+  white-space: normal;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  font-weight: var(--fw-regular);
+  color: var(--text);
+}
+.history-row:hover:not(:disabled),
+.history-row:active:not(:disabled) {
+  background: transparent;
+  transform: none;
+}
+.history-list > li.open {
+  background: var(--surface-sunken);
+}
+.history-inspection {
+  padding: 0 var(--sp-4) var(--sp-4) calc(var(--sp-4) + 14px + var(--sp-3));
+  animation: reveal var(--dur-base) var(--ease-out);
+}
+.history-inspection pre {
+  max-height: 280px;
+  overflow-y: auto;
+  margin: 0 0 var(--sp-3);
+  font-family: var(--font-sans);
+  font-size: var(--fs-callout);
+  background: var(--surface);
+}
+.history-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+.history-notice {
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--caution-soft);
+  color: var(--text-body);
+  border-radius: var(--r-lg);
+  font-size: var(--fs-footnote);
+}
+.history-error {
+  color: var(--danger);
+}
+.history-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.history-time {
+  flex-shrink: 0;
+  transition: opacity var(--dur-fast) var(--ease-out);
+  color: var(--text-tertiary);
+  font-size: var(--fs-footnote);
+}
+/* Copy takes the time's place on hover; the export tick sits at the far end. */
+.history-entry {
+  --tick-w: 14px;
+}
+.history-copy {
+  position: absolute;
+  right: calc(var(--sp-4) + var(--tick-w) + var(--sp-3) - var(--sp-2));
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  pointer-events: none;
+}
+.history-copy:active:not(:disabled) {
+  transform: translateY(-50%) scale(var(--press-scale));
+}
+.history-entry .check:not(:checked) {
+  opacity: 0;
+}
+.history-entry:hover .history-copy,
+.history-entry:focus-within .history-copy,
+.history-copy.copied {
+  opacity: 1;
+  pointer-events: auto;
+}
+.history-entry:hover .history-time,
+.history-entry:focus-within .history-time {
+  opacity: 0;
+}
+.history-entry:hover .check,
+.history-entry:focus-within .check {
+  opacity: 1;
+}
+.history-copy.copied {
+  color: var(--positive);
+}
+@media (hover: none) {
+  .history-copy,
+  .history-entry .check:not(:checked) {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .history-entry .history-time {
+    opacity: 1;
+  }
+}
+.history-illustration {
+  display: block;
+  margin: 0 auto var(--sp-4);
+}
+.history-illustration .ill-back {
+  fill: var(--border-strong);
+  opacity: 0.6;
+}
+.history-illustration .ill-mid {
+  fill: var(--surface);
+  stroke: var(--border-strong);
+  stroke-width: 0.5;
+  opacity: 0.85;
+}
+.history-illustration .ill-front {
+  fill: var(--surface);
+  stroke: var(--border-strong);
+  stroke-width: 0.5;
+}
+.history-illustration .ill-ink {
+  fill: var(--accent);
+}
+.history-illustration .ill-line {
+  fill: var(--border);
+}
+.history-illustration .ill-spark {
+  fill: var(--accent);
+}
+.history-illustration .ill-spark-star {
+  fill: var(--on-accent);
+}
+.group.history-empty {
+  background: var(--accent-soft);
+  border-color: transparent;
+  padding: var(--sp-7) var(--sp-6);
+}
+.history-empty p {
+  margin-bottom: 0;
+}
+.history-empty p {
+  color: var(--accent-soft-text);
+}
+/* An opened row shows its text once, below; the row keeps only the time. */
+.history-list > li.open .history-copy {
+  display: none;
+}
+.history-list > li.open .history-time {
+  opacity: 1;
+}
+.history-actions .copied {
+  color: var(--positive);
+}

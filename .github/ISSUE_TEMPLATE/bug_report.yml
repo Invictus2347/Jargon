@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in Jargon does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report security problems here; see SECURITY.md. Do not paste transcripts, API keys, screenshots of private content or vault files.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - macOS
+        - iPhone
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Jargon version and OS version
+      description: The release you installed, or the commit you built (`git rev-parse --short HEAD`), and your macOS or iOS version.
+      placeholder: "0.1.0, macOS 15.5"
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: Mode and rewrite route
+      description: For example "Command, Anthropic API key" or "Dictation, no provider".
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use made-up text.
+      placeholder: |
+        1. Select text in TextEdit
+        2. Hold Control+Shift+C and say "make this shorter"
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behaviour
+      description: Include the exact message shown in Jargon or on the recording pill.
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+# Tauri build-generated platform ACL metadata; Rust-authoritative app contracts are tracked separately.
+src-tauri/gen/
+
+# Local Python tooling caches are not source artifacts.
+**/__pycache__/
+
+# Real generated native helper is staged only for bundling.
+src-tauri/binaries/

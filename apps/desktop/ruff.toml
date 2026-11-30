@@ -1,0 +1,10 @@
+include = ["scripts/*.py", "eval/**/*.py"]
+# The vision corpus freeze pins the generator's exact bytes (generator_sha256).
+extend-exclude = ["eval/vision/author.py"]
+line-length = 100
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# The formatter owns line length; the remaining long lines are string literals.
+ignore = ["E501"]

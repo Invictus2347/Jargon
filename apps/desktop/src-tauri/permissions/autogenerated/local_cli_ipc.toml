@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-local-cli-ipc"
+description = "Enables the local_cli_ipc command without any pre-configured scope."
+commands.allow = ["local_cli_ipc"]
+
+[[permission]]
+identifier = "deny-local-cli-ipc"
+description = "Denies the local_cli_ipc command without any pre-configured scope."
+commands.deny = ["local_cli_ipc"]

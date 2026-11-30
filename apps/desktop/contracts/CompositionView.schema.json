@@ -1,0 +1,1005 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CompositionView",
+  "type": "object",
+  "required": [
+    "auto_deliver",
+    "phase",
+    "sequence",
+    "session"
+  ],
+  "properties": {
+    "auto_deliver": {
+      "description": "Hotkey rewrite: the result is delivered to the dictated app, not kept for review.",
+      "type": "boolean"
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "input": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/CompositionInput"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "phase": {
+      "$ref": "#/definitions/CompositionPhase"
+    },
+    "remote_error": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/RemoteFailure"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "remote_preview": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/RemotePreview"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "review": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ReviewData"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sequence": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    }
+  },
+  "definitions": {
+    "Addition": {
+      "type": "object",
+      "required": [
+        "category",
+        "id",
+        "occurrence",
+        "rationale",
+        "text"
+      ],
+      "properties": {
+        "category": {
+          "$ref": "#/definitions/AdditionCategory"
+        },
+        "id": {
+          "type": "string"
+        },
+        "occurrence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "AdditionCategory": {
+      "type": "string",
+      "enum": [
+        "method",
+        "sequence",
+        "tradeoff",
+        "success_criterion"
+      ]
+    },
+    "AdditionSpan": {
+      "type": "object",
+      "required": [
+        "addition_id",
+        "end_utf8",
+        "start_utf8"
+      ],
+      "properties": {
+        "addition_id": {
+          "type": "string"
+        },
+        "end_utf8": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "start_utf8": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilitySuggestion": {
+      "type": "object",
+      "required": [
+        "arguments_json",
+        "capability_id",
+        "reason"
+      ],
+      "properties": {
+        "arguments_json": {
+          "type": "string"
+        },
+        "capability_id": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ChangeCategory": {
+      "type": "string",
+      "enum": [
+        "spelling",
+        "punctuation",
+        "grammar",
+        "terminology",
+        "structure",
+        "style",
+        "suggested_approach"
+      ]
+    },
+    "Choice": {
+      "type": "object",
+      "required": [
+        "evidence_refs",
+        "interpretation"
+      ],
+      "properties": {
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "interpretation": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CompositionInput": {
+      "type": "object",
+      "required": [
+        "baseline",
+        "copy_only",
+        "level",
+        "model",
+        "perspective",
+        "route",
+        "screenshot"
+      ],
+      "properties": {
+        "baseline": {
+          "type": "string"
+        },
+        "copy_only": {
+          "type": "boolean"
+        },
+        "level": {
+          "$ref": "#/definitions/Level"
+        },
+        "model": {
+          "type": "string"
+        },
+        "perspective": {
+          "type": "string"
+        },
+        "profile": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ProfileReceipt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "route": {
+          "type": "string"
+        },
+        "screenshot": {
+          "description": "The request carries a screenshot of the window, so the result says so.",
+          "type": "boolean"
+        }
+      }
+    },
+    "CompositionPhase": {
+      "type": "string",
+      "enum": [
+        "composing",
+        "awaiting_send",
+        "review",
+        "failed",
+        "cancelled"
+      ]
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "EffectiveStyle": {
+      "type": "object",
+      "required": [
+        "format",
+        "format_source",
+        "length",
+        "length_source",
+        "locale",
+        "locale_source",
+        "tone",
+        "tone_source"
+      ],
+      "properties": {
+        "format": {
+          "$ref": "#/definitions/Format"
+        },
+        "format_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "length": {
+          "$ref": "#/definitions/Length"
+        },
+        "length_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "locale_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "tone": {
+          "$ref": "#/definitions/Tone"
+        },
+        "tone_source": {
+          "$ref": "#/definitions/RuleRef"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Identity": {
+      "type": "object",
+      "required": [
+        "attempt_id",
+        "generation",
+        "revision_id",
+        "schema_version",
+        "session_id"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string"
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ImageEvidenceV2": {
+      "type": "object",
+      "required": [
+        "byte_count",
+        "capability_profile_id",
+        "capability_profile_revision",
+        "consent_revision",
+        "height",
+        "image_id",
+        "mime",
+        "preprocessing_revision",
+        "width"
+      ],
+      "properties": {
+        "byte_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "capability_profile_id": {
+          "type": "string"
+        },
+        "capability_profile_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "height": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "image_id": {
+          "type": "string"
+        },
+        "mime": {
+          "type": "string"
+        },
+        "preprocessing_revision": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "Level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "MappingRef": {
+      "type": "object",
+      "required": [
+        "mapping_id",
+        "version"
+      ],
+      "properties": {
+        "mapping_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "ModelResultV1": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "additions",
+            "applied_mapping_refs",
+            "assumptions",
+            "capability_suggestions",
+            "change_categories",
+            "resolved_perspective",
+            "status",
+            "text",
+            "used_context_ids",
+            "warnings"
+          ],
+          "properties": {
+            "additions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Addition"
+              }
+            },
+            "applied_mapping_refs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/MappingRef"
+              }
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "capability_suggestions": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/CapabilitySuggestion"
+              }
+            },
+            "change_categories": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/ChangeCategory"
+              }
+            },
+            "resolved_perspective": {
+              "$ref": "#/definitions/ResolvedPerspective"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "proposed"
+              ]
+            },
+            "text": {
+              "type": "string"
+            },
+            "used_context_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "reason_code",
+            "resolved_perspective",
+            "status"
+          ],
+          "properties": {
+            "reason_code": {
+              "$ref": "#/definitions/UnchangedReason"
+            },
+            "resolved_perspective": {
+              "$ref": "#/definitions/ResolvedPerspective"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "unchanged"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "choices",
+            "question",
+            "status"
+          ],
+          "properties": {
+            "choices": {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Choice"
+              }
+            },
+            "question": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "needs_choice"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "reason_code",
+            "status"
+          ],
+          "properties": {
+            "reason_code": {
+              "$ref": "#/definitions/UnavailableReason"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "unavailable"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "Perspective": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "PolicyStamp": {
+      "type": "object",
+      "required": [
+        "built_in_policy_version",
+        "consent_revision",
+        "perspective_policy_version",
+        "workspace_policy_digest"
+      ],
+      "properties": {
+        "built_in_policy_version": {
+          "type": "string"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "perspective_policy_version": {
+          "type": "string"
+        },
+        "workspace_policy_digest": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProfileReceipt": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "revision",
+        "scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "scope": {
+          "$ref": "#/definitions/ProfileScope"
+        }
+      }
+    },
+    "ProfileScope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "personal"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "domain"
+              ]
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "RemoteFailure": {
+      "type": "object",
+      "required": [
+        "code",
+        "requestMayHaveBeenReceived",
+        "usageMayHaveBeenCharged"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "requestMayHaveBeenReceived": {
+          "type": "boolean"
+        },
+        "usageMayHaveBeenCharged": {
+          "type": "boolean"
+        }
+      }
+    },
+    "RemotePreview": {
+      "description": "Safe exact-body view created only from a native prepared request.",
+      "type": "object",
+      "required": [
+        "consentRevision",
+        "conservativeInputTokens",
+        "exactJson",
+        "includedClasses",
+        "metadataOnly",
+        "model",
+        "origin",
+        "previewId",
+        "reservedOutputTokens",
+        "wireBytes"
+      ],
+      "properties": {
+        "consentRevision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "conservativeInputTokens": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "exactJson": {
+          "type": "string"
+        },
+        "imageMetadata": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ImageEvidenceV2"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imageTokenCount": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "includedClasses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metadataOnly": {
+          "type": "boolean"
+        },
+        "model": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "string"
+        },
+        "previewId": {
+          "type": "string"
+        },
+        "reservedOutputTokens": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "wireBytes": {
+          "type": "integer",
+          "format": "uint",
+          "minimum": 0.0
+        }
+      }
+    },
+    "ResolvedPerspective": {
+      "type": "string",
+      "enum": [
+        "neutral",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "ReviewData": {
+      "type": "object",
+      "required": [
+        "addition_spans",
+        "choices",
+        "receipt",
+        "result",
+        "settings_revision"
+      ],
+      "properties": {
+        "addition_spans": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/AdditionSpan"
+          }
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "maxItems": 2,
+            "minItems": 2
+          }
+        },
+        "final_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "receipt": {
+          "$ref": "#/definitions/ReviewReceipt"
+        },
+        "result": {
+          "$ref": "#/definitions/ModelResultV1"
+        },
+        "settings_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        }
+      }
+    },
+    "ReviewReceipt": {
+      "type": "object",
+      "required": [
+        "connection_profile_id",
+        "identity",
+        "intent",
+        "level",
+        "material_flags",
+        "model_profile_revision",
+        "outcome",
+        "policy",
+        "requires_review",
+        "selected_context_ids",
+        "selected_mapping_refs",
+        "selected_perspective",
+        "style"
+      ],
+      "properties": {
+        "connection_profile_id": {
+          "type": "string"
+        },
+        "identity": {
+          "$ref": "#/definitions/Identity"
+        },
+        "intent": {
+          "$ref": "#/definitions/Intent"
+        },
+        "level": {
+          "$ref": "#/definitions/Level"
+        },
+        "material_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "model_profile_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "outcome": {
+          "type": "string"
+        },
+        "policy": {
+          "$ref": "#/definitions/PolicyStamp"
+        },
+        "requires_review": {
+          "type": "boolean"
+        },
+        "resolved_perspective": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ResolvedPerspective"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "selected_context_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "selected_mapping_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/MappingRef"
+          }
+        },
+        "selected_perspective": {
+          "$ref": "#/definitions/Perspective"
+        },
+        "selected_role_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "style": {
+          "$ref": "#/definitions/EffectiveStyle"
+        }
+      },
+      "additionalProperties": false
+    },
+    "RuleRef": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "source": {
+          "$ref": "#/definitions/RuleSource"
+        }
+      },
+      "additionalProperties": false
+    },
+    "RuleSource": {
+      "type": "string",
+      "enum": [
+        "neutral",
+        "personal_default",
+        "workspace_suggestion",
+        "selected_profile",
+        "session",
+        "spoken_task"
+      ]
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    },
+    "UnavailableReason": {
+      "type": "string",
+      "enum": [
+        "unsupported_request",
+        "insufficient_context"
+      ]
+    },
+    "UnchangedReason": {
+      "type": "string",
+      "enum": [
+        "already_clear",
+        "insufficient_support",
+        "literal_preserved"
+      ]
+    }
+  }
+}

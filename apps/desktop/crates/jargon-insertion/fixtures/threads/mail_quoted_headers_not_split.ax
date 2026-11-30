@@ -1,0 +1,31 @@
+# app: com.example.Mailer
+# title: Re: Roof inspection
+# target.index: 2/2
+# target.sender: Yusuf Demir
+# target.body_contains: Wednesday morning
+# target.body_excludes: could the inspector
+# basis: latest
+# participant: Bea Lindqvist
+AXWebArea
+  AXGroup
+    AXStaticText "Bea Lindqvist <bea.lindqvist@example.invalid>"
+    AXStaticText "Oct 19, 8:00 AM"
+    AXStaticText "to Yusuf"
+    AXGroup
+      AXStaticText "Could the inspector come this week?"
+  AXGroup
+    AXStaticText "Yusuf Demir <yusuf.demir@example.invalid>"
+    AXStaticText "Oct 19, 9:10 AM"
+    AXStaticText "to Bea"
+    AXGroup
+      AXStaticText "Wednesday morning works for the inspection."
+      AXGroup
+        AXGroup
+          AXStaticText "On Sun, Oct 19, 2026 at 8:00 AM Bea Lindqvist <bea.lindqvist@example.invalid> wrote:"
+        AXGroup
+          AXGroup
+            AXStaticText "Bea Lindqvist <bea.lindqvist@example.invalid>"
+            AXStaticText "Oct 19, 8:00 AM"
+            AXStaticText "to Yusuf"
+          AXGroup
+            AXStaticText "Could the inspector come this week?"

@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DestinationFieldKind",
+  "description": "What kind of control will receive the text, read natively from the focused field.",
+  "oneOf": [
+    {
+      "description": "A search or query box: one short line of keywords.",
+      "type": "string",
+      "enum": [
+        "search_box"
+      ]
+    },
+    {
+      "description": "Any other single-line text field (title, subject, address, form field).",
+      "type": "string",
+      "enum": [
+        "single_line"
+      ]
+    },
+    {
+      "description": "A multi-line editor: message body, document, chat composer, code.",
+      "type": "string",
+      "enum": [
+        "multi_line"
+      ]
+    },
+    {
+      "description": "The focused control could not be identified as a text field.",
+      "type": "string",
+      "enum": [
+        "unknown"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Format",
+  "type": "string",
+  "enum": [
+    "preserve",
+    "paragraphs",
+    "bullets",
+    "numbered"
+  ]
+}

@@ -1,0 +1,66 @@
+[workspace]
+resolver = "2"
+members = ["src-tauri", "crates/*", "eval/runner"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.94"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+jargon-bundled-rewrite = { path = "crates/jargon-bundled-rewrite" }
+jargon-capabilities = { path = "crates/jargon-capabilities" }
+jargon-capture = { path = "crates/jargon-capture" }
+jargon-compose = { path = "crates/jargon-compose" }
+jargon-direct-api = { path = "crates/jargon-direct-api" }
+jargon-insertion = { path = "crates/jargon-insertion" }
+jargon-latency = { path = "crates/jargon-latency" }
+jargon-local-endpoint = { path = "crates/jargon-local-endpoint" }
+jargon-mappings = { path = "crates/jargon-mappings" }
+jargon-openrouter = { path = "crates/jargon-openrouter" }
+jargon-speech = { path = "crates/jargon-speech" }
+jargon-sync = { path = "crates/jargon-sync" }
+jargon-vault = { path = "crates/jargon-vault" }
+
+base64 = "=0.22.1"
+bytes = "=1.12.1"
+cc = "=1.2.57"
+flate2 = "=1.1.9"
+fs2 = "=0.4.3"
+getrandom = "=0.3.4"
+libc = "=0.2.189"
+png = "=0.17.16"
+reqwest = { version = "=0.12.28", default-features = false }
+ring = "=0.17.14"
+schemars = "=0.8.22"
+security-framework = "=3.7.0"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.149"
+sha2 = "=0.10.9"
+tar = "=0.4.44"
+tempfile = "=3.27.0"
+tokio = "=1.53.1"
+ts-rs = { version = "=10.1.0", features = ["serde-compat", "no-serde-warnings"] }
+uuid = { version = "=1.26.1", features = ["v4"] }
+zeroize = "=1.9.0"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+expect_used = "deny"
+too_many_lines = "deny"
+undocumented_unsafe_blocks = "deny"
+unwrap_used = "deny"
+
+# Release builds are what people download: one codegen unit and thin LTO for speed,
+# symbols stripped for size. Panics still unwind.
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = true

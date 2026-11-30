@@ -1,0 +1,13 @@
+[package]
+name = "jargon-jargonize-eval"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+jargon-compose = { path = "@CHECKOUT@/crates/jargon-compose" }
+jargon-local-endpoint = { path = "@CHECKOUT@/crates/jargon-local-endpoint" }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.149"
+tokio = { version = "=1.53.1", features = ["rt-multi-thread", "macros", "time", "signal"] }
+sha2 = "=0.10.9"
+uuid = { version = "=1.26.1", features = ["v4"] }

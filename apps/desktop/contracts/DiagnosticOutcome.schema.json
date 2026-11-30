@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DiagnosticOutcome",
+  "type": "string",
+  "enum": [
+    "succeeded",
+    "cancelled",
+    "permission_denied",
+    "model_unavailable",
+    "memory_pressure",
+    "provider_unavailable",
+    "target_changed",
+    "update_rejected",
+    "storage_unavailable",
+    "invalid_response",
+    "policy_denied",
+    "authentication",
+    "quota_exhausted",
+    "rate_limited",
+    "timed_out",
+    "failed",
+    "outcome_unknown"
+  ]
+}

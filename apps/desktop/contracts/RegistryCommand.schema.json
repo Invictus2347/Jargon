@@ -1,0 +1,432 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RegistryCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "open"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "close"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "cancel"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "setup"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "add_destination"
+          ]
+        },
+        "setup": {
+          "$ref": "#/definitions/DestinationSetup"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "activate"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "refresh"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "enabled",
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "set_discovery"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "enabled",
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "set_personal_discovery"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "remove_destination"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "capability",
+        "destination_id",
+        "kind"
+      ],
+      "properties": {
+        "capability": {
+          "$ref": "#/definitions/ManualCapability"
+        },
+        "destination_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "preview_manual"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "destination_id",
+        "kind"
+      ],
+      "properties": {
+        "destination_id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "preview_manifest"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "token"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "apply"
+          ]
+        },
+        "token": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "capability_id",
+        "destination_id",
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "capability_id": {
+          "type": "string"
+        },
+        "destination_id": {
+          "type": "string"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "remove_capability"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "ArgumentField": {
+      "type": "object",
+      "required": [
+        "description",
+        "name",
+        "required"
+      ],
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityKind": {
+      "type": "string",
+      "enum": [
+        "skill",
+        "plugin",
+        "command",
+        "resource"
+      ]
+    },
+    "DestinationAdapter": {
+      "type": "string",
+      "enum": [
+        "codex_project_skills",
+        "manual"
+      ]
+    },
+    "DestinationSetup": {
+      "type": "object",
+      "required": [
+        "account_scope",
+        "adapter",
+        "app_version",
+        "label"
+      ],
+      "properties": {
+        "account_scope": {
+          "type": "string"
+        },
+        "adapter": {
+          "$ref": "#/definitions/DestinationAdapter"
+        },
+        "app_version": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "GrammarKind": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "reported_text_token",
+        "reported_structured_mention"
+      ]
+    },
+    "GrammarMetadata": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "documentation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "$ref": "#/definitions/GrammarKind"
+        },
+        "reported_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ManualCapability": {
+      "type": "object",
+      "required": [
+        "arguments",
+        "description",
+        "grammar",
+        "kind",
+        "name",
+        "permission_notes",
+        "risk_note"
+      ],
+      "properties": {
+        "arguments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ArgumentField"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "grammar": {
+          "$ref": "#/definitions/GrammarMetadata"
+        },
+        "kind": {
+          "$ref": "#/definitions/CapabilityKind"
+        },
+        "name": {
+          "type": "string"
+        },
+        "permission_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "risk_note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

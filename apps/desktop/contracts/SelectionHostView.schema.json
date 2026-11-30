@@ -1,0 +1,275 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionHostView",
+  "type": "object",
+  "required": [
+    "consent_granted",
+    "context",
+    "source_qualified"
+  ],
+  "properties": {
+    "connection": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/SelectionConnection"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "consent_granted": {
+      "type": "boolean"
+    },
+    "context": {
+      "$ref": "#/definitions/SelectionContextView"
+    },
+    "source_qualified": {
+      "type": "boolean"
+    },
+    "unavailable_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SelectionBounds": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SelectionConnection": {
+      "description": "Renderer may approve only the exact native-selected connection it was shown.",
+      "type": "object",
+      "required": [
+        "connection_nonce",
+        "consent_revision",
+        "model",
+        "model_revision",
+        "origin",
+        "profile_id",
+        "route",
+        "settings_revision"
+      ],
+      "properties": {
+        "connection_nonce": {
+          "type": "string"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "origin": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "settings_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "SelectionContextPhase": {
+      "type": "string",
+      "enum": [
+        "off",
+        "capturing",
+        "ready",
+        "expired",
+        "unavailable"
+      ]
+    },
+    "SelectionContextPreview": {
+      "type": "object",
+      "required": [
+        "age_ms",
+        "captured_unix_ms",
+        "context_id",
+        "document_label",
+        "selected_utf16_length",
+        "selected_utf16_start",
+        "source_app",
+        "text",
+        "truncated"
+      ],
+      "properties": {
+        "age_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "bounds": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SelectionBounds"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "captured_unix_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "context_id": {
+          "type": "string"
+        },
+        "document_label": {
+          "type": "string"
+        },
+        "selected_utf16_length": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "selected_utf16_start": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "source_app": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "truncated": {
+          "type": "boolean"
+        }
+      }
+    },
+    "SelectionContextView": {
+      "type": "object",
+      "required": [
+        "phase",
+        "sequence",
+        "session"
+      ],
+      "properties": {
+        "error": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SelectionError"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error_message": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/SelectionContextPhase"
+        },
+        "preview": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SelectionContextPreview"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      }
+    },
+    "SelectionError": {
+      "type": "string",
+      "enum": [
+        "disabled",
+        "consent_required",
+        "permission_required",
+        "source_denied",
+        "sensitive_source",
+        "source_changed",
+        "empty_selection",
+        "unsupported_selection",
+        "deadline",
+        "cancelled",
+        "expired",
+        "policy_changed",
+        "route_changed",
+        "invalid_input",
+        "unavailable"
+      ]
+    }
+  }
+}

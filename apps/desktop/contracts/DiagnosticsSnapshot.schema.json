@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DiagnosticsSnapshot",
+  "type": "object",
+  "required": [
+    "enabled",
+    "event_count",
+    "recipes",
+    "storage_error"
+  ],
+  "properties": {
+    "enabled": {
+      "type": "boolean"
+    },
+    "event_count": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "preview": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ExportPreview"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recipes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/SupportRecipe"
+      }
+    },
+    "storage_error": {
+      "type": "boolean"
+    }
+  },
+  "definitions": {
+    "DiagnosticOutcome": {
+      "type": "string",
+      "enum": [
+        "succeeded",
+        "cancelled",
+        "permission_denied",
+        "model_unavailable",
+        "memory_pressure",
+        "provider_unavailable",
+        "target_changed",
+        "update_rejected",
+        "storage_unavailable",
+        "invalid_response",
+        "policy_denied",
+        "authentication",
+        "quota_exhausted",
+        "rate_limited",
+        "timed_out",
+        "failed",
+        "outcome_unknown"
+      ]
+    },
+    "ExportPreview": {
+      "type": "object",
+      "required": [
+        "bytes",
+        "exact_json",
+        "id"
+      ],
+      "properties": {
+        "bytes": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "destination": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "destination_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exact_json": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "SupportRecipe": {
+      "type": "object",
+      "required": [
+        "instruction",
+        "outcome"
+      ],
+      "properties": {
+        "instruction": {
+          "type": "string"
+        },
+        "outcome": {
+          "$ref": "#/definitions/DiagnosticOutcome"
+        }
+      }
+    }
+  }
+}

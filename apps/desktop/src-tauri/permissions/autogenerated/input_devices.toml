@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-input-devices"
+description = "Enables the input_devices command without any pre-configured scope."
+commands.allow = ["input_devices"]
+
+[[permission]]
+identifier = "deny-input-devices"
+description = "Denies the input_devices command without any pre-configured scope."
+commands.deny = ["input_devices"]

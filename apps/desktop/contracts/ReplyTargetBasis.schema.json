@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplyTargetBasis",
+  "description": "Why this message is the one being answered.",
+  "oneOf": [
+    {
+      "description": "The user's focus was inside this message.",
+      "type": "string",
+      "enum": [
+        "focused_message"
+      ]
+    },
+    {
+      "description": "The reply box the user has open sits directly under this message.",
+      "type": "string",
+      "enum": [
+        "reply_box"
+      ]
+    },
+    {
+      "description": "Nothing inside a message had focus, so this is the last message of the thread.",
+      "type": "string",
+      "enum": [
+        "latest_message"
+      ]
+    }
+  ]
+}

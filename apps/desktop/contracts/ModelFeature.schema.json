@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ModelFeature",
+  "type": "string",
+  "enum": [
+    "dictation",
+    "exact_expansion",
+    "text_rewrite",
+    "selected_text_reply",
+    "screenshot_understanding",
+    "synthetic_image_probe"
+  ]
+}

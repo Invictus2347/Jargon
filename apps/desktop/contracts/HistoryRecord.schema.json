@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HistoryRecord",
+  "type": "object",
+  "required": [
+    "summary",
+    "text"
+  ],
+  "properties": {
+    "summary": {
+      "$ref": "#/definitions/HistorySummary"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "HistoryRevisionIdentity": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "HistoryRevisionKind": {
+      "type": "string",
+      "enum": [
+        "original",
+        "mapped",
+        "proposed",
+        "user_edit",
+        "cleaned",
+        "context_changed",
+        "exact_expansion",
+        "restored"
+      ]
+    },
+    "HistorySource": {
+      "type": "string",
+      "enum": [
+        "captured_speech",
+        "selected_code_phrase",
+        "restored_history",
+        "selection"
+      ]
+    },
+    "HistorySummary": {
+      "type": "object",
+      "required": [
+        "completed_at_ms",
+        "expires_at_ms",
+        "id",
+        "identity",
+        "revision_kind",
+        "source"
+      ],
+      "properties": {
+        "completed_at_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "expires_at_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "identity": {
+          "$ref": "#/definitions/HistoryRevisionIdentity"
+        },
+        "restored_from_history_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision_kind": {
+          "$ref": "#/definitions/HistoryRevisionKind"
+        },
+        "screenshot": {
+          "description": "The model request that produced this text carried a window screenshot. Records saved before this was recorded read as false.",
+          "default": false,
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/definitions/HistorySource"
+        },
+        "source_revision": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/HistoryRevisionIdentity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

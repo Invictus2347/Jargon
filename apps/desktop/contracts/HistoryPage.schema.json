@@ -1,0 +1,198 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HistoryPage",
+  "type": "object",
+  "required": [
+    "entries",
+    "status"
+  ],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/HistoryListEntry"
+      }
+    },
+    "next_offset": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "status": {
+      "$ref": "#/definitions/HistoryStatus"
+    }
+  },
+  "definitions": {
+    "HistoryListEntry": {
+      "description": "One row of the history list: the summary plus a short first-line preview. Built at list time from the decrypted record (never stored separately), and only when history is enabled, so deletion, expiry, lock and quit remove it with the record itself.",
+      "type": "object",
+      "required": [
+        "snippet",
+        "summary"
+      ],
+      "properties": {
+        "snippet": {
+          "type": "string"
+        },
+        "summary": {
+          "$ref": "#/definitions/HistorySummary"
+        }
+      }
+    },
+    "HistoryRetention": {
+      "type": "string",
+      "enum": [
+        "one_day",
+        "seven_days",
+        "thirty_days"
+      ]
+    },
+    "HistoryRevisionIdentity": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "HistoryRevisionKind": {
+      "type": "string",
+      "enum": [
+        "original",
+        "mapped",
+        "proposed",
+        "user_edit",
+        "cleaned",
+        "context_changed",
+        "exact_expansion",
+        "restored"
+      ]
+    },
+    "HistorySource": {
+      "type": "string",
+      "enum": [
+        "captured_speech",
+        "selected_code_phrase",
+        "restored_history",
+        "selection"
+      ]
+    },
+    "HistoryStatus": {
+      "type": "object",
+      "required": [
+        "clock_rollback",
+        "count",
+        "effective_max_age_ms",
+        "enabled",
+        "generation",
+        "retention"
+      ],
+      "properties": {
+        "clock_rollback": {
+          "type": "boolean"
+        },
+        "count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "effective_max_age_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "retention": {
+          "$ref": "#/definitions/HistoryRetention"
+        }
+      }
+    },
+    "HistorySummary": {
+      "type": "object",
+      "required": [
+        "completed_at_ms",
+        "expires_at_ms",
+        "id",
+        "identity",
+        "revision_kind",
+        "source"
+      ],
+      "properties": {
+        "completed_at_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "expires_at_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "identity": {
+          "$ref": "#/definitions/HistoryRevisionIdentity"
+        },
+        "restored_from_history_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision_kind": {
+          "$ref": "#/definitions/HistoryRevisionKind"
+        },
+        "screenshot": {
+          "description": "The model request that produced this text carried a window screenshot. Records saved before this was recorded read as false.",
+          "default": false,
+          "type": "boolean"
+        },
+        "source": {
+          "$ref": "#/definitions/HistorySource"
+        },
+        "source_revision": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/HistoryRevisionIdentity"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

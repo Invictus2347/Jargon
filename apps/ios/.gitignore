@@ -1,0 +1,8 @@
+Jargon.xcodeproj/
+.build/
+*.xcresult
+App/Info.plist
+Keyboard/Info.plist
+Widgets/Info.plist
+Action/Info.plist
+Local.xcconfig

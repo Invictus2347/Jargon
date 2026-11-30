@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvocationReceipt",
+  "type": "object",
+  "required": [
+    "notice",
+    "operation_id",
+    "phase",
+    "plan_id"
+  ],
+  "properties": {
+    "approval": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/InvocationApproval"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "error": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/InvocationError"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "notice": {
+      "type": "string"
+    },
+    "operation_id": {
+      "type": "string"
+    },
+    "output": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phase": {
+      "$ref": "#/definitions/InvocationPhase"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "thread_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "turn_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "definitions": {
+    "InvocationApproval": {
+      "type": "object",
+      "required": [
+        "can_approve",
+        "command",
+        "cwd",
+        "reason",
+        "request_id",
+        "thread_id",
+        "turn_id"
+      ],
+      "properties": {
+        "can_approve": {
+          "type": "boolean"
+        },
+        "command": {
+          "type": "string"
+        },
+        "cwd": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "thread_id": {
+          "type": "string"
+        },
+        "turn_id": {
+          "type": "string"
+        }
+      }
+    },
+    "InvocationError": {
+      "type": "string",
+      "enum": [
+        "invalid_plan",
+        "stale_authority",
+        "already_consumed",
+        "unavailable",
+        "account_changed",
+        "capability_changed",
+        "policy_changed",
+        "transport",
+        "protocol",
+        "deadline",
+        "approval_denied",
+        "cancelled"
+      ]
+    },
+    "InvocationPhase": {
+      "type": "string",
+      "enum": [
+        "prepared",
+        "checking",
+        "submitted",
+        "awaiting_approval",
+        "completed",
+        "failed",
+        "cancelled_before_dispatch",
+        "cancelled",
+        "outcome_unknown"
+      ]
+    }
+  }
+}

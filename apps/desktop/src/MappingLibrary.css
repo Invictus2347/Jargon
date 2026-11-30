@@ -1,0 +1,130 @@
+/* Mapping library: list of entries (.group rows) plus an inline editor. */
+.mapping-editor label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-3);
+}
+.mapping-editor input:not([type="checkbox"]),
+.mapping-editor textarea,
+.mapping-editor select,
+.mapping-preview textarea,
+.mapping-preview input:not([type="checkbox"]) {
+  width: 100%;
+}
+.mapping-editor textarea {
+  min-height: 64px;
+}
+.mapping-editor .mapping-body {
+  min-height: 120px;
+}
+.mapping-editor fieldset fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 var(--sp-2);
+}
+.mapping-editor fieldset fieldset > legend {
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-regular);
+  color: var(--text-secondary);
+  padding: 0;
+  margin-bottom: var(--sp-1);
+}
+label.mapping-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--text-body);
+  white-space: nowrap;
+}
+.mapping-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 var(--sp-4);
+}
+.mapping-alias {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-2);
+}
+.mapping-alias > label:first-child {
+  flex: 1;
+  margin: 0;
+}
+.mapping-example-row {
+  border-bottom: 0.5px solid var(--separator);
+  padding-bottom: var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+.mapping-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+}
+.mapping-error {
+  color: var(--danger);
+}
+.mapping-provenance {
+  overflow-wrap: anywhere;
+  font-size: var(--fs-caption);
+  color: var(--text-tertiary);
+  margin: var(--sp-3) 0 0;
+}
+.mapping-preview {
+  margin-top: var(--sp-3);
+}
+.mapping-preview > fieldset {
+  padding: var(--sp-4);
+}
+.mapping-preview label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin-bottom: var(--sp-3);
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.mapping-preview pre,
+.mapping-history pre {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+}
+.mapping-history {
+  margin-top: var(--sp-3);
+}
+@media (max-width: 760px) {
+  .mapping-pair {
+    grid-template-columns: 1fr;
+  }
+}
+/* Absolute sr-only labels must resolve inside this section, not the document. */
+.mapping-library {
+  position: relative;
+}
+.mapping-row-text {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mapping-library .row-button .row-label {
+  min-width: 0;
+  flex: 1;
+}
+.mapping-row-text {
+  color: var(--text-secondary);
+}
+.mapping-trigger {
+  color: var(--text);
+  font-weight: var(--fw-medium);
+}
+.mapping-arrow {
+  color: var(--text-tertiary);
+}

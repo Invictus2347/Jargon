@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-capability-registry-ipc"
+description = "Enables the capability_registry_ipc command without any pre-configured scope."
+commands.allow = ["capability_registry_ipc"]
+
+[[permission]]
+identifier = "deny-capability-registry-ipc"
+description = "Denies the capability_registry_ipc command without any pre-configured scope."
+commands.deny = ["capability_registry_ipc"]

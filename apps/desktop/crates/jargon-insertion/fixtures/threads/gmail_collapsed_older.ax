@@ -1,0 +1,24 @@
+# app: com.google.Chrome
+# title: Contract renewal - sam.ortega@example.invalid - Gmail
+# target.index: 3/3
+# target.sender: Rosalind Park
+# target.collapsed: false
+# rendered_contains: collapsed, preview only
+# excerpt_has: 1
+# excerpt_has: 2
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Rosalind Park"
+    AXStaticText .g3 "Sep 30, 9:00 AM"
+    AXStaticText .y2 "Opening terms for the renewal are below, with the usual caveats"
+  AXGroup .adn
+    AXStaticText .gD "Elias Boyd"
+    AXStaticText .g3 "Oct 1, 9:00 AM"
+    AXStaticText .y2 "We can accept the first two points but need to discuss pricing"
+  AXGroup .adn
+    AXStaticText .gD "Rosalind Park"
+    AXStaticText .go "<rosalind.park@example.invalid>"
+    AXStaticText .g3 "Oct 17, 9:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Pricing is flexible if you commit to two years. Can you reply with a yes or no by Monday?"

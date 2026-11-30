@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionPreview",
+  "type": "object",
+  "required": [
+    "selected_utf16_length",
+    "text",
+    "truncated"
+  ],
+  "properties": {
+    "selected_utf16_length": {
+      "type": "integer",
+      "format": "uint64",
+      "minimum": 0.0
+    },
+    "text": {
+      "type": "string"
+    },
+    "truncated": {
+      "type": "boolean"
+    }
+  }
+}

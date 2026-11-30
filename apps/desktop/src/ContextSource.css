@@ -1,0 +1,23 @@
+/* Layout comes from the shared .ctx-pane rules in Composition.css. */
+.context-source .context-source-origin {
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.context-source .context-source-notice {
+  padding: var(--sp-2);
+  border-left: 3px solid var(--caution);
+  background: var(--caution-soft);
+  color: var(--text-body);
+}
+.selection-context ::selection {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+@media (forced-colors: active) {
+  .context-source pre {
+    color: CanvasText;
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}

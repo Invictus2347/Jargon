@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvocationSkillReview",
+  "type": "object",
+  "required": [
+    "body",
+    "expires_in_ms",
+    "id",
+    "model",
+    "name",
+    "source"
+  ],
+  "properties": {
+    "body": {
+      "type": "string"
+    },
+    "expires_in_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "id": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    }
+  }
+}

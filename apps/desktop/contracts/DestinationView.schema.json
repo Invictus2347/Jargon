@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DestinationView",
+  "type": "object",
+  "required": [
+    "discovery_enabled",
+    "label",
+    "project_label",
+    "revision",
+    "scope"
+  ],
+  "properties": {
+    "discovery_enabled": {
+      "type": "boolean"
+    },
+    "label": {
+      "type": "string"
+    },
+    "personal_discovery_enabled": {
+      "default": false,
+      "type": "boolean"
+    },
+    "project_label": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "scope": {
+      "$ref": "#/definitions/CapabilityScope"
+    }
+  },
+  "definitions": {
+    "CapabilityScope": {
+      "type": "object",
+      "required": [
+        "account_scope",
+        "adapter",
+        "app_version",
+        "destination_id",
+        "project_id"
+      ],
+      "properties": {
+        "account_scope": {
+          "type": "string"
+        },
+        "adapter": {
+          "$ref": "#/definitions/DestinationAdapter"
+        },
+        "app_version": {
+          "type": "string"
+        },
+        "destination_id": {
+          "type": "string"
+        },
+        "project_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DestinationAdapter": {
+      "type": "string",
+      "enum": [
+        "codex_project_skills",
+        "manual"
+      ]
+    }
+  }
+}

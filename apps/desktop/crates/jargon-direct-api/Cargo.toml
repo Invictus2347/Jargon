@@ -1,0 +1,31 @@
+[package]
+name = "jargon-direct-api"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# Test stand-ins for other crates' tests; never enabled in the app.
+test-support = []
+
+[dependencies]
+jargon-compose.workspace = true
+jargon-sync.workspace = true
+jargon-latency.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+reqwest = { workspace = true, features = ["rustls-tls"] }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "time", "sync", "net", "io-util"] }
+zeroize.workspace = true
+bytes.workspace = true
+png.workspace = true
+base64.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework.workspace = true

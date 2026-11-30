@@ -1,0 +1,2953 @@
+[
+  {
+    "ecosystem": "npm",
+    "name": "@esbuild/darwin-arm64",
+    "version": "0.25.12",
+    "file": "@esbuild_darwin-arm64-LICENSE.md",
+    "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681",
+    "url": "https://raw.githubusercontent.com/evanw/esbuild/208f539945b145e7c9d6d844290f81c3fe5af320/LICENSE.md",
+    "revision": "208f539945b145e7c9d6d844290f81c3fe5af320",
+    "provenance": {
+      "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/0.25.12",
+      "repository": {
+        "url": "git+https://github.com/evanw/esbuild.git",
+        "type": "git"
+      },
+      "dist_integrity": "sha512-N3zl+lxHCifgIlcMUP5016ESkeQjLj/959RxxNYIthIg+CQHInujFuXeWbWMgnTo4cp5XVHqFPmpyu9J65C1Yg=="
+    }
+  },
+  {
+    "ecosystem": "npm",
+    "name": "@rollup/rollup-darwin-arm64",
+    "version": "4.63.3",
+    "file": "@rollup_rollup-darwin-arm64-LICENSE.md",
+    "sha256": "fa1bd040c5bdeefe65b3821cebf474f2733ce65df13089bd151dda1778e62fe8",
+    "url": "https://raw.githubusercontent.com/rollup/rollup/250deca2945f8817350564f7d52bab0f79175d1b/LICENSE.md",
+    "revision": "250deca2945f8817350564f7d52bab0f79175d1b",
+    "provenance": {
+      "url": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/4.63.3",
+      "repository": {
+        "url": "git+https://github.com/rollup/rollup.git",
+        "type": "git"
+      },
+      "dist_integrity": "sha512-oxhrd1jmXLwWZ83eQYDXxuqRdkqkzrjR3JobKeuUyfdNZo11FuQIvqEOZhyIT7OBHxXoGslDDjN0cQcM6T0TqQ=="
+    }
+  },
+  {
+    "ecosystem": "npm",
+    "name": "@tauri-apps/cli-darwin-arm64",
+    "version": "2.11.0",
+    "file": "@tauri-apps_cli-darwin-arm64-packages_cli_LICENSE_MIT",
+    "sha256": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d",
+    "url": "https://raw.githubusercontent.com/tauri-apps/tauri/b16237fa92c418ee0a6c4949fe5c9b264724ace7/packages/cli/LICENSE_MIT",
+    "revision": "b16237fa92c418ee0a6c4949fe5c9b264724ace7",
+    "provenance": {
+      "url": "https://registry.npmjs.org/@tauri-apps/cli-darwin-arm64/2.11.0",
+      "repository": {
+        "url": "git+https://github.com/tauri-apps/tauri.git",
+        "type": "git"
+      },
+      "dist_integrity": "sha512-UfMeDNlgIP252rm/KSTuu8yHatPua5TjtUEUf+jyIzVwBNcIl7Ywkdpfj+e5jVVg3EfCTp+4gwuL1dNpgF8clg=="
+    }
+  },
+  {
+    "ecosystem": "npm",
+    "name": "@tauri-apps/cli-darwin-arm64",
+    "version": "2.11.0",
+    "file": "@tauri-apps_cli-darwin-arm64-packages_cli_LICENSE_APACHE-2.0",
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "url": "https://raw.githubusercontent.com/tauri-apps/tauri/b16237fa92c418ee0a6c4949fe5c9b264724ace7/packages/cli/LICENSE_APACHE-2.0",
+    "revision": "b16237fa92c418ee0a6c4949fe5c9b264724ace7",
+    "provenance": {
+      "url": "https://registry.npmjs.org/@tauri-apps/cli-darwin-arm64/2.11.0",
+      "repository": {
+        "url": "git+https://github.com/tauri-apps/tauri.git",
+        "type": "git"
+      },
+      "dist_integrity": "sha512-UfMeDNlgIP252rm/KSTuu8yHatPua5TjtUEUf+jyIzVwBNcIl7Ywkdpfj+e5jVVg3EfCTp+4gwuL1dNpgF8clg=="
+    }
+  },
+  {
+    "file": "@humanfs_types-packages_core_LICENSE",
+    "url": "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/core/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "ecosystem": "npm",
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "revision": "85069f193cbacc371c3beb649ce746f8c5a493be",
+    "evidence_class": "declared monorepo license; full text from sibling core package",
+    "attribution": "Types source author: Nicholas C. Zakas",
+    "qualification": "Pinned root README and types package declare Apache-2.0; full text is from sibling core, not a packaged types notice. Inventory evidence, not legal clearance.",
+    "supporting_sources": [
+      {
+        "file": "humanfs-root-README.md",
+        "url": "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/README.md",
+        "sha256": "c63f4f64e9151683d2223b9388ff69a9132f4c2336168d69b26e38471c8b0d73"
+      },
+      {
+        "file": "@humanfs_types-packages_types_package.json",
+        "url": "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/types/package.json",
+        "sha256": "1b849aa49814883fc0e70ca461c9faccb675ed1c801e784f1858e75e3b36eec5"
+      },
+      {
+        "file": "humanfs-types-source.ts",
+        "url": "https://raw.githubusercontent.com/humanwhocodes/humanfs/85069f193cbacc371c3beb649ce746f8c5a493be/packages/types/src/hfs-types.ts",
+        "sha256": "a3befb11eea960f9285e5122e7df6c428c7b5bf0f0e73713bbbe085c17c2916e"
+      }
+    ]
+  },
+  {
+    "file": "natural-compare-linked-mit.txt",
+    "url": "https://lauri.rooden.ee/mit-license.txt",
+    "sha256": "353fe762ba595bf1ffe786acf0f5984bb164205901d74f258af195fc8228c67d",
+    "ecosystem": "npm",
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "revision": "eec83eee67cfac84d6db30cdd65363f155673770",
+    "evidence_class": "referenced license text; live author snapshot",
+    "original_url": "http://lauri.rooden.ee/mit-license.txt",
+    "attribution": "Licence\n-------\n\nCopyright (c) 2012-2015 Lauri Rooden &lt;lauri@rooden.ee&gt;  \n[The MIT License](http://lauri.rooden.ee/mit-license.txt)",
+    "qualification": "Pinned README retains historical copyright and explicitly links this author license. The fetched HTTPS full text is a live snapshot; historical linked text was not independently established. Inventory evidence, not legal clearance.",
+    "supporting_sources": [
+      {
+        "file": "natural-compare-README.md",
+        "url": "https://raw.githubusercontent.com/litejs/natural-compare-lite/eec83eee67cfac84d6db30cdd65363f155673770/README.md",
+        "sha256": "9a97891a8e69da238853b1a512ae6ea8797072e9aad5bb25449b798deaab986e"
+      }
+    ],
+    "retrieval": {
+      "original_reference": "http://lauri.rooden.ee/mit-license.txt",
+      "requested_url": "https://lauri.rooden.ee/mit-license.txt",
+      "final_url": "https://lauri.rooden.ee/mit-license.txt",
+      "retrieval_started_utc": "2026-09-20T22:54:50.513539+00:00",
+      "retrieval_completed_utc": "2026-09-20T22:54:50.611832+00:00",
+      "sha256": "353fe762ba595bf1ffe786acf0f5984bb164205901d74f258af195fc8228c67d"
+    }
+  },
+  {
+    "file": "keyv-pinned-LICENSE",
+    "url": "https://raw.githubusercontent.com/jaredwray/keyv/78b247b5b7a8c9b12154fbfae4295d6fb29158cf/LICENSE",
+    "sha256": "1f7dca26d2d328c3dbb9b6fe3b15ec3cda08ffe2288e47b73d617454b256f959",
+    "ecosystem": "npm",
+    "name": "keyv",
+    "version": "4.5.4",
+    "revision": "78b247b5b7a8c9b12154fbfae4295d6fb29158cf",
+    "evidence_class": "release-tag, package-version and source-equivalence binding",
+    "provenance": {
+      "repository": "https://github.com/jaredwray/keyv",
+      "release_tag": "2023-10-07",
+      "registry_gitHead": null,
+      "verified_source": "src/index.js",
+      "verified_source_sha256": "4987708b4b13159c654c09d239bd0c439533b0b792a6fd4e8769d8a509ad4da6"
+    },
+    "qualification": "Release tag resolves to pinned revision; package version and source bytes match installed keyv. Registry supplies no gitHead; this is source-equivalence evidence, not an npm provenance assertion. Inventory evidence, not legal clearance.",
+    "supporting_sources": [
+      {
+        "file": "keyv-pinned-packages_keyv_package.json",
+        "url": "https://raw.githubusercontent.com/jaredwray/keyv/78b247b5b7a8c9b12154fbfae4295d6fb29158cf/packages/keyv/package.json",
+        "sha256": "e8afd30f2f2a40ef5023928b50fdaed3a3338aa7e1c4e86205413afb05e8a099"
+      },
+      {
+        "file": "keyv-pinned-packages_keyv_src_index.js",
+        "url": "https://raw.githubusercontent.com/jaredwray/keyv/78b247b5b7a8c9b12154fbfae4295d6fb29158cf/packages/keyv/src/index.js",
+        "sha256": "4987708b4b13159c654c09d239bd0c439533b0b792a6fd4e8769d8a509ad4da6"
+      },
+      {
+        "file": "keyv-release-tag.json",
+        "url": "https://api.github.com/repos/jaredwray/keyv/git/ref/tags/2023-10-07",
+        "sha256": "57179b604f7e62643dc14cb413f512b4290b3221f54a429dfd5e7fa3a94bea99"
+      }
+    ]
+  },
+  {
+    "file": "cargo/ae42d22078b98549e987d2f03d12df7b984fde47/LICENSE",
+    "url": "https://raw.githubusercontent.com/dropbox/rust-alloc-no-stdlib/ae42d22078b98549e987d2f03d12df7b984fde47/LICENSE",
+    "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae",
+    "ecosystem": "cargo",
+    "name": "alloc-stdlib",
+    "version": "0.2.4",
+    "revision": "ae42d22078b98549e987d2f03d12df7b984fde47",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/dropbox/rust-alloc-no-stdlib",
+      "path_in_vcs": "alloc-stdlib",
+      "declared_license": "BSD-3-Clause",
+      "git_blob_sha": "cd496ba72eb37e83a44958358d1f89a8a28cbc15",
+      "observed_at_utc": "2026-09-20T22:53:47.306885+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/alloc-stdlib-0.2.4/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/alloc-stdlib/0.2.4/download",
+        "sha256": "9b65004149aeacdda9e2aa7cc08c36912d26cd51e8d91914fd63ad5bc1893a01"
+      },
+      {
+        "file": "cargo-metadata/alloc-stdlib-0.2.4/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/alloc-stdlib/0.2.4/download",
+        "sha256": "5d07554db80324e6f09a3074928e6ae0e7cea58248f4c1db3f32d9ce0ec85efb"
+      },
+      {
+        "file": "cargo/ae42d22078b98549e987d2f03d12df7b984fde47/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/dropbox/rust-alloc-no-stdlib/ae42d22078b98549e987d2f03d12df7b984fde47/Cargo.toml",
+        "sha256": "9511df598d42f033a698145ad921aa0f18b5fd9b4d805c7cb0189f895ae321e5"
+      },
+      {
+        "file": "cargo/ae42d22078b98549e987d2f03d12df7b984fde47/README.md",
+        "url": "https://raw.githubusercontent.com/dropbox/rust-alloc-no-stdlib/ae42d22078b98549e987d2f03d12df7b984fde47/README.md",
+        "sha256": "1c61af27d4012fa35e2d280c0ac37d772a4660994d9f3444c0c4a32b69b5e757"
+      }
+    ]
+  },
+  {
+    "file": "cargo/97c3bb9b2363c0b46ac1633858bf1054fd02a980/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/rustaudio/sample/97c3bb9b2363c0b46ac1633858bf1054fd02a980/LICENSE-MIT",
+    "sha256": "b1d6df41ed3aa96806e74c729444d7c121d90e6660a6aed01d298e03fde475a0",
+    "ecosystem": "cargo",
+    "name": "dasp_sample",
+    "version": "0.11.0",
+    "revision": "97c3bb9b2363c0b46ac1633858bf1054fd02a980",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/rustaudio/sample.git",
+      "path_in_vcs": null,
+      "declared_license": "MIT OR Apache-2.0",
+      "git_blob_sha": "b35b54912ac435a64227b09c9347475caefa1cbd",
+      "observed_at_utc": "2026-09-20T22:53:47.501106+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT full text present; LICENSE-APACHE is only the application notice, not full Apache terms.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/dasp_sample-0.11.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/dasp_sample/0.11.0/download",
+        "sha256": "887e72a805d35311dc78020a553e2106cb5ab83e4b37a66d3c1d9fab17831cfd"
+      },
+      {
+        "file": "cargo-metadata/dasp_sample-0.11.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/dasp_sample/0.11.0/download",
+        "sha256": "6087e3e70773558b775694400615f8ffc15ad269b0f7a741c26ef5c1e3696b7a"
+      },
+      {
+        "file": "cargo/97c3bb9b2363c0b46ac1633858bf1054fd02a980/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/rustaudio/sample/97c3bb9b2363c0b46ac1633858bf1054fd02a980/Cargo.toml",
+        "sha256": "03db9b7d45d4b97fa30b306f145d3784ee60b0193d8f05b247ca2509daa09351"
+      },
+      {
+        "file": "cargo/97c3bb9b2363c0b46ac1633858bf1054fd02a980/README.md",
+        "url": "https://raw.githubusercontent.com/rustaudio/sample/97c3bb9b2363c0b46ac1633858bf1054fd02a980/README.md",
+        "sha256": "cf72522f83b47af6648dfac73e5509f9098243997f46a953b821b01185d4675d"
+      }
+    ]
+  },
+  {
+    "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-APACHE",
+    "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+    "ecosystem": "cargo",
+    "name": "defmt-parser",
+    "version": "1.0.0",
+    "revision": "4a8cdb44891ed57b8ff5a023b6bec7137c48708f",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/knurling-rs/defmt",
+      "path_in_vcs": "parser",
+      "declared_license": "MIT OR Apache-2.0",
+      "git_blob_sha": "11069edd79019f7dafbe3138841cf289209270dd",
+      "observed_at_utc": "2026-09-20T22:53:47.578097+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/defmt-parser-1.0.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/defmt-parser/1.0.0/download",
+        "sha256": "c4c4df5b09e53450267eacadf1f7f6a0d3d5fc463bc450e199f0d06eba8e6ab3"
+      },
+      {
+        "file": "cargo-metadata/defmt-parser-1.0.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/defmt-parser/1.0.0/download",
+        "sha256": "7ab8f01085721143c43db5db2528806f393df2058d03c5b8da20634e14886a05"
+      },
+      {
+        "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/Cargo.toml",
+        "sha256": "20e937d3a5df89dd451bb1cc90ccfd1dc2cf4d66ee1b5831ec340db38a9f3a56"
+      },
+      {
+        "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/README.md",
+        "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/README.md",
+        "sha256": "286402909e102b446c9672026e03e6e6d17262d22b19cd49e6ea5898e3627d5a"
+      }
+    ]
+  },
+  {
+    "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/LICENSE-MIT",
+    "sha256": "2710a622a896bba67356913d4d0492cab5465f61b2ecce6d880aeb483834fb50",
+    "ecosystem": "cargo",
+    "name": "defmt-parser",
+    "version": "1.0.0",
+    "revision": "4a8cdb44891ed57b8ff5a023b6bec7137c48708f",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/knurling-rs/defmt",
+      "path_in_vcs": "parser",
+      "declared_license": "MIT OR Apache-2.0",
+      "git_blob_sha": "e68a7ab37c8accca023db5f1505d48e4375d4324",
+      "observed_at_utc": "2026-09-20T22:53:47.647537+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/defmt-parser-1.0.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/defmt-parser/1.0.0/download",
+        "sha256": "c4c4df5b09e53450267eacadf1f7f6a0d3d5fc463bc450e199f0d06eba8e6ab3"
+      },
+      {
+        "file": "cargo-metadata/defmt-parser-1.0.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/defmt-parser/1.0.0/download",
+        "sha256": "7ab8f01085721143c43db5db2528806f393df2058d03c5b8da20634e14886a05"
+      },
+      {
+        "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/Cargo.toml",
+        "sha256": "20e937d3a5df89dd451bb1cc90ccfd1dc2cf4d66ee1b5831ec340db38a9f3a56"
+      },
+      {
+        "file": "cargo/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/README.md",
+        "url": "https://raw.githubusercontent.com/knurling-rs/defmt/4a8cdb44891ed57b8ff5a023b6bec7137c48708f/README.md",
+        "sha256": "286402909e102b446c9672026e03e6e6d17262d22b19cd49e6ea5898e3627d5a"
+      }
+    ]
+  },
+  {
+    "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/LICENSE_APACHE-2.0",
+    "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/LICENSE_APACHE-2.0",
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "ecosystem": "cargo",
+    "name": "tauri-plugin",
+    "version": "2.6.3",
+    "revision": "6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/tauri-apps/tauri",
+      "path_in_vcs": "crates/tauri-plugin",
+      "declared_license": "Apache-2.0 OR MIT",
+      "git_blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "observed_at_utc": "2026-09-20T22:53:48.209799+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/tauri-plugin-2.6.3/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/tauri-plugin/2.6.3/download",
+        "sha256": "4e3484456cd8ca73829c3fb45e64bf369e3184cfdaa33375c920c2fee666a569"
+      },
+      {
+        "file": "cargo-metadata/tauri-plugin-2.6.3/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/tauri-plugin/2.6.3/download",
+        "sha256": "080e80c84c44a6de683f2ddfa9a7173bd2d5a6732f5c4a3957f832824f578f48"
+      },
+      {
+        "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/Cargo.toml",
+        "sha256": "606bdd2b8da9b9597f3d2f84097a38644ea4e194633637fb5c1ff4c8d9913138"
+      },
+      {
+        "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/README.md",
+        "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/README.md",
+        "sha256": "eb86dd04ed5e18666fdc3e25d0ab80f521ddceedec660f43fb10863932103373"
+      }
+    ]
+  },
+  {
+    "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/LICENSE_MIT",
+    "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/LICENSE_MIT",
+    "sha256": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d",
+    "ecosystem": "cargo",
+    "name": "tauri-plugin",
+    "version": "2.6.3",
+    "revision": "6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/tauri-apps/tauri",
+      "path_in_vcs": "crates/tauri-plugin",
+      "declared_license": "Apache-2.0 OR MIT",
+      "git_blob_sha": "b08530d59433b3060f4fad8751ac2610c0b0aff3",
+      "observed_at_utc": "2026-09-20T22:53:48.214023+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/tauri-plugin-2.6.3/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/tauri-plugin/2.6.3/download",
+        "sha256": "4e3484456cd8ca73829c3fb45e64bf369e3184cfdaa33375c920c2fee666a569"
+      },
+      {
+        "file": "cargo-metadata/tauri-plugin-2.6.3/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/tauri-plugin/2.6.3/download",
+        "sha256": "080e80c84c44a6de683f2ddfa9a7173bd2d5a6732f5c4a3957f832824f578f48"
+      },
+      {
+        "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/Cargo.toml",
+        "sha256": "606bdd2b8da9b9597f3d2f84097a38644ea4e194633637fb5c1ff4c8d9913138"
+      },
+      {
+        "file": "cargo/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/README.md",
+        "url": "https://raw.githubusercontent.com/tauri-apps/tauri/6f6ab1207bb3923c2721fbc67d2fdb1c8deb0c7a/README.md",
+        "sha256": "eb86dd04ed5e18666fdc3e25d0ab80f521ddceedec660f43fb10863932103373"
+      }
+    ]
+  },
+  {
+    "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/LICENSE",
+    "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/LICENSE",
+    "sha256": "db7f7f8e7236a2d0b41b855b2501b7b913caebbcda6ce498637a304ad1706ce1",
+    "ecosystem": "cargo",
+    "name": "ts-rs-macros",
+    "version": "10.1.0",
+    "revision": "0ba56be43af1e438053af2b422a82fcff252f7ef",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/Aleph-Alpha/ts-rs",
+      "path_in_vcs": "macros",
+      "declared_license": "MIT",
+      "git_blob_sha": "c23d24d809bbcd4328c2b753a88a171500b6a760",
+      "observed_at_utc": "2026-09-20T22:53:48.380590+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/ts-rs-macros-10.1.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/ts-rs-macros/10.1.0/download",
+        "sha256": "ccf57e32ed0ea82dfab598d2728cf70f72eaf09b6bfd8952f04e2a87b0eed0c5"
+      },
+      {
+        "file": "cargo-metadata/ts-rs-macros-10.1.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/ts-rs-macros/10.1.0/download",
+        "sha256": "8113a7cae52a85350c13e6d363a84ab287f29e3793b50c9d499b12900ee3d205"
+      },
+      {
+        "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/Cargo.toml",
+        "sha256": "ae6991d5c9f746962e6e8ea8f7d3da1716d12b4a21d489b30fdc5cedcc1f7ac1"
+      },
+      {
+        "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/README.md",
+        "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/README.md",
+        "sha256": "f2831ce313c0b35816b50d9c34661dbba5013d8463549f99dd8cce6f589da95b"
+      }
+    ]
+  },
+  {
+    "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/LICENSE",
+    "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/LICENSE",
+    "sha256": "db7f7f8e7236a2d0b41b855b2501b7b913caebbcda6ce498637a304ad1706ce1",
+    "ecosystem": "cargo",
+    "name": "ts-rs",
+    "version": "10.1.0",
+    "revision": "0ba56be43af1e438053af2b422a82fcff252f7ef",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/Aleph-Alpha/ts-rs",
+      "path_in_vcs": "ts-rs",
+      "declared_license": "MIT",
+      "git_blob_sha": "c23d24d809bbcd4328c2b753a88a171500b6a760",
+      "observed_at_utc": "2026-09-20T22:53:48.380590+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/ts-rs-10.1.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/ts-rs/10.1.0/download",
+        "sha256": "1c1e3554cbb04c406068b47b8916b40ccdc6ee0607dda4757c92c76bdaefbb35"
+      },
+      {
+        "file": "cargo-metadata/ts-rs-10.1.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/ts-rs/10.1.0/download",
+        "sha256": "bda3b107ac7331cfb0287cfe30a6a1da903e8fff9d20917eb0e7eff6f76dec93"
+      },
+      {
+        "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/Cargo.toml",
+        "sha256": "ae6991d5c9f746962e6e8ea8f7d3da1716d12b4a21d489b30fdc5cedcc1f7ac1"
+      },
+      {
+        "file": "cargo/0ba56be43af1e438053af2b422a82fcff252f7ef/README.md",
+        "url": "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/0ba56be43af1e438053af2b422a82fcff252f7ef/README.md",
+        "sha256": "f2831ce313c0b35816b50d9c34661dbba5013d8463549f99dd8cce6f589da95b"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "ecosystem": "cargo",
+    "name": "unic-char-property",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+      "observed_at_utc": "2026-09-20T22:53:48.395257+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-char-property-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-char-property/0.9.0/download",
+        "sha256": "1c21185c9bd84959d197f681719106c1a5f4dface3db421b6660bb9801787929"
+      },
+      {
+        "file": "cargo-metadata/unic-char-property-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-char-property/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "ecosystem": "cargo",
+    "name": "unic-char-property",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "31aa79387f27e730e33d871925e152e35e428031",
+      "observed_at_utc": "2026-09-20T22:53:48.411346+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-char-property-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-char-property/0.9.0/download",
+        "sha256": "1c21185c9bd84959d197f681719106c1a5f4dface3db421b6660bb9801787929"
+      },
+      {
+        "file": "cargo-metadata/unic-char-property-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-char-property/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "ecosystem": "cargo",
+    "name": "unic-char-range",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+      "observed_at_utc": "2026-09-20T22:53:48.395257+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-char-range-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-char-range/0.9.0/download",
+        "sha256": "36d694fec9b997f5cd86861a5d062d0e69794e051b07d8ebf1b79ab9482c3462"
+      },
+      {
+        "file": "cargo-metadata/unic-char-range-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-char-range/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "ecosystem": "cargo",
+    "name": "unic-char-range",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "31aa79387f27e730e33d871925e152e35e428031",
+      "observed_at_utc": "2026-09-20T22:53:48.411346+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-char-range-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-char-range/0.9.0/download",
+        "sha256": "36d694fec9b997f5cd86861a5d062d0e69794e051b07d8ebf1b79ab9482c3462"
+      },
+      {
+        "file": "cargo-metadata/unic-char-range-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-char-range/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "ecosystem": "cargo",
+    "name": "unic-common",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+      "observed_at_utc": "2026-09-20T22:53:48.395257+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-common-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-common/0.9.0/download",
+        "sha256": "719fc6cbaa72559247169192a041fc1c4dfcec442987b204a7237e22836bbb14"
+      },
+      {
+        "file": "cargo-metadata/unic-common-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-common/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "ecosystem": "cargo",
+    "name": "unic-common",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "31aa79387f27e730e33d871925e152e35e428031",
+      "observed_at_utc": "2026-09-20T22:53:48.411346+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-common-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-common/0.9.0/download",
+        "sha256": "719fc6cbaa72559247169192a041fc1c4dfcec442987b204a7237e22836bbb14"
+      },
+      {
+        "file": "cargo-metadata/unic-common-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-common/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "ecosystem": "cargo",
+    "name": "unic-ucd-ident",
+    "version": "0.9.0",
+    "revision": "8a6ce83063d90b91ae2ce59eddb803edd393fca9",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+      "observed_at_utc": "2026-09-20T22:53:48.573592+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-ucd-ident-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-ident/0.9.0/download",
+        "sha256": "990a4fc63119a8cbf5118d6dc98b279ea96cf3b7fb90eede1be27107716decfc"
+      },
+      {
+        "file": "cargo-metadata/unic-ucd-ident-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-ident/0.9.0/download",
+        "sha256": "64e154b113a16828624a2baedc6e70e8e6ea8f5c8cf8455d2c255762c0f43a8a"
+      },
+      {
+        "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/LICENSE-MIT",
+    "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "ecosystem": "cargo",
+    "name": "unic-ucd-ident",
+    "version": "0.9.0",
+    "revision": "8a6ce83063d90b91ae2ce59eddb803edd393fca9",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "31aa79387f27e730e33d871925e152e35e428031",
+      "observed_at_utc": "2026-09-20T22:53:48.587090+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-ucd-ident-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-ident/0.9.0/download",
+        "sha256": "990a4fc63119a8cbf5118d6dc98b279ea96cf3b7fb90eede1be27107716decfc"
+      },
+      {
+        "file": "cargo-metadata/unic-ucd-ident-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-ident/0.9.0/download",
+        "sha256": "64e154b113a16828624a2baedc6e70e8e6ea8f5c8cf8455d2c255762c0f43a8a"
+      },
+      {
+        "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/8a6ce83063d90b91ae2ce59eddb803edd393fca9/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/8a6ce83063d90b91ae2ce59eddb803edd393fca9/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-APACHE",
+    "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "ecosystem": "cargo",
+    "name": "unic-ucd-version",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "16fe87b06e802f094b3fbb0894b137bca2b16ef1",
+      "observed_at_utc": "2026-09-20T22:53:48.395257+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-ucd-version-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-version/0.9.0/download",
+        "sha256": "75628c37e215f72578113d96f746acba57b8a2f3448675a2f2a807f0930d4ce7"
+      },
+      {
+        "file": "cargo-metadata/unic-ucd-version-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-version/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/LICENSE-MIT",
+    "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "ecosystem": "cargo",
+    "name": "unic-ucd-version",
+    "version": "0.9.0",
+    "revision": "5878605364af97a3358368a6eaef02104af2e016",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://github.com/open-i18n/rust-unic/",
+      "path_in_vcs": null,
+      "declared_license": "MIT/Apache-2.0",
+      "git_blob_sha": "31aa79387f27e730e33d871925e152e35e428031",
+      "observed_at_utc": "2026-09-20T22:53:48.411346+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. MIT file contains no copyright attribution; preserve exact text without inventing one.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/unic-ucd-version-0.9.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-version/0.9.0/download",
+        "sha256": "75628c37e215f72578113d96f746acba57b8a2f3448675a2f2a807f0930d4ce7"
+      },
+      {
+        "file": "cargo-metadata/unic-ucd-version-0.9.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/unic-ucd-version/0.9.0/download",
+        "sha256": "72a0e361aab8e7af18af799a6046b290a930d94b76c551bf0667e0726f9d42d1"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/Cargo.toml",
+        "sha256": "34d204df6cabd2c6fdb940e2198e4fa2cb97352fcdfede42266f45b6f6045723"
+      },
+      {
+        "file": "cargo/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "url": "https://raw.githubusercontent.com/open-i18n/rust-unic/5878605364af97a3358368a6eaef02104af2e016/README.md",
+        "sha256": "990ac8356d57dc8d1aef0b6ce20d68dfa890c90a88b1bdc878ba7657adb25e5f"
+      }
+    ]
+  },
+  {
+    "file": "cargo/7558e1b72f54f2f22a53589afb77e65681834c36/LICENSE",
+    "url": "https://codeberg.org/tazz4843/whisper-rs/raw/commit/7558e1b72f54f2f22a53589afb77e65681834c36/LICENSE",
+    "sha256": "f0510d3b9d1223c45e8fdd2b49270ec8734fff491c7f7d1b948ee70162e1ceff",
+    "ecosystem": "cargo",
+    "name": "whisper-rs-sys",
+    "version": "0.15.0",
+    "revision": "7558e1b72f54f2f22a53589afb77e65681834c36",
+    "evidence_class": "exact cached Cargo VCS revision; repository root full text",
+    "provenance": {
+      "repository": "https://codeberg.org/tazz4843/whisper-rs",
+      "path_in_vcs": "sys",
+      "declared_license": "Unlicense",
+      "git_blob_sha": "3c577b03e4bdf5bb5419c424394cb9b502a8ed62",
+      "observed_at_utc": "2026-09-20T22:53:48.597186+00:00"
+    },
+    "qualification": "Exact repository root text retrieved at cached package commit; package applicability and redistribution obligations require review. Root Unlicense addresses wrapper; cached vendored whisper.cpp MIT remains a separate component notice.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/whisper-rs-sys-0.15.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/whisper-rs-sys/0.15.0/download",
+        "sha256": "662014946424b030a3887685a5e47994f9db9ed964433feb46de68920c41589e"
+      },
+      {
+        "file": "cargo-metadata/whisper-rs-sys-0.15.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/whisper-rs-sys/0.15.0/download",
+        "sha256": "b66e585b2ea73b11bbe5bea8088406c2d6133ac68fb80970e276effb3dab95cf"
+      },
+      {
+        "file": "cargo/7558e1b72f54f2f22a53589afb77e65681834c36/Cargo.toml",
+        "url": "https://codeberg.org/tazz4843/whisper-rs/raw/commit/7558e1b72f54f2f22a53589afb77e65681834c36/Cargo.toml",
+        "sha256": "558b33021c6c4b7b4e439175c7f08663416adb47af952e810fb6dc472180025d"
+      },
+      {
+        "file": "cargo/7558e1b72f54f2f22a53589afb77e65681834c36/README.md",
+        "url": "https://codeberg.org/tazz4843/whisper-rs/raw/commit/7558e1b72f54f2f22a53589afb77e65681834c36/README.md",
+        "sha256": "17b9ca0cf8dfd91de203090db150787cd564bb967edc66b0346a1230cca067f2"
+      }
+    ]
+  },
+  {
+    "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "block2",
+    "version": "0.6.2",
+    "revision": "b4167b582b2f75f9a1be75495c41b765344fd03c",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/block2-0.6.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/block2/0.6.2/download",
+        "sha256": "e325c51f01145af3e11f2ee5ce7c47f10697d936c1d90b9ee81a0cf4f700f6d7"
+      },
+      {
+        "file": "cargo-metadata/block2-0.6.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/block2/0.6.2/download",
+        "sha256": "5b87885cad87999d141e83cc8af4b073192f584b2b92cea77e2d87636621a264"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "block2",
+    "version": "0.6.2",
+    "revision": "b4167b582b2f75f9a1be75495c41b765344fd03c",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/block2-0.6.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/block2/0.6.2/download",
+        "sha256": "e325c51f01145af3e11f2ee5ce7c47f10697d936c1d90b9ee81a0cf4f700f6d7"
+      },
+      {
+        "file": "cargo-metadata/block2-0.6.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/block2/0.6.2/download",
+        "sha256": "5b87885cad87999d141e83cc8af4b073192f584b2b92cea77e2d87636621a264"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/b4167b582b2f75f9a1be75495c41b765344fd03c/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "dispatch2",
+    "version": "0.3.1",
+    "revision": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "f246cf8997c346fdcabb8925ad5be967f397fd8b92630ef7bcc9bdce5d33f775"
+      },
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "26f5e6d699ba3ce13b8eea253ad7a7f7feb9345e9da3c01bb9b9bd911a6a7dba"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "dispatch2",
+    "version": "0.3.1",
+    "revision": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "f246cf8997c346fdcabb8925ad5be967f397fd8b92630ef7bcc9bdce5d33f775"
+      },
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "26f5e6d699ba3ce13b8eea253ad7a7f7feb9345e9da3c01bb9b9bd911a6a7dba"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "dispatch2",
+    "version": "0.3.1",
+    "revision": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "f246cf8997c346fdcabb8925ad5be967f397fd8b92630ef7bcc9bdce5d33f775"
+      },
+      {
+        "file": "cargo-metadata/dispatch2-0.3.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/dispatch2/0.3.1/download",
+        "sha256": "26f5e6d699ba3ce13b8eea253ad7a7f7feb9345e9da3c01bb9b9bd911a6a7dba"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-app-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "11a761a52774ed9738fb854ba3eecb48fa360b6ce43dddc00c338346853717b5"
+      },
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "07762c2a438c287ac124300928c9da0f96cefc1932ff8cadac13716fd1e195eb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-app-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "11a761a52774ed9738fb854ba3eecb48fa360b6ce43dddc00c338346853717b5"
+      },
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "07762c2a438c287ac124300928c9da0f96cefc1932ff8cadac13716fd1e195eb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-app-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "11a761a52774ed9738fb854ba3eecb48fa360b6ce43dddc00c338346853717b5"
+      },
+      {
+        "file": "cargo-metadata/objc2-app-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-app-kit/0.3.2/download",
+        "sha256": "07762c2a438c287ac124300928c9da0f96cefc1932ff8cadac13716fd1e195eb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-audio-toolbox",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "1490b8dce5ee70b1b4a953db4109fb5797cefbe9e3973ec9121ee11fc008a012"
+      },
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "82addff899c2a73551f4be851ad296e1b49b6ee7b58c3c253e1b931f60eba66e"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-audio-toolbox",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "1490b8dce5ee70b1b4a953db4109fb5797cefbe9e3973ec9121ee11fc008a012"
+      },
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "82addff899c2a73551f4be851ad296e1b49b6ee7b58c3c253e1b931f60eba66e"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-audio-toolbox",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "1490b8dce5ee70b1b4a953db4109fb5797cefbe9e3973ec9121ee11fc008a012"
+      },
+      {
+        "file": "cargo-metadata/objc2-audio-toolbox-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-audio-toolbox/0.3.2/download",
+        "sha256": "82addff899c2a73551f4be851ad296e1b49b6ee7b58c3c253e1b931f60eba66e"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio-types",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "f26066fe0a9932213e31793ec1b72578746e3ceb07dd667be2595daaf84760e1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "a1214548682de7f2f59ca06fe8a25c610f3dc71255a18c25d2238c1af54d61bb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio-types",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "f26066fe0a9932213e31793ec1b72578746e3ceb07dd667be2595daaf84760e1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "a1214548682de7f2f59ca06fe8a25c610f3dc71255a18c25d2238c1af54d61bb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio-types",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "f26066fe0a9932213e31793ec1b72578746e3ceb07dd667be2595daaf84760e1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-types-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio-types/0.3.2/download",
+        "sha256": "a1214548682de7f2f59ca06fe8a25c610f3dc71255a18c25d2238c1af54d61bb"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "62763a0b5d7e8d78402f464c83c2d31e69138b00ec1e19361f6359d500a4274c"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "e43bc44a09544783b5fd07ede5253ff11cb4df651d3cfb3236968a6684f98d06"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "62763a0b5d7e8d78402f464c83c2d31e69138b00ec1e19361f6359d500a4274c"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "e43bc44a09544783b5fd07ede5253ff11cb4df651d3cfb3236968a6684f98d06"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-core-audio",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "62763a0b5d7e8d78402f464c83c2d31e69138b00ec1e19361f6359d500a4274c"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-audio-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-audio/0.3.2/download",
+        "sha256": "e43bc44a09544783b5fd07ede5253ff11cb4df651d3cfb3236968a6684f98d06"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-core-foundation",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "c0f54260fa1396923f2db4edf1e2d54e8ab09dea214af4b8ce37aaefa7185e60"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "1c1a87985a2bd25015f5e2413f4041379bea0172b2fce88dae3e6482b50aab26"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-core-foundation",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "c0f54260fa1396923f2db4edf1e2d54e8ab09dea214af4b8ce37aaefa7185e60"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "1c1a87985a2bd25015f5e2413f4041379bea0172b2fce88dae3e6482b50aab26"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-core-foundation",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "c0f54260fa1396923f2db4edf1e2d54e8ab09dea214af4b8ce37aaefa7185e60"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-foundation-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2/download",
+        "sha256": "1c1a87985a2bd25015f5e2413f4041379bea0172b2fce88dae3e6482b50aab26"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-core-graphics",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "9756d343dc626faf07cdef1cdef29a2b3efed0f6a2fc44ae35fd828e2f482dc1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "264ea4e6453d508410c33c7e5c05ef71f067cac56efc06603862b36d1fe5dfc3"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-core-graphics",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "9756d343dc626faf07cdef1cdef29a2b3efed0f6a2fc44ae35fd828e2f482dc1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "264ea4e6453d508410c33c7e5c05ef71f067cac56efc06603862b36d1fe5dfc3"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-core-graphics",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "9756d343dc626faf07cdef1cdef29a2b3efed0f6a2fc44ae35fd828e2f482dc1"
+      },
+      {
+        "file": "cargo-metadata/objc2-core-graphics-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2/download",
+        "sha256": "264ea4e6453d508410c33c7e5c05ef71f067cac56efc06603862b36d1fe5dfc3"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-encode",
+    "version": "4.1.0",
+    "revision": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-encode-4.1.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-encode/4.1.0/download",
+        "sha256": "cf9a8cc812710344d7fe618a5e615530baeeceae5c2826b9d5bb557dc419f159"
+      },
+      {
+        "file": "cargo-metadata/objc2-encode-4.1.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-encode/4.1.0/download",
+        "sha256": "b23c761215887d90ac44e18b18c8b386f93139c65a4a14f110e22405830cb3f1"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "sha256": "e87a02110f5eb621bfb789dded153094461049de1d62d0a0bd6e5f8ea87e13e9"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "sha256": "68208d19a19fa77b52003ee614309659f2470f47188e5ca4e840fc1e7d6aeb9c"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-encode",
+    "version": "4.1.0",
+    "revision": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-encode-4.1.0/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-encode/4.1.0/download",
+        "sha256": "cf9a8cc812710344d7fe618a5e615530baeeceae5c2826b9d5bb557dc419f159"
+      },
+      {
+        "file": "cargo-metadata/objc2-encode-4.1.0/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-encode/4.1.0/download",
+        "sha256": "b23c761215887d90ac44e18b18c8b386f93139c65a4a14f110e22405830cb3f1"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "sha256": "e87a02110f5eb621bfb789dded153094461049de1d62d0a0bd6e5f8ea87e13e9"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "sha256": "68208d19a19fa77b52003ee614309659f2470f47188e5ca4e840fc1e7d6aeb9c"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-exception-helper",
+    "version": "0.1.1",
+    "revision": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "11418770c4b19efe4ff9dcbc7a2aebfda1fb1f0eb4291e3225b20aed5c38a515"
+      },
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "c7e239421c2f7dc6ec239f8d464ca656be3d325c801c780a341dfa99c79a0949"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "sha256": "e87a02110f5eb621bfb789dded153094461049de1d62d0a0bd6e5f8ea87e13e9"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "sha256": "68208d19a19fa77b52003ee614309659f2470f47188e5ca4e840fc1e7d6aeb9c"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-exception-helper",
+    "version": "0.1.1",
+    "revision": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "11418770c4b19efe4ff9dcbc7a2aebfda1fb1f0eb4291e3225b20aed5c38a515"
+      },
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "c7e239421c2f7dc6ec239f8d464ca656be3d325c801c780a341dfa99c79a0949"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "sha256": "e87a02110f5eb621bfb789dded153094461049de1d62d0a0bd6e5f8ea87e13e9"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "sha256": "68208d19a19fa77b52003ee614309659f2470f47188e5ca4e840fc1e7d6aeb9c"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-exception-helper",
+    "version": "0.1.1",
+    "revision": "8d214f5477365ffcbcbb7de058c86ed9a518efb7",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "11418770c4b19efe4ff9dcbc7a2aebfda1fb1f0eb4291e3225b20aed5c38a515"
+      },
+      {
+        "file": "cargo-metadata/objc2-exception-helper-0.1.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1/download",
+        "sha256": "c7e239421c2f7dc6ec239f8d464ca656be3d325c801c780a341dfa99c79a0949"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/Cargo.toml",
+        "sha256": "e87a02110f5eb621bfb789dded153094461049de1d62d0a0bd6e5f8ea87e13e9"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/README.md",
+        "sha256": "68208d19a19fa77b52003ee614309659f2470f47188e5ca4e840fc1e7d6aeb9c"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-foundation",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-foundation-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-foundation/0.3.2/download",
+        "sha256": "eabbe24e325c7b474c6f5de2e955f4f942ecd385608e4b6609b89a1f68ef39cc"
+      },
+      {
+        "file": "cargo-metadata/objc2-foundation-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-foundation/0.3.2/download",
+        "sha256": "de34f3c84d7cb1cafcedb4e83b7efdd64047872566827477b954f8a853536bb1"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-foundation",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-foundation-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-foundation/0.3.2/download",
+        "sha256": "eabbe24e325c7b474c6f5de2e955f4f942ecd385608e4b6609b89a1f68ef39cc"
+      },
+      {
+        "file": "cargo-metadata/objc2-foundation-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-foundation/0.3.2/download",
+        "sha256": "de34f3c84d7cb1cafcedb4e83b7efdd64047872566827477b954f8a853536bb1"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-io-surface",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "b42e1ba685611320fbd2f04586d2c1bda70807f93d127d241c0c5c716b76ec40"
+      },
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "a68dbb39ef7cfef6062e3d2e49c59539c7a34d70d13c5bdf4a443d2475280011"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-io-surface",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "b42e1ba685611320fbd2f04586d2c1bda70807f93d127d241c0c5c716b76ec40"
+      },
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "a68dbb39ef7cfef6062e3d2e49c59539c7a34d70d13c5bdf4a443d2475280011"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-io-surface",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "b42e1ba685611320fbd2f04586d2c1bda70807f93d127d241c0c5c716b76ec40"
+      },
+      {
+        "file": "cargo-metadata/objc2-io-surface-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-io-surface/0.3.2/download",
+        "sha256": "a68dbb39ef7cfef6062e3d2e49c59539c7a34d70d13c5bdf4a443d2475280011"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2-web-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "ea592b63600b5ccb95b557ac0b648d922b6da8a5d00992baa1e9e0c634cb3ab3"
+      },
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "af77e35da92d2c30dde7cd40ff3723ce9f312cddb639a388ae447979af630a30"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2-web-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "ea592b63600b5ccb95b557ac0b648d922b6da8a5d00992baa1e9e0c634cb3ab3"
+      },
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "af77e35da92d2c30dde7cd40ff3723ce9f312cddb639a388ae447979af630a30"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "referenced/www.apache.org.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "ecosystem": "cargo",
+    "name": "objc2-web-kit",
+    "version": "0.3.2",
+    "revision": "7b1abfd750a2cacaea71d6a56ecfb83cb7de560b",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "ea592b63600b5ccb95b557ac0b648d922b6da8a5d00992baa1e9e0c634cb3ab3"
+      },
+      {
+        "file": "cargo-metadata/objc2-web-kit-0.3.2/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2-web-kit/0.3.2/download",
+        "sha256": "af77e35da92d2c30dde7cd40ff3723ce9f312cddb639a388ae447979af630a30"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/Cargo.toml",
+        "sha256": "2a5d4807cb132ce1d3f5b591a760643db49ca835dedefddcbd3087ad962360cd"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/www.apache.org.txt",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949821+00:00",
+      "status": 200,
+      "final_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "content_type": "text/plain",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+    "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54",
+    "ecosystem": "cargo",
+    "name": "objc2",
+    "version": "0.6.4",
+    "revision": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-0.6.4/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2/0.6.4/download",
+        "sha256": "74bfa13bee2c7362432f22886f9749743c78d32eed5916e26a06ff56ae84c901"
+      },
+      {
+        "file": "cargo-metadata/objc2-0.6.4/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2/0.6.4/download",
+        "sha256": "45343a7cb8cebbb23c2804f99a14f01f6618ce0956dba62f387fb9ffaf00eff7"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      }
+    ]
+  },
+  {
+    "file": "referenced/opensource.org.extracted.txt",
+    "url": "https://opensource.org/license/MIT",
+    "sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+    "ecosystem": "cargo",
+    "name": "objc2",
+    "version": "0.6.4",
+    "revision": "8852b424193ca41602281b3d7540d7c8ed51e49a",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Root declaration explicitly identifies MIT-only crates and trio-licensed remainder, but contains no full license terms. Preserve Apple SDK scope discussion; external license URLs are not pinned full texts. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/objc2-0.6.4/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/objc2/0.6.4/download",
+        "sha256": "74bfa13bee2c7362432f22886f9749743c78d32eed5916e26a06ff56ae84c901"
+      },
+      {
+        "file": "cargo-metadata/objc2-0.6.4/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/objc2/0.6.4/download",
+        "sha256": "45343a7cb8cebbb23c2804f99a14f01f6618ce0956dba62f387fb9ffaf00eff7"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/Cargo.toml",
+        "sha256": "f93fce3a2814c16597140137b109c53042c0ae74909fd123a8a4d1f7d35090da"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/LICENSE.md",
+        "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+      },
+      {
+        "file": "cargo/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "url": "https://raw.githubusercontent.com/madsmtm/objc2/8852b424193ca41602281b3d7540d7c8ed51e49a/README.md",
+        "sha256": "84a32b17c487d0c6413b3401ec7ce5db3d2c591852d3987ee426878ca9c5b77f"
+      },
+      {
+        "file": "referenced/opensource.org.txt",
+        "url": "https://opensource.org/license/MIT",
+        "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://opensource.org/license/MIT",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949204+00:00",
+      "status": 200,
+      "final_url": "https://opensource.org/license/MIT",
+      "content_type": "text/html; charset=UTF-8",
+      "sha256": "572911ac10d62229a8a301ca1b1e3e5f15e95434d00a3a09a72d3f39094e4478",
+      "bytes": 185160,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "21785883212d06d2c262b7e9f73f92ae7a03a7f2fe86809d7c7ad9bd6961d265",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  },
+  {
+    "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors-notice.txt",
+    "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/lib.rs",
+    "sha256": "766674381e88a468d55e07de3596987391cf0e8beebe51baf4fddf11078785b3",
+    "ecosystem": "cargo",
+    "name": "selectors",
+    "version": "0.36.1",
+    "revision": "635e1a19d02960588a00e189bd4bd5bdb150ec3d",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Pinned selectors/lib.rs links to https://mozilla.org/MPL/2.0/ and Cargo.toml declares MPL-2.0; no selectors or root full license in recursive tree. Other components licenses not substituted. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/selectors-0.36.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/selectors/0.36.1/download",
+        "sha256": "c4d292da59a7b7787100f0839b7c18d9a2fa661ab7906d1617137469e1aca2da"
+      },
+      {
+        "file": "cargo-metadata/selectors-0.36.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/selectors/0.36.1/download",
+        "sha256": "b9b619f8e31f591cd1326578b87ccb14b4f3687af65b505674522513ed4d276d"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/Cargo.toml",
+        "sha256": "7d9f2928a3550e54a70ec8f01bd7089d3830ac97b8307c63c7cc6386fc78d6d3"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/README.md",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/README.md",
+        "sha256": "59b1db611079186865d636abe5311c434d748955a97ea6f1ba1ec55ebaf9a84a"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/Cargo.toml",
+        "sha256": "be6ed6441d04b710178c3b50052672755e15e5cf3780060ca9fdd2c8aba1d392"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/README.md",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/README.md",
+        "sha256": "c0a9128170286f7c593f0c316f00d4a9c8671140bbd9d59f7e6c001d696b2810"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/lib.rs",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/lib.rs",
+        "sha256": "d54c6e13e9e952dac17d209171df8657e3cae93beaddace4906150cdec8d02e9"
+      }
+    ],
+    "extraction": "Initial source comment header through first blank line; full pinned lib.rs retained as supporting source."
+  },
+  {
+    "file": "referenced/mozilla.org.extracted.txt",
+    "url": "https://mozilla.org/MPL/2.0/",
+    "sha256": "7acb5044e037d13df1c0ceb9e7838fc342f79f97a0751ceaed844b9db673636f",
+    "ecosystem": "cargo",
+    "name": "selectors",
+    "version": "0.36.1",
+    "revision": "635e1a19d02960588a00e189bd4bd5bdb150ec3d",
+    "reference_only": true,
+    "evidence_class": "pinned scope declaration plus referenced live standard terms; package attribution and completeness unresolved",
+    "qualification": "Pinned selectors/lib.rs links to https://mozilla.org/MPL/2.0/ and Cargo.toml declares MPL-2.0; no selectors or root full license in recursive tree. Other components licenses not substituted. Generic MIT placeholders are not package copyright attribution. No legal clearance is inferred. Zlib challenge body excluded; Zlib full terms remain open where offered.",
+    "supporting_sources": [
+      {
+        "file": "cargo-metadata/selectors-0.36.1/Cargo.toml",
+        "url": "https://crates.io/api/v1/crates/selectors/0.36.1/download",
+        "sha256": "c4d292da59a7b7787100f0839b7c18d9a2fa661ab7906d1617137469e1aca2da"
+      },
+      {
+        "file": "cargo-metadata/selectors-0.36.1/.cargo_vcs_info.json",
+        "url": "https://crates.io/api/v1/crates/selectors/0.36.1/download",
+        "sha256": "b9b619f8e31f591cd1326578b87ccb14b4f3687af65b505674522513ed4d276d"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/Cargo.toml",
+        "sha256": "7d9f2928a3550e54a70ec8f01bd7089d3830ac97b8307c63c7cc6386fc78d6d3"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/README.md",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/README.md",
+        "sha256": "59b1db611079186865d636abe5311c434d748955a97ea6f1ba1ec55ebaf9a84a"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/Cargo.toml",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/Cargo.toml",
+        "sha256": "be6ed6441d04b710178c3b50052672755e15e5cf3780060ca9fdd2c8aba1d392"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/README.md",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/README.md",
+        "sha256": "c0a9128170286f7c593f0c316f00d4a9c8671140bbd9d59f7e6c001d696b2810"
+      },
+      {
+        "file": "cargo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/lib.rs",
+        "url": "https://raw.githubusercontent.com/servo/stylo/635e1a19d02960588a00e189bd4bd5bdb150ec3d/selectors/lib.rs",
+        "sha256": "d54c6e13e9e952dac17d209171df8657e3cae93beaddace4906150cdec8d02e9"
+      },
+      {
+        "file": "referenced/mozilla.org.txt",
+        "url": "https://mozilla.org/MPL/2.0/",
+        "sha256": "79fefbb5ce750421056e8639e83b055fa97deb02407617d4c0f9d50cfa0cfd32"
+      }
+    ],
+    "retrieval": {
+      "provenance": "referenced_live_authoritative_terms_snapshot_not_pinned_package_text",
+      "source_url": "https://mozilla.org/MPL/2.0/",
+      "retrieved_at_utc": "2026-09-20T22:55:31.949989+00:00",
+      "status": 200,
+      "final_url": "https://www.mozilla.org/en-US/MPL/2.0/",
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "79fefbb5ce750421056e8639e83b055fa97deb02407617d4c0f9d50cfa0cfd32",
+      "bytes": 17329,
+      "content_validation": "PASS: license terms present",
+      "extracted_sha256": "7acb5044e037d13df1c0ceb9e7838fc342f79f97a0751ceaed844b9db673636f",
+      "extraction": "HTMLParser text of #separator plus #LicenseText (OSI), body (Mozilla), or plain text (Apache); blank lines normalized; raw snapshot preserved"
+    }
+  }
+]

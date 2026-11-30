@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HistoryRevisionKind",
+  "type": "string",
+  "enum": [
+    "original",
+    "mapped",
+    "proposed",
+    "user_edit",
+    "cleaned",
+    "context_changed",
+    "exact_expansion",
+    "restored"
+  ]
+}

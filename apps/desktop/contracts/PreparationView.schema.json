@@ -1,0 +1,262 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PreparationView",
+  "type": "object",
+  "required": [
+    "binding_saved",
+    "candidates",
+    "mode",
+    "notice",
+    "sequence",
+    "session",
+    "status"
+  ],
+  "properties": {
+    "binding_saved": {
+      "type": "boolean"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PreparationCandidate"
+      }
+    },
+    "mode": {
+      "$ref": "#/definitions/PreparationMode"
+    },
+    "notice": {
+      "type": "string"
+    },
+    "phrase_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "plan": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/PreparationPlan"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scope": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/CapabilityScope"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sequence": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    },
+    "status": {
+      "$ref": "#/definitions/PreparationStatus"
+    }
+  },
+  "definitions": {
+    "ArgumentField": {
+      "type": "object",
+      "required": [
+        "description",
+        "name",
+        "required"
+      ],
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityScope": {
+      "type": "object",
+      "required": [
+        "account_scope",
+        "adapter",
+        "app_version",
+        "destination_id",
+        "project_id"
+      ],
+      "properties": {
+        "account_scope": {
+          "type": "string"
+        },
+        "adapter": {
+          "$ref": "#/definitions/DestinationAdapter"
+        },
+        "app_version": {
+          "type": "string"
+        },
+        "destination_id": {
+          "type": "string"
+        },
+        "project_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DestinationAdapter": {
+      "type": "string",
+      "enum": [
+        "codex_project_skills",
+        "manual"
+      ]
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "PreparationCandidate": {
+      "type": "object",
+      "required": [
+        "arguments",
+        "description",
+        "id",
+        "name",
+        "revision",
+        "source"
+      ],
+      "properties": {
+        "arguments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ArgumentField"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "PreparationMode": {
+      "type": "string",
+      "enum": [
+        "off",
+        "suggest",
+        "auto_prepare"
+      ]
+    },
+    "PreparationPlan": {
+      "type": "object",
+      "required": [
+        "arguments",
+        "capability_id",
+        "capability_revision",
+        "copy_only",
+        "explanation",
+        "hash",
+        "rendered_text",
+        "scope",
+        "source",
+        "status"
+      ],
+      "properties": {
+        "arguments": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "capability_id": {
+          "type": "string"
+        },
+        "capability_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "copy_only": {
+          "type": "boolean"
+        },
+        "explanation": {
+          "type": "string"
+        },
+        "hash": {
+          "type": "string"
+        },
+        "phrase_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rendered_text": {
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/definitions/CapabilityScope"
+        },
+        "source": {
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/definitions/PreparationStatus"
+        }
+      }
+    },
+    "PreparationStatus": {
+      "type": "string",
+      "enum": [
+        "off",
+        "suggestions",
+        "choice_required",
+        "plain_text_fallback",
+        "prepared_copy_only",
+        "unavailable"
+      ]
+    }
+  }
+}

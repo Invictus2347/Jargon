@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HistoryRevisionIdentity",
+  "type": "object",
+  "required": [
+    "generation",
+    "revision_id",
+    "session_id"
+  ],
+  "properties": {
+    "generation": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "revision_id": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "session_id": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

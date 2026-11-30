@@ -1,0 +1,25 @@
+[package]
+name = "jargon-insertion"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+default = []
+native-fixture = []
+
+[dependencies]
+serde.workspace = true
+schemars.workspace = true
+ts-rs.workspace = true
+sha2.workspace = true
+uuid.workspace = true
+zeroize.workspace = true
+
+[build-dependencies]
+cc.workspace = true

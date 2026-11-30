@@ -1,0 +1,232 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CatalogPreview",
+  "type": "object",
+  "required": [
+    "additions",
+    "expires_in_seconds",
+    "scope",
+    "token"
+  ],
+  "properties": {
+    "additions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/CapabilityDescriptorV1"
+      }
+    },
+    "expires_in_seconds": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "scope": {
+      "$ref": "#/definitions/CapabilityScope"
+    },
+    "token": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "ArgumentField": {
+      "type": "object",
+      "required": [
+        "description",
+        "name",
+        "required"
+      ],
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityDescriptorV1": {
+      "description": "Closed argument metadata, deliberately not an executable arbitrary JSON schema.",
+      "type": "object",
+      "required": [
+        "arguments",
+        "description",
+        "enabled",
+        "grammar",
+        "id",
+        "kind",
+        "name",
+        "permission_notes",
+        "provenance",
+        "revision",
+        "risk_note",
+        "schema_version",
+        "scope"
+      ],
+      "properties": {
+        "arguments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ArgumentField"
+          }
+        },
+        "description": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "grammar": {
+          "$ref": "#/definitions/GrammarMetadata"
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "$ref": "#/definitions/CapabilityKind"
+        },
+        "name": {
+          "type": "string"
+        },
+        "permission_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "provenance": {
+          "$ref": "#/definitions/CapabilityProvenance"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "risk_note": {
+          "type": "string"
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "scope": {
+          "$ref": "#/definitions/CapabilityScope"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityKind": {
+      "type": "string",
+      "enum": [
+        "skill",
+        "plugin",
+        "command",
+        "resource"
+      ]
+    },
+    "CapabilityProvenance": {
+      "type": "object",
+      "required": [
+        "metadata_sha256",
+        "method",
+        "source_key",
+        "source_version"
+      ],
+      "properties": {
+        "metadata_sha256": {
+          "type": "string"
+        },
+        "method": {
+          "$ref": "#/definitions/SourceMethod"
+        },
+        "source_key": {
+          "type": "string"
+        },
+        "source_version": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityScope": {
+      "type": "object",
+      "required": [
+        "account_scope",
+        "adapter",
+        "app_version",
+        "destination_id",
+        "project_id"
+      ],
+      "properties": {
+        "account_scope": {
+          "type": "string"
+        },
+        "adapter": {
+          "$ref": "#/definitions/DestinationAdapter"
+        },
+        "app_version": {
+          "type": "string"
+        },
+        "destination_id": {
+          "type": "string"
+        },
+        "project_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DestinationAdapter": {
+      "type": "string",
+      "enum": [
+        "codex_project_skills",
+        "manual"
+      ]
+    },
+    "GrammarKind": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "reported_text_token",
+        "reported_structured_mention"
+      ]
+    },
+    "GrammarMetadata": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "documentation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "$ref": "#/definitions/GrammarKind"
+        },
+        "reported_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "SourceMethod": {
+      "type": "string",
+      "enum": [
+        "manual",
+        "manifest",
+        "project_skill_metadata",
+        "personal_skill_metadata"
+      ]
+    }
+  }
+}

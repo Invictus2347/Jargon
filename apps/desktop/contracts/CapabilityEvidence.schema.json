@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CapabilityEvidence",
+  "type": "object",
+  "required": [
+    "state"
+  ],
+  "properties": {
+    "recorded_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state": {
+      "$ref": "#/definitions/EvidenceState"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "EvidenceState": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "passed",
+        "failed"
+      ]
+    }
+  }
+}

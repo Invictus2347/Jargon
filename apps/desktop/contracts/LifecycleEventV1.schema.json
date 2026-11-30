@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LifecycleEventV1",
+  "type": "object",
+  "required": [
+    "event_sequence",
+    "generation",
+    "kind",
+    "monotonic_time_ms",
+    "schema_version",
+    "snapshot"
+  ],
+  "properties": {
+    "event_sequence": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "generation": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "kind": {
+      "$ref": "#/definitions/EventKind"
+    },
+    "monotonic_time_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "revision_id": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "schema_version": {
+      "$ref": "#/definitions/SchemaVersion"
+    },
+    "session_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "snapshot": {
+      "$ref": "#/definitions/SessionSnapshotV1"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "EventKind": {
+      "type": "string",
+      "enum": [
+        "began",
+        "stopped",
+        "original_ready",
+        "cancelled",
+        "dismissed",
+        "privacy_purged",
+        "expired"
+      ]
+    },
+    "OriginalSource": {
+      "type": "string",
+      "enum": [
+        "synthetic_practice"
+      ]
+    },
+    "OriginalV1": {
+      "type": "object",
+      "required": [
+        "fixture_id",
+        "source",
+        "text"
+      ],
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/definitions/OriginalSource"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "PracticePhase": {
+      "type": "string",
+      "enum": [
+        "idle",
+        "practising",
+        "processing",
+        "ready",
+        "cancelled"
+      ]
+    },
+    "SchemaVersion": {
+      "type": "string",
+      "enum": [
+        "1"
+      ]
+    },
+    "SessionKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SessionSnapshotV1": {
+      "type": "object",
+      "required": [
+        "event_sequence",
+        "generation",
+        "monotonic_time_ms",
+        "phase",
+        "schema_version",
+        "scope"
+      ],
+      "properties": {
+        "event_sequence": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "monotonic_time_ms": {
+          "type": "number",
+          "format": "double"
+        },
+        "original": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/OriginalV1"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phase": {
+          "$ref": "#/definitions/PracticePhase"
+        },
+        "schema_version": {
+          "$ref": "#/definitions/SchemaVersion"
+        },
+        "scope": {
+          "$ref": "#/definitions/OriginalSource"
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/SessionKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ApiError",
+  "type": "object",
+  "required": [
+    "code",
+    "message"
+  ],
+  "properties": {
+    "code": {
+      "$ref": "#/definitions/ErrorCode"
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "ErrorCode": {
+      "type": "string",
+      "enum": [
+        "malformed_command",
+        "oversized_command",
+        "consent_required",
+        "session_active",
+        "stale_session",
+        "invalid_transition",
+        "authority_unavailable"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# app: com.google.Chrome
+# title: Parking permits - sam.ortega@example.invalid - Gmail
+# target.index: 1/1
+# target.sender: Ines Calloway
+# target.body_contains: permit renewal
+# target.body_excludes: half-written draft
+# rendered_excludes: half-written draft
+# basis: latest
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Ines Calloway"
+    AXStaticText .go "<ines.calloway@example.invalid>"
+    AXStaticText .g3 "Oct 16, 2:10 PM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "The permit renewal form is due Friday."
+  AXGroup .adn
+    AXStaticText .gD "Draft"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "half-written draft that is not a message anyone sent"

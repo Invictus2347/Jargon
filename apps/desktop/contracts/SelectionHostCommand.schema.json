@@ -1,0 +1,239 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionHostCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "connection",
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "connection": {
+          "$ref": "#/definitions/SelectionConnection"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "grant"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "revoke"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "command",
+        "kind"
+      ],
+      "properties": {
+        "command": {
+          "$ref": "#/definitions/SelectionContextCommand"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "context"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "SelectionConnection": {
+      "description": "Renderer may approve only the exact native-selected connection it was shown.",
+      "type": "object",
+      "required": [
+        "connection_nonce",
+        "consent_revision",
+        "model",
+        "model_revision",
+        "origin",
+        "profile_id",
+        "route",
+        "settings_revision"
+      ],
+      "properties": {
+        "connection_nonce": {
+          "type": "string"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "origin": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "settings_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "SelectionContextCommand": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "session"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "get"
+              ]
+            },
+            "session": {
+              "$ref": "#/definitions/DictationKey"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "session"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "capture"
+              ]
+            },
+            "session": {
+              "$ref": "#/definitions/DictationKey"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "session"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "refresh"
+              ]
+            },
+            "session": {
+              "$ref": "#/definitions/DictationKey"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "session"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "omit"
+              ]
+            },
+            "session": {
+              "$ref": "#/definitions/DictationKey"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WindowContextPreview",
+  "type": "object",
+  "required": [
+    "age_ms",
+    "captured_unix_ms",
+    "context_id",
+    "document_label",
+    "omissions",
+    "source_app",
+    "source_proof",
+    "text",
+    "truncated",
+    "visible_utf16_length",
+    "visible_utf16_start"
+  ],
+  "properties": {
+    "age_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "bounds": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/WindowBounds"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "captured_unix_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "context_id": {
+      "type": "string"
+    },
+    "document_label": {
+      "type": "string"
+    },
+    "omissions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_app": {
+      "type": "string"
+    },
+    "source_proof": {
+      "$ref": "#/definitions/SourceProofV1"
+    },
+    "text": {
+      "type": "string"
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "visible_utf16_length": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "visible_utf16_start": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "definitions": {
+    "SourceProofV1": {
+      "type": "object",
+      "required": [
+        "adapter",
+        "schema_version",
+        "snapshot_id",
+        "source_id",
+        "text_sha256"
+      ],
+      "properties": {
+        "adapter": {
+          "type": "string"
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "snapshot_id": {
+          "type": "string"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "text_sha256": {
+          "type": "string"
+        }
+      }
+    },
+    "WindowBounds": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProfileCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "draft",
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "draft": {
+          "$ref": "#/definitions/ProfileDraft"
+        },
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "expected_version": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "save"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "expected_revision",
+        "expected_version",
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "expected_version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "activate"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "expected_revision",
+        "expected_version",
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "expected_version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "delete"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "expected_revision",
+        "expected_version",
+        "id",
+        "kind",
+        "version"
+      ],
+      "properties": {
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "expected_version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "restore"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "expected_revision",
+        "kind"
+      ],
+      "properties": {
+        "expected_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "reset"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "Level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "Perspective": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "ProfileDraft": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "name",
+        "scope",
+        "values"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        },
+        "scope": {
+          "$ref": "#/definitions/ProfileScope"
+        },
+        "values": {
+          "$ref": "#/definitions/ProfileValues"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProfileScope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "personal"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "domain"
+              ]
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "ProfileValues": {
+      "type": "object",
+      "required": [
+        "format",
+        "intent",
+        "length",
+        "level",
+        "locale",
+        "perspective",
+        "tone"
+      ],
+      "properties": {
+        "custom_role_id": {
+          "description": "The saved custom role this profile selects when `perspective` is Custom.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "format": {
+          "$ref": "#/definitions/Format"
+        },
+        "intent": {
+          "$ref": "#/definitions/Intent"
+        },
+        "length": {
+          "$ref": "#/definitions/Length"
+        },
+        "level": {
+          "$ref": "#/definitions/Level"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "perspective": {
+          "$ref": "#/definitions/Perspective"
+        },
+        "tone": {
+          "$ref": "#/definitions/Tone"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    }
+  }
+}

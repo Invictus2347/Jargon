@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DiagnosticModelVersion",
+  "type": "string",
+  "enum": [
+    "none",
+    "unknown",
+    "whisper_base_en_ggml",
+    "parakeet_tdt06b_v3_int8",
+    "gpt41_mini20250414"
+  ]
+}

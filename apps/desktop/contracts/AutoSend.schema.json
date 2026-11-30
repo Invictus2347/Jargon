@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AutoSend",
+  "description": "Per-provider opt-in: hotkey rewrites are sent without the Send step. Every route is off until the user turns it on, including the user's own installed CLI: that route is opt-in and stays off the hotkey path until the user allows it. Until then a hotkey rewrite waits for the Send step.",
+  "type": "object",
+  "properties": {
+    "anthropic": {
+      "default": false,
+      "type": "boolean"
+    },
+    "antigravity": {
+      "default": false,
+      "type": "boolean"
+    },
+    "chatgpt": {
+      "default": false,
+      "type": "boolean"
+    },
+    "claude_code": {
+      "default": false,
+      "type": "boolean"
+    },
+    "codex": {
+      "default": false,
+      "type": "boolean"
+    },
+    "copilot": {
+      "default": false,
+      "type": "boolean"
+    },
+    "cursor": {
+      "default": false,
+      "type": "boolean"
+    },
+    "gemini": {
+      "default": false,
+      "type": "boolean"
+    },
+    "grok": {
+      "default": false,
+      "type": "boolean"
+    },
+    "kimi": {
+      "default": false,
+      "type": "boolean"
+    },
+    "openai": {
+      "default": false,
+      "type": "boolean"
+    },
+    "opencode": {
+      "default": false,
+      "type": "boolean"
+    },
+    "openrouter": {
+      "default": false,
+      "type": "boolean"
+    },
+    "qwen": {
+      "default": false,
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

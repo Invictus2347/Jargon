@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Reason",
+  "type": "string",
+  "enum": [
+    "none",
+    "permission_required",
+    "target_unavailable",
+    "unsupported_target",
+    "executable_target",
+    "secure_field",
+    "read_only",
+    "proof_incomplete",
+    "target_changed",
+    "process_exited",
+    "selection_requires_consent",
+    "adapter_unqualified",
+    "clipboard_unsupported",
+    "clipboard_changed",
+    "busy",
+    "cancelled_before_dispatch",
+    "authorization_rejected",
+    "already_dispatched",
+    "text_unsupported",
+    "dispatch_unconfirmed",
+    "readback_mismatch",
+    "recovery_unavailable",
+    "recovery_changed",
+    "expired",
+    "native_unavailable",
+    "activation_failed"
+  ]
+}

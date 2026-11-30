@@ -1,0 +1,265 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RecognitionReply",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "cleanup_eligible",
+        "kind",
+        "snapshot"
+      ],
+      "properties": {
+        "cleanup_eligible": {
+          "type": "boolean"
+        },
+        "draft_kind": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/HistoryRevisionKind"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "settings"
+          ]
+        },
+        "session": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/DictationKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "session_receipt": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/RecognitionReceipt"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "snapshot": {
+          "$ref": "#/definitions/RecognitionSnapshot"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "preview"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "preview"
+          ]
+        },
+        "preview": {
+          "$ref": "#/definitions/CleanupPreview"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "applied"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "dismissed"
+          ]
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "CleanupPreview": {
+      "type": "object",
+      "required": [
+        "after",
+        "before",
+        "changed",
+        "removed_spaces",
+        "session"
+      ],
+      "properties": {
+        "after": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string"
+        },
+        "changed": {
+          "type": "boolean"
+        },
+        "removed_spaces": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      }
+    },
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "HistoryRevisionKind": {
+      "type": "string",
+      "enum": [
+        "original",
+        "mapped",
+        "proposed",
+        "user_edit",
+        "cleaned",
+        "context_changed",
+        "exact_expansion",
+        "restored"
+      ]
+    },
+    "RecognitionConfig": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "hints"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/RecognitionHint"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "RecognitionHint": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "spelling"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "spelling": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "RecognitionReceipt": {
+      "type": "object",
+      "required": [
+        "active_hint_count",
+        "config_revision",
+        "engine_supports_hints",
+        "hints_enabled",
+        "literal",
+        "model_id"
+      ],
+      "properties": {
+        "active_hint_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "config_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        },
+        "engine_supports_hints": {
+          "type": "boolean"
+        },
+        "hints_enabled": {
+          "type": "boolean"
+        },
+        "literal": {
+          "type": "boolean"
+        },
+        "model_id": {
+          "type": "string"
+        }
+      }
+    },
+    "RecognitionSnapshot": {
+      "type": "object",
+      "required": [
+        "config",
+        "revision"
+      ],
+      "properties": {
+        "config": {
+          "$ref": "#/definitions/RecognitionConfig"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint64",
+          "maximum": 9007199254740991.0,
+          "minimum": 0.0
+        }
+      }
+    }
+  }
+}

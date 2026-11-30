@@ -1,0 +1,99 @@
+/* Shortcut recorder: a field-shaped button that holds keycaps. Matches the
+   design system's fields (styles.css) and kbd chips. */
+.shortcut-recorder {
+  position: relative; /* contains the .sr-only live region */
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1);
+}
+/* System clashes and caveats: a warning under the field, never a refusal. */
+.shortcut-warnings {
+  display: flex;
+  flex-basis: 100%;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 340px;
+  color: var(--text-secondary);
+  font-size: var(--fs-footnote);
+  line-height: 1.35;
+}
+.keycaps {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+.keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border: 0.5px solid var(--border);
+  border-radius: var(--r-xs);
+  background: var(--surface-sunken);
+  box-shadow: 0 1px 0 var(--border);
+  color: var(--text);
+  font: var(--fw-medium) var(--fs-footnote) var(--font-sans);
+  line-height: 1;
+}
+.shortcut-recorder .shortcut-field {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-width: 120px;
+  min-height: var(--control-h);
+  padding: 2px var(--sp-2);
+  border: 0.5px solid var(--control-border);
+  border-radius: var(--r-sm);
+  background: var(--control-bg);
+  box-shadow: inset 0 0.5px 1px rgba(0, 0, 0, 0.04);
+  color: var(--text-secondary);
+  font-weight: var(--fw-regular);
+  transition:
+    border-color var(--dur-instant) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+}
+.shortcut-recorder .shortcut-field:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--control-bg);
+}
+.shortcut-recorder .shortcut-field:active:not(:disabled) {
+  transform: scale(var(--press-scale));
+}
+.shortcut-recorder[data-recording="true"] .shortcut-field {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+.shortcut-prompt {
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.shortcut-recorder[data-recording="true"] .shortcut-prompt {
+  color: var(--accent-soft-text);
+}
+.shortcut-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-h);
+  width: var(--control-h);
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-tertiary);
+  border-radius: var(--r-full);
+}
+.shortcut-clear:hover:not(:disabled) {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+@media (prefers-reduced-motion: reduce) {
+  .shortcut-recorder .shortcut-field {
+    transition: none;
+  }
+}

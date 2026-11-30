@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LocalRuntimeId",
+  "description": "A local model app Jargon can start for the user, only on their click.",
+  "type": "string",
+  "enum": [
+    "ollama",
+    "lm_studio"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RecognitionReceipt",
+  "type": "object",
+  "required": [
+    "active_hint_count",
+    "config_revision",
+    "engine_supports_hints",
+    "hints_enabled",
+    "literal",
+    "model_id"
+  ],
+  "properties": {
+    "active_hint_count": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "config_revision": {
+      "type": "integer",
+      "format": "uint64",
+      "maximum": 9007199254740991.0,
+      "minimum": 0.0
+    },
+    "engine_supports_hints": {
+      "type": "boolean"
+    },
+    "hints_enabled": {
+      "type": "boolean"
+    },
+    "literal": {
+      "type": "boolean"
+    },
+    "model_id": {
+      "type": "string"
+    }
+  }
+}

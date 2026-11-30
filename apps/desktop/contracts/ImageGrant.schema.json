@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ImageGrant",
+  "type": "object",
+  "required": [
+    "binding",
+    "consent_revision",
+    "generation",
+    "image_id",
+    "permission_revision",
+    "profile_id",
+    "profile_revision"
+  ],
+  "properties": {
+    "binding": {
+      "$ref": "#/definitions/ModelBinding"
+    },
+    "consent_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "generation": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "image_id": {
+      "type": "string"
+    },
+    "permission_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "profile_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "ModelBinding": {
+      "type": "object",
+      "required": [
+        "adapter_revision",
+        "connection_id",
+        "model_id",
+        "origin",
+        "route_revision"
+      ],
+      "properties": {
+        "adapter_revision": {
+          "type": "string"
+        },
+        "connection_id": {
+          "type": "string"
+        },
+        "model_id": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "origin": {
+          "type": "string"
+        },
+        "route_revision": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

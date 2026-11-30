@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplyStance",
+  "type": "string",
+  "enum": [
+    "unspecified",
+    "accept",
+    "decline",
+    "noncommittal",
+    "custom"
+  ]
+}

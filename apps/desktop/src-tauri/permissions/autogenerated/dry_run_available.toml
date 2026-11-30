@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-dry-run-available"
+description = "Enables the dry_run_available command without any pre-configured scope."
+commands.allow = ["dry_run_available"]
+
+[[permission]]
+identifier = "deny-dry-run-available"
+description = "Denies the dry_run_available command without any pre-configured scope."
+commands.deny = ["dry_run_available"]

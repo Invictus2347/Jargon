@@ -1,0 +1,188 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OcrPreview",
+  "type": "object",
+  "required": [
+    "captured_at_unix_ms",
+    "confirmed",
+    "consent_revision",
+    "id",
+    "included_region_ids",
+    "pixel_height",
+    "pixel_width",
+    "regions",
+    "remaining_ms",
+    "scale_x",
+    "scale_y",
+    "session",
+    "source_app",
+    "source_bounds",
+    "truncated",
+    "uncertainty_notice"
+  ],
+  "properties": {
+    "captured_at_unix_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "confirmed": {
+      "type": "boolean"
+    },
+    "consent_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "id": {
+      "type": "string"
+    },
+    "included_region_ids": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "format": "uint32",
+        "minimum": 0.0
+      }
+    },
+    "pixel_height": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "pixel_width": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/OcrRegion"
+      }
+    },
+    "remaining_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "scale_x": {
+      "type": "number",
+      "format": "double"
+    },
+    "scale_y": {
+      "type": "number",
+      "format": "double"
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    },
+    "source_app": {
+      "type": "string"
+    },
+    "source_bounds": {
+      "$ref": "#/definitions/Rect"
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "uncertainty_notice": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "OcrRegion": {
+      "type": "object",
+      "required": [
+        "confidence",
+        "height",
+        "id",
+        "text",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "confidence": {
+          "type": "number",
+          "format": "float"
+        },
+        "height": {
+          "type": "number",
+          "format": "float"
+        },
+        "id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "text": {
+          "type": "string"
+        },
+        "width": {
+          "type": "number",
+          "format": "float"
+        },
+        "x": {
+          "type": "number",
+          "format": "float"
+        },
+        "y": {
+          "type": "number",
+          "format": "float"
+        }
+      }
+    },
+    "Rect": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

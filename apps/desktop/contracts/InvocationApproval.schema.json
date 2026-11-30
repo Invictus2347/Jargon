@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvocationApproval",
+  "type": "object",
+  "required": [
+    "can_approve",
+    "command",
+    "cwd",
+    "reason",
+    "request_id",
+    "thread_id",
+    "turn_id"
+  ],
+  "properties": {
+    "can_approve": {
+      "type": "boolean"
+    },
+    "command": {
+      "type": "string"
+    },
+    "cwd": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "thread_id": {
+      "type": "string"
+    },
+    "turn_id": {
+      "type": "string"
+    }
+  }
+}

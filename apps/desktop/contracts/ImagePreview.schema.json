@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ImagePreview",
+  "type": "object",
+  "required": [
+    "byte_count",
+    "crop_points",
+    "height",
+    "image_id",
+    "mime",
+    "pixels_per_point_x",
+    "pixels_per_point_y",
+    "preview_confirmed",
+    "remaining_ms",
+    "session",
+    "source_app",
+    "width"
+  ],
+  "properties": {
+    "byte_count": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "crop_points": {
+      "$ref": "#/definitions/Rect"
+    },
+    "height": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "image_id": {
+      "type": "string"
+    },
+    "mime": {
+      "type": "string"
+    },
+    "pixels_per_point_x": {
+      "type": "number",
+      "format": "double"
+    },
+    "pixels_per_point_y": {
+      "type": "number",
+      "format": "double"
+    },
+    "preview_confirmed": {
+      "type": "boolean"
+    },
+    "remaining_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    },
+    "source_app": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Rect": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

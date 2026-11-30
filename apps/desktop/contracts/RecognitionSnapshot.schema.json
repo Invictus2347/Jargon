@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RecognitionSnapshot",
+  "type": "object",
+  "required": [
+    "config",
+    "revision"
+  ],
+  "properties": {
+    "config": {
+      "$ref": "#/definitions/RecognitionConfig"
+    },
+    "revision": {
+      "type": "integer",
+      "format": "uint64",
+      "maximum": 9007199254740991.0,
+      "minimum": 0.0
+    }
+  },
+  "definitions": {
+    "RecognitionConfig": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "hints"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/RecognitionHint"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "RecognitionHint": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "spelling"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "spelling": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

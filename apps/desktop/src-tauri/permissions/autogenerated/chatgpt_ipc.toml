@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-chatgpt-ipc"
+description = "Enables the chatgpt_ipc command without any pre-configured scope."
+commands.allow = ["chatgpt_ipc"]
+
+[[permission]]
+identifier = "deny-chatgpt-ipc"
+description = "Denies the chatgpt_ipc command without any pre-configured scope."
+commands.deny = ["chatgpt_ipc"]

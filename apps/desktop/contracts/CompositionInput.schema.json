@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CompositionInput",
+  "type": "object",
+  "required": [
+    "baseline",
+    "copy_only",
+    "level",
+    "model",
+    "perspective",
+    "route",
+    "screenshot"
+  ],
+  "properties": {
+    "baseline": {
+      "type": "string"
+    },
+    "copy_only": {
+      "type": "boolean"
+    },
+    "level": {
+      "$ref": "#/definitions/Level"
+    },
+    "model": {
+      "type": "string"
+    },
+    "perspective": {
+      "type": "string"
+    },
+    "profile": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ProfileReceipt"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "route": {
+      "type": "string"
+    },
+    "screenshot": {
+      "description": "The request carries a screenshot of the window, so the result says so.",
+      "type": "boolean"
+    }
+  },
+  "definitions": {
+    "Level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "ProfileReceipt": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "revision",
+        "scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "scope": {
+          "$ref": "#/definitions/ProfileScope"
+        }
+      }
+    },
+    "ProfileScope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "personal"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "domain"
+              ]
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

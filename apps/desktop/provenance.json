@@ -1,0 +1,83 @@
+{
+  "foundation": {
+    "repository": "https://github.com/cjpais/Handy",
+    "commit": "ba10ce1943ef34e93c09494027fc0b9ced2e8a44",
+    "license": "MIT",
+    "notice": "licenses/Handy-MIT.txt",
+    "adapted": [
+      {
+        "upstream": "vite.config.ts",
+        "local": "vite.config.ts",
+        "scope": "Tauri fixed-port/watch configuration; one main entry and React plugin retained, overlays/Tailwind/aliases removed."
+      },
+      {
+        "upstream": "src/main.tsx",
+        "local": "src/main.tsx",
+        "scope": "React 18 StrictMode/root bootstrap; all model/theme/plugin startup effects removed."
+      },
+      {
+        "upstream": "src-tauri/src/main.rs",
+        "local": "src-tauri/src/main.rs",
+        "scope": "Rust executable bootstrap; session, runtime and privacy wiring newly authored."
+      },
+      {
+        "upstream": "package.json and src-tauri/Cargo.toml",
+        "local": "package.json and src-tauri/Cargo.toml",
+        "scope": "React 18.3.1, Vite 6.4.1 and Tauri 2 foundation versions retained and pinned; independent dependency set and lockfiles."
+      },
+      {
+        "upstream": "src-tauri/src/audio_toolkit/audio/recorder.rs",
+        "local": "crates/jargon-capture",
+        "scope": "Command worker, CPAL typed callback, SPSC transport and stop-boundary acknowledgement pattern, adapted into a narrower API. VAD, resampling, model handling, visualization, device caching, logging and settings not imported. Notice: crates/jargon-capture/Handy-MIT.txt."
+      },
+      {
+        "upstream": "input.rs",
+        "local": "crates/jargon-insertion/native/insertion.m",
+        "scope": "Layout-aware Command+V key lookup, ported to Objective-C."
+      }
+    ],
+    "excluded": [
+      "actions",
+      "transcription",
+      "model managers and weights",
+      "history and settings persistence",
+      "updater",
+      "telemetry/logging",
+      "global shortcuts and tray",
+      "permissions plugins",
+      "provider integrations"
+    ]
+  },
+  "models": {
+    "bundled": [],
+    "speech_downloaded_by_app": [
+      "parakeet-tdt-0.6b-v3-int8",
+      "whisper-small-f16",
+      "whisper-medium-q4_1",
+      "whisper-large-v3-turbo-f16",
+      "whisper-large-v3-q5_0"
+    ],
+    "rewrite_downloaded_by_app": [
+      "qwen3-4b-instruct2507-q4km-v1",
+      "qwen25-1_5b-q4km-v1",
+      "granite-4_0-micro-q4km-v1",
+      "phi-4-mini-instruct-q4km-v1",
+      "mistral-7b-instruct-v0_3-q4km-v1",
+      "qwen25-7b-instruct-q4km-v1"
+    ],
+    "license_review": "Artifact URLs, hashes and upstream license metadata are pinned in crates/jargon-speech/src/catalog.rs and crates/jargon-bundled-rewrite/src/catalog.rs. Weights are downloaded or imported by the user and are never included in the app or the repository."
+  },
+  "brand": {
+    "source": "../../brand/forest",
+    "assets": ["app-icon.svg", "monogram.svg"],
+    "status": "No trademark or third-party licensing clearance asserted.",
+    "icon_generation": "Tauri CLI icon command from app-icon.svg; macOS PNG/ICNS outputs only."
+  },
+  "identity": {
+    "bundle": "com.jargon.desktop",
+    "executable": "jargon-desktop",
+    "product": "Jargon",
+    "telemetry": null,
+    "persistent_app_data": true
+  }
+}

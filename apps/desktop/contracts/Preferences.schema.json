@@ -1,0 +1,407 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Preferences",
+  "type": "object",
+  "properties": {
+    "auto_send": {
+      "default": {
+        "anthropic": false,
+        "antigravity": false,
+        "chatgpt": false,
+        "claude_code": false,
+        "codex": false,
+        "copilot": false,
+        "cursor": false,
+        "gemini": false,
+        "grok": false,
+        "kimi": false,
+        "openai": false,
+        "opencode": false,
+        "openrouter": false,
+        "qwen": false
+      },
+      "allOf": [
+        {
+          "$ref": "#/definitions/AutoSend"
+        }
+      ]
+    },
+    "cancel_shortcut": {
+      "default": "Escape",
+      "type": "string"
+    },
+    "command_review_before_insert": {
+      "description": "Command shortcut: stop at the review panel instead of pasting the result at the cursor. Off by default.",
+      "default": false,
+      "type": "boolean"
+    },
+    "context_enabled": {
+      "default": false,
+      "type": "boolean"
+    },
+    "context_share_route": {
+      "description": "The one rewriter the user approved to receive captured screen text, as a native route key. A different rewriter never inherits this approval.",
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contextual_capture_enabled": {
+      "default": false,
+      "type": "boolean"
+    },
+    "contextual_shortcut": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contextual_source": {
+      "default": "readable_text",
+      "allOf": [
+        {
+          "$ref": "#/definitions/ContextualSource"
+        }
+      ]
+    },
+    "custom_role_id": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "custom_roles": {
+      "description": "User-authored Prompt-mode roles, selected with `perspective: custom`.",
+      "default": [],
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/CustomRole"
+      }
+    },
+    "dictation_shortcut": {
+      "default": "Control+Shift+Space",
+      "type": "string"
+    },
+    "enhancement_level": {
+      "default": "low",
+      "allOf": [
+        {
+          "$ref": "#/definitions/EnhancementLevel"
+        }
+      ]
+    },
+    "external_trigger": {
+      "default": false,
+      "type": "boolean"
+    },
+    "history_days": {
+      "default": 7,
+      "type": "integer",
+      "format": "uint8",
+      "minimum": 0.0
+    },
+    "history_enabled": {
+      "default": false,
+      "type": "boolean"
+    },
+    "input_device_id": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "locale": {
+      "default": "en-US",
+      "type": "string"
+    },
+    "mapping_domain": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mappings_enabled": {
+      "default": true,
+      "type": "boolean"
+    },
+    "mode": {
+      "default": "dictate",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Mode"
+        }
+      ]
+    },
+    "open_at_login": {
+      "default": false,
+      "type": "boolean"
+    },
+    "output_intent": {
+      "default": "fluent_writing",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Intent"
+        }
+      ]
+    },
+    "perspective": {
+      "default": "auto",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Perspective"
+        }
+      ]
+    },
+    "plain_shortcut": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prompt_shortcut": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "shortcut_behavior": {
+      "default": "hold",
+      "allOf": [
+        {
+          "$ref": "#/definitions/ShortcutBehavior"
+        }
+      ]
+    },
+    "shortcut_defaults_version": {
+      "description": "Which generation of default shortcuts this profile has adopted. Absent in older saved data, which therefore reads as 0 and is migrated once.",
+      "default": 0,
+      "type": "integer",
+      "format": "uint8",
+      "minimum": 0.0
+    },
+    "style_rules": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/StyleRule"
+      }
+    },
+    "text_format": {
+      "default": "preserve",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Format"
+        }
+      ]
+    },
+    "text_length": {
+      "default": "preserve",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Length"
+        }
+      ]
+    },
+    "tone": {
+      "default": "preserve",
+      "allOf": [
+        {
+          "$ref": "#/definitions/Tone"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "AutoSend": {
+      "description": "Per-provider opt-in: hotkey rewrites are sent without the Send step. Every route is off until the user turns it on, including the user's own installed CLI: that route is opt-in and stays off the hotkey path until the user allows it. Until then a hotkey rewrite waits for the Send step.",
+      "type": "object",
+      "properties": {
+        "anthropic": {
+          "default": false,
+          "type": "boolean"
+        },
+        "antigravity": {
+          "default": false,
+          "type": "boolean"
+        },
+        "chatgpt": {
+          "default": false,
+          "type": "boolean"
+        },
+        "claude_code": {
+          "default": false,
+          "type": "boolean"
+        },
+        "codex": {
+          "default": false,
+          "type": "boolean"
+        },
+        "copilot": {
+          "default": false,
+          "type": "boolean"
+        },
+        "cursor": {
+          "default": false,
+          "type": "boolean"
+        },
+        "gemini": {
+          "default": false,
+          "type": "boolean"
+        },
+        "grok": {
+          "default": false,
+          "type": "boolean"
+        },
+        "kimi": {
+          "default": false,
+          "type": "boolean"
+        },
+        "openai": {
+          "default": false,
+          "type": "boolean"
+        },
+        "opencode": {
+          "default": false,
+          "type": "boolean"
+        },
+        "openrouter": {
+          "default": false,
+          "type": "boolean"
+        },
+        "qwen": {
+          "default": false,
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ContextualSource": {
+      "type": "string",
+      "enum": [
+        "readable_text",
+        "screenshot"
+      ]
+    },
+    "CustomRole": {
+      "description": "A user-authored Prompt-mode role. The brief is the user's own setting and is framed beneath the built-in policy; it cannot replace that policy.",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "prompt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "EnhancementLevel": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "Mode": {
+      "type": "string",
+      "enum": [
+        "dictate",
+        "jargon"
+      ]
+    },
+    "Perspective": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "ShortcutBehavior": {
+      "type": "string",
+      "enum": [
+        "hold",
+        "toggle"
+      ]
+    },
+    "StyleRule": {
+      "type": "object",
+      "required": [
+        "body",
+        "enabled",
+        "id"
+      ],
+      "properties": {
+        "body": {
+          "type": "string"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionConnection",
+  "description": "Renderer may approve only the exact native-selected connection it was shown.",
+  "type": "object",
+  "required": [
+    "connection_nonce",
+    "consent_revision",
+    "model",
+    "model_revision",
+    "origin",
+    "profile_id",
+    "route",
+    "settings_revision"
+  ],
+  "properties": {
+    "connection_nonce": {
+      "type": "string"
+    },
+    "consent_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "model": {
+      "type": "string"
+    },
+    "model_revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "origin": {
+      "type": "string"
+    },
+    "profile_id": {
+      "type": "string"
+    },
+    "route": {
+      "type": "string"
+    },
+    "settings_revision": {
+      "type": "integer",
+      "format": "uint64",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false
+}

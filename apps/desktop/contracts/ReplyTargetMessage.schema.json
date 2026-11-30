@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplyTargetMessage",
+  "description": "The message being answered, as read natively from the source window.",
+  "type": "object",
+  "required": [
+    "basis",
+    "body",
+    "collapsed",
+    "from_user",
+    "index",
+    "total"
+  ],
+  "properties": {
+    "basis": {
+      "$ref": "#/definitions/ReplyTargetBasis"
+    },
+    "body": {
+      "type": "string"
+    },
+    "collapsed": {
+      "description": "True when only a preview of the message was readable.",
+      "type": "boolean"
+    },
+    "from_user": {
+      "description": "True when the user wrote this message; the reply is then a follow-up, not an answer.",
+      "type": "boolean"
+    },
+    "index": {
+      "description": "1-based position in the whole thread.",
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "recipients": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sender_email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sender_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "total": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "ReplyTargetBasis": {
+      "description": "Why this message is the one being answered.",
+      "oneOf": [
+        {
+          "description": "The user's focus was inside this message.",
+          "type": "string",
+          "enum": [
+            "focused_message"
+          ]
+        },
+        {
+          "description": "The reply box the user has open sits directly under this message.",
+          "type": "string",
+          "enum": [
+            "reply_box"
+          ]
+        },
+        {
+          "description": "Nothing inside a message had focus, so this is the last message of the thread.",
+          "type": "string",
+          "enum": [
+            "latest_message"
+          ]
+        }
+      ]
+    }
+  }
+}

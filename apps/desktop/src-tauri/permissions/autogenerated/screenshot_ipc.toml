@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-screenshot-ipc"
+description = "Enables the screenshot_ipc command without any pre-configured scope."
+commands.allow = ["screenshot_ipc"]
+
+[[permission]]
+identifier = "deny-screenshot-ipc"
+description = "Denies the screenshot_ipc command without any pre-configured scope."
+commands.deny = ["screenshot_ipc"]

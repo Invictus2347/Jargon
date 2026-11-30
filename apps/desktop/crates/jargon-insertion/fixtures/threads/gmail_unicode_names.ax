@@ -1,0 +1,21 @@
+# app: com.google.Chrome
+# title: Réservation - sam.ortega@example.invalid - Gmail
+# target.index: 2/2
+# target.sender: Zoë Müller
+# target.body_contains: Café
+# participant: Zoë Müller
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Åsa Lindgren"
+    AXStaticText .go "<asa.lindgren@example.invalid>"
+    AXStaticText .g3 "Oct 20, 9:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Pouvez-vous réserver une table pour six personnes ?"
+  AXGroup .adn
+    AXStaticText .gD "Zoë Müller"
+    AXStaticText .go "<zoe.muller@example.invalid>"
+    AXStaticText .g3 "Oct 20, 9:30 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Café de la Gare est complet, mais Chez Léon a de la place à 19 h."

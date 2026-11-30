@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionContextPreview",
+  "type": "object",
+  "required": [
+    "age_ms",
+    "captured_unix_ms",
+    "context_id",
+    "document_label",
+    "selected_utf16_length",
+    "selected_utf16_start",
+    "source_app",
+    "text",
+    "truncated"
+  ],
+  "properties": {
+    "age_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "bounds": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/SelectionBounds"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "captured_unix_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "context_id": {
+      "type": "string"
+    },
+    "document_label": {
+      "type": "string"
+    },
+    "selected_utf16_length": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "selected_utf16_start": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "source_app": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "truncated": {
+      "type": "boolean"
+    }
+  },
+  "definitions": {
+    "SelectionBounds": {
+      "type": "object",
+      "required": [
+        "height",
+        "width",
+        "x",
+        "y"
+      ],
+      "properties": {
+        "height": {
+          "type": "number",
+          "format": "double"
+        },
+        "width": {
+          "type": "number",
+          "format": "double"
+        },
+        "x": {
+          "type": "number",
+          "format": "double"
+        },
+        "y": {
+          "type": "number",
+          "format": "double"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

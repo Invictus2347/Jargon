@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvocationReview",
+  "type": "object",
+  "required": [
+    "account",
+    "expires_in_ms",
+    "plan_id",
+    "project",
+    "request",
+    "scope",
+    "session",
+    "skill_name"
+  ],
+  "properties": {
+    "account": {
+      "type": "string"
+    },
+    "expires_in_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "project": {
+      "type": "string"
+    },
+    "request": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    },
+    "skill_name": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

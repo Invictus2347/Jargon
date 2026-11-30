@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SelectionError",
+  "type": "string",
+  "enum": [
+    "disabled",
+    "consent_required",
+    "permission_required",
+    "source_denied",
+    "sensitive_source",
+    "source_changed",
+    "empty_selection",
+    "unsupported_selection",
+    "deadline",
+    "cancelled",
+    "expired",
+    "policy_changed",
+    "route_changed",
+    "invalid_input",
+    "unavailable"
+  ]
+}

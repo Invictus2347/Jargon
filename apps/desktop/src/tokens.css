@@ -1,0 +1,208 @@
+/*
+ * Jargon design tokens (Forest). The single source of truth for colour, type,
+ * spacing, radii, elevation and motion. Style with these custom properties
+ * only: no hardcoded colours, fonts, durations or curves.
+ *
+ * Dark mode lives in a top-level `prefers-color-scheme` block so the browser
+ * preview's `theme=` switch can force it.
+ */
+:root {
+  /* Type */
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue",
+    sans-serif;
+  --font-display:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue",
+    sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --fs-caption: 11px; /* badges, footnotes */
+  --fs-footnote: 12px; /* secondary row text */
+  --fs-body: 13px; /* macOS control text: rows, buttons, inputs */
+  --fs-callout: 14px; /* editable prose (drafts, transcripts) */
+  --fs-title3: 15px; /* card titles */
+  --fs-title2: 17px; /* hero sub-headings */
+  --fs-title1: 22px;
+  --fs-large: 28px; /* page title */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  /* Tracking tightens as size grows (Apple optical tracking). */
+  --track-large: -0.022em;
+  --track-title: -0.014em;
+  --track-body: -0.006em;
+  --track-caption: 0.01em;
+  --track-eyebrow: 0.06em;
+  --lh-tight: 1.15;
+  --lh-snug: 1.3;
+  --lh-body: 1.45;
+  --lh-prose: 1.6;
+
+  /* Spacing (4pt grid) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-7: 32px;
+  --sp-8: 40px;
+  --sp-9: 56px;
+
+  /* Radii (nested radius = outer - padding) */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 10px;
+  --r-xl: 14px;
+  --r-full: 999px;
+
+  /* Sizes */
+  --control-h: 28px;
+  --control-h-lg: 34px;
+  --row-min-h: 44px;
+  --sidebar-w: 216px;
+  /* The main window uses an overlay title bar: keep this much clear space at
+     the top-left for the traffic lights, and mark drag areas with
+     data-tauri-drag-region. */
+  --titlebar-h: 52px;
+  --content-max: 720px;
+
+  /* Motion (Emil): strong custom curves, UI under 300ms, never ease-in. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-standard: ease;
+  --dur-instant: 100ms; /* colour/hover */
+  --dur-press: 140ms; /* :active scale */
+  --dur-fast: 180ms; /* small popovers, toggles */
+  --dur-base: 220ms; /* disclosures, page fade */
+  --dur-slow: 300ms; /* sheets */
+  --press-scale: 0.97;
+
+  /* Colour: Forest light */
+  --bg: #f5f8f6;
+  --bg-sidebar: #e9efec;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #eef3f1;
+  --surface-hover: rgba(28, 61, 51, 0.055);
+  --surface-pressed: rgba(28, 61, 51, 0.09);
+  --fill-selected: #d4dfda;
+  --text: #1c3d33;
+  --text-body: #2b493e;
+  --text-secondary: #5c7468;
+  --text-tertiary: #8a9b93;
+  --separator: #e4ebe8;
+  --border: #d7e1dc;
+  --border-strong: #bccdc5;
+  --control-bg: #ffffff;
+  --control-border: #c9d7d0;
+  --accent: #1c3d33;
+  --accent-hover: #2a5244;
+  --accent-pressed: #142e26;
+  --on-accent: #f0f6f3;
+  --accent-soft: #e2ede8;
+  --switch-on: #2c7a55; /* toggles: a confident brand green, not the ink */
+  --switch-off: #c4d1ca; /* off track: a clear step above the card, below the knob */
+  --accent-soft-text: #2d5a49;
+  --focus-ring: rgba(62, 128, 100, 0.42);
+  /* Solid keyboard-focus outline: >= 4.4:1 on bg, surface, sidebar and
+     selected fills (WCAG 1.4.11 asks 3:1). The soft halo above is decoration. */
+  --focus-outline: #25704d;
+  --positive: #2e7a52;
+  --positive-soft: #e0f0e6;
+  --caution: #94571f;
+  --caution-soft: #f7ecdc;
+  --danger: #a6402d;
+  --danger-soft: #fbebe6;
+  --recording: #c4473a;
+  --scrim: rgba(17, 33, 27, 0.28);
+  --shadow-1: 0 1px 1.5px rgba(20, 45, 37, 0.05);
+  --shadow-2:
+    0 1px 2px rgba(20, 45, 37, 0.05), 0 4px 14px rgba(20, 45, 37, 0.06);
+  --shadow-pop:
+    0 0 0 0.5px rgba(20, 45, 37, 0.12), 0 12px 32px rgba(20, 45, 37, 0.16);
+  --highlight: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+
+  /* Recording pill. The native pill is always a dark capsule (shell.m forces
+     the dark appearance), so these hold in both themes and have no dark
+     override. Bar color names the mode; green only after a confirmed paste.
+     shell.m mirrors these values: keep the two in step. */
+  --pill-surface: rgba(30, 30, 32, 0.78);
+  --pill-edge: rgba(255, 255, 255, 0.14);
+  --pill-label: rgba(255, 255, 255, 0.86);
+  --pill-secondary: rgba(255, 255, 255, 0.55);
+  --pill-dictate: #ffffff;
+  --pill-prompt: #0a84ff;
+  --pill-command: #ff9f0a;
+  --pill-success: #30d158;
+  --pill-clipping: #ff453a;
+
+  /* Short aliases some components use. Prefer the semantic names above in
+     new code. */
+  --forest: var(--text);
+  --chalk: var(--bg);
+  --sage: #97aaa0;
+  --secondary: var(--text-secondary);
+  --line: var(--border);
+  --sidebar: var(--bg-sidebar);
+  --muted-surface: var(--surface-sunken);
+  --control: var(--control-bg);
+  --hover: var(--surface-hover);
+  --selected: var(--fill-selected);
+  --error-surface: var(--danger-soft);
+  --error-line: var(--danger);
+  --error-text: var(--danger);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141a17;
+    --bg-sidebar: #1a221f;
+    --surface: #1e2824;
+    --surface-raised: #24302b;
+    --surface-sunken: #18201d;
+    --surface-hover: rgba(225, 240, 232, 0.06);
+    --surface-pressed: rgba(225, 240, 232, 0.1);
+    --fill-selected: #2b3933;
+    --text: #e9f1ed;
+    --text-body: #d2ddd7;
+    --text-secondary: #97aba1;
+    --text-tertiary: #6c7f76;
+    --separator: #29342f;
+    --border: #2d3a34;
+    --border-strong: #3e4e47;
+    --control-bg: #27332e;
+    --control-border: #3a4943;
+    --accent: #a6d1ba;
+    --accent-hover: #bbdfcb;
+    --accent-pressed: #90c0a6;
+    --on-accent: #0f231a;
+    --accent-soft: #233630;
+    --switch-on: #4fa77a;
+    --switch-off: rgba(255, 255, 255, 0.16);
+    --accent-soft-text: #b4dac5;
+    --focus-ring: rgba(150, 210, 178, 0.45);
+    --focus-outline: #8fd0ad;
+    --positive: #8dcfa5;
+    --positive-soft: #1d3328;
+    --caution: #e6ae78;
+    --caution-soft: #372a1d;
+    --danger: #ef9f8b;
+    --danger-soft: #3a231e;
+    --recording: #f07a6a;
+    --scrim: rgba(0, 0, 0, 0.45);
+    --shadow-1: 0 1px 1.5px rgba(0, 0, 0, 0.25);
+    --shadow-2: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.25);
+    --shadow-pop:
+      0 0 0 0.5px rgba(255, 255, 255, 0.08), 0 14px 36px rgba(0, 0, 0, 0.45);
+    --highlight: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --press-scale: 1;
+  }
+}

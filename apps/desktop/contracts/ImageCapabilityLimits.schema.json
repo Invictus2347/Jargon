@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ImageCapabilityLimits",
+  "type": "object",
+  "required": [
+    "estimator_revision",
+    "max_bytes",
+    "max_edge",
+    "max_images",
+    "max_pixels",
+    "max_wire_bytes",
+    "mime_types",
+    "preprocessing_revision"
+  ],
+  "properties": {
+    "estimator_revision": {
+      "type": "string"
+    },
+    "max_bytes": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "max_edge": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "max_images": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "max_pixels": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "max_wire_bytes": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "mime_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "preprocessing_revision": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

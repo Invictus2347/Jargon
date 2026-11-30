@@ -1,0 +1,492 @@
+.composition-panel {
+  color: var(--text-body);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.composition-panel p,
+.composition-panel li {
+  line-height: var(--lh-body);
+}
+.composition-panel fieldset {
+  padding: var(--sp-4);
+  margin: var(--sp-5) 0;
+}
+.composition-panel label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0 0 var(--sp-4);
+}
+.composition-panel input:not([type="checkbox"]) {
+  width: 100%;
+}
+.composition-panel .composition-check {
+  flex-direction: row;
+  align-items: center;
+}
+.composition-panel {
+  margin-bottom: var(--sp-6);
+}
+.composition-status {
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  margin: 0 var(--sp-1) var(--sp-2);
+}
+.composition-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-3);
+  align-items: stretch;
+}
+.composition-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-1);
+  overflow: hidden;
+}
+.composition-card > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  min-height: var(--row-min-h);
+  padding: 4px var(--sp-3) 4px var(--sp-4);
+  border-bottom: 0.5px solid var(--separator);
+}
+.composition-card > header h3 {
+  margin: 0;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--track-eyebrow);
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+.composition-card > :not(header) {
+  margin: 0;
+  padding: var(--sp-3) var(--sp-4);
+}
+.composition-card pre {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  background: transparent;
+  border: none;
+  padding: 0;
+  min-height: 0;
+  margin: 0;
+}
+.composition-card .jargon-processing-frame,
+.composition-card .jargon-revision {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+}
+.composition-empty {
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.composition-panel mark {
+  background: var(--accent-soft);
+  color: var(--text);
+}
+.composition-actions {
+  display: flex;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-top: var(--sp-3);
+}
+.composition-panel > p,
+.composition-panel > section:not(.composition-card),
+.composition-panel .composition-notice {
+  margin-top: var(--sp-3);
+}
+.composition-panel > section:not(.composition-card) h3 {
+  margin: 0 0 var(--sp-1);
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+.composition-panel > section:not(.composition-card),
+.composition-panel > p {
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.composition-panel > section:not(.composition-card) ul {
+  margin: 0;
+  padding-left: var(--sp-4);
+}
+.composition-notice {
+  background: var(--caution-soft);
+  color: var(--text-body);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--r-md);
+  font-size: var(--fs-footnote);
+}
+.composition-error {
+  color: var(--danger);
+  background: var(--danger-soft);
+  padding: var(--sp-3);
+  border-radius: var(--r-md);
+}
+.composition-details {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: var(--sp-2);
+}
+.composition-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.composition-metadata {
+  font-size: var(--fs-footnote);
+}
+.composition-choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.composition-choices button {
+  text-align: left;
+  white-space: normal;
+}
+@media (max-width: 760px) {
+  .composition-columns {
+    grid-template-columns: 1fr;
+  }
+  .composition-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Provider setup panes (inside a provider row expander) */
+.pane > .section {
+  margin-bottom: var(--sp-4);
+}
+.pane > .section:last-child {
+  margin-bottom: 0;
+}
+/* Two panes stacked (Bundled models, then Ollama / LM Studio) get the normal
+   card gap; the sibling rules on row-disclosure miss them behind the wrapper. */
+.pane + .pane {
+  margin-top: var(--sp-3);
+}
+fieldset.group,
+fieldset.pane-fieldset {
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+fieldset.pane-fieldset {
+  border: none;
+  border-radius: 0;
+  background: none;
+}
+.row-control > input.pane-field,
+.row > input.pane-field {
+  width: 220px;
+}
+.row-control > input.pane-field-short {
+  width: 96px;
+}
+.pane .composition-error {
+  margin: var(--sp-2) 0 0;
+  font-size: var(--fs-footnote);
+}
+.pane .composition-error p {
+  margin: 0;
+}
+.pane .row-label small[role="status"]:empty {
+  display: none;
+}
+.pane .pane-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.pane .pane-links a {
+  font-size: var(--fs-footnote);
+}
+.pane progress {
+  width: 100%;
+}
+.pane .group > .pane-actions {
+  border-top: 0.5px solid var(--separator);
+}
+.pane > .pane {
+  margin-bottom: var(--sp-4);
+}
+.pane > .pane:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Compact context / tool rows (Add context, More tools) ---------- */
+.disclosure-body:has(> .ctx-pane),
+details.row-disclosure > .disclosure-body:has(> .ctx-pane) {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0 0 var(--r-lg) var(--r-lg);
+}
+.disclosure-body > .ctx-pane + .ctx-pane {
+  margin-top: 0;
+  border-top: 0.5px solid var(--separator);
+}
+.ctx-pane {
+  display: block;
+  min-width: 0;
+}
+.ctx-pane > details.row-expander + .ctx-detail,
+.ctx-pane > .row + .ctx-detail,
+.ctx-pane > section > .row + .ctx-detail,
+.ctx-pane > section + .ctx-detail,
+.ctx-pane > .ctx-detail + .ctx-detail {
+  border-top: 0.5px solid var(--separator);
+}
+.ctx-pane .row-label {
+  flex: 1;
+}
+.ctx-pane .row-label small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ctx-pane .row.with-icon {
+  gap: var(--sp-3);
+}
+.ctx-pane details.row-expander > summary.row {
+  list-style: none;
+}
+.ctx-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  background: var(--surface-sunken);
+  min-width: 0;
+}
+.ctx-pane > section > .ctx-detail,
+.ctx-pane > .ctx-detail {
+  border-top: 0.5px solid var(--separator);
+}
+.ctx-pane details.row-expander > .disclosure-body.ctx-detail {
+  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+}
+.ctx-detail section,
+.ctx-detail form,
+.ctx-detail .ctx-detail-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  margin: 0;
+  min-width: 0;
+}
+.ctx-detail > button,
+.ctx-detail section > button {
+  align-self: flex-start;
+}
+.ctx-detail p,
+.ctx-detail li,
+.ctx-detail dd,
+.ctx-detail dt {
+  margin: 0;
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  line-height: var(--lh-snug);
+}
+.ctx-detail h3,
+.ctx-detail h4 {
+  margin: 0;
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-semibold);
+  color: var(--text);
+}
+.ctx-detail label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0;
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.ctx-detail label.inline {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.ctx-detail label.inline:has(> input[type="checkbox"]) {
+  align-items: flex-start;
+}
+.ctx-detail label.ocr-region {
+  white-space: pre-wrap;
+  color: var(--text-body);
+}
+.ctx-detail input:not([type="checkbox"]),
+.ctx-detail textarea {
+  width: 100%;
+}
+.ctx-detail label.inline select,
+.ctx-detail label.inline input:not([type="checkbox"]) {
+  width: auto;
+}
+.ctx-detail textarea {
+  min-height: 64px;
+}
+.ctx-detail pre {
+  max-height: 14rem;
+  overflow: auto;
+  user-select: text;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  background: var(--surface);
+}
+.ctx-detail fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  margin: 0;
+  min-width: 0;
+}
+.ctx-detail fieldset.crop-fields {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.ctx-detail fieldset.crop-fields input {
+  width: 72px;
+}
+.ctx-detail img {
+  border-radius: var(--r-md);
+}
+.ctx-detail dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--sp-1) var(--sp-3);
+  margin: 0;
+}
+.ctx-detail dd {
+  overflow-wrap: anywhere;
+}
+.ctx-detail details > summary {
+  min-height: 0;
+  font-size: var(--fs-footnote);
+  color: var(--accent-soft-text);
+}
+.ctx-detail .actions {
+  gap: var(--sp-2);
+  margin: 0;
+}
+.ctx-detail .actions > button.quiet:first-child {
+  margin-left: calc(var(--sp-3) * -1);
+}
+/* The cleanup controls own their markup; their intro lives in the row tooltip. */
+.ctx-detail .recognition-cleanup > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.ctx-detail .recognition-cleanup > h3 + p {
+  display: none;
+}
+.ctx-detail .cleanup-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+@media (forced-colors: active) {
+  .ctx-detail pre {
+    color: CanvasText;
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+}
+
+/* Provider pages: everything past the key sits in one flat Details list. */
+details.provider-details > .disclosure-body {
+  padding: var(--sp-2) var(--sp-4) var(--sp-4);
+}
+details.provider-details .group {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  border-radius: 0;
+}
+details.provider-details .group .row {
+  padding-left: 0;
+  padding-right: 0;
+}
+details.provider-details .detail-label {
+  margin: var(--sp-3) 0 var(--sp-1);
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+
+/* ChatGPT first-sign-in notice (OpenAI plan-usage UI guidelines). */
+.plan-notice-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-4);
+  background: var(--scrim);
+}
+.plan-notice {
+  width: min(380px, 100%);
+  padding: var(--sp-4);
+  display: grid;
+  gap: var(--sp-3);
+  justify-items: start;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-raised);
+  box-shadow: var(--shadow-pop);
+  color: var(--text-body);
+}
+.plan-notice h3 {
+  margin: 0;
+  font-size: var(--fs-title3);
+  color: var(--text);
+}
+.plan-notice p {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.about-subscriptions ul {
+  margin: var(--sp-2) 0 0;
+  padding-left: var(--sp-5, 20px);
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  line-height: var(--lh-body);
+}
+
+.plan-limit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  padding: var(--sp-3);
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-sunken);
+  font-size: var(--fs-body);
+}
+.plan-limit-action {
+  margin-left: auto;
+  padding: 4px var(--sp-3);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+  font-weight: var(--fw-medium);
+}

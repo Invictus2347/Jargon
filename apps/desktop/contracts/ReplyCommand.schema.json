@@ -1,0 +1,270 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplyCommand",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "get"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "connection",
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "connection": {
+          "$ref": "#/definitions/SelectionConnection"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "grant"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "revoke"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "confirmed_single_message",
+        "kind",
+        "session",
+        "source_kind",
+        "text"
+      ],
+      "properties": {
+        "confirmed_single_message": {
+          "type": "boolean"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "set_manual_source"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "source_kind": {
+          "$ref": "#/definitions/ReplySourceKind"
+        },
+        "text": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "end",
+        "kind",
+        "session",
+        "start"
+      ],
+      "properties": {
+        "end": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "choose_span"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "start": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session",
+        "stance"
+      ],
+      "properties": {
+        "custom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "set_stance"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        },
+        "stance": {
+          "$ref": "#/definitions/ReplyStance"
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "kind",
+        "session"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "omit"
+          ]
+        },
+        "session": {
+          "$ref": "#/definitions/DictationKey"
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "ReplySourceKind": {
+      "type": "string",
+      "enum": [
+        "message",
+        "email",
+        "chat",
+        "document",
+        "unknown"
+      ]
+    },
+    "ReplyStance": {
+      "type": "string",
+      "enum": [
+        "unspecified",
+        "accept",
+        "decline",
+        "noncommittal",
+        "custom"
+      ]
+    },
+    "SelectionConnection": {
+      "description": "Renderer may approve only the exact native-selected connection it was shown.",
+      "type": "object",
+      "required": [
+        "connection_nonce",
+        "consent_revision",
+        "model",
+        "model_revision",
+        "origin",
+        "profile_id",
+        "route",
+        "settings_revision"
+      ],
+      "properties": {
+        "connection_nonce": {
+          "type": "string"
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "model": {
+          "type": "string"
+        },
+        "model_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "origin": {
+          "type": "string"
+        },
+        "profile_id": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "settings_revision": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

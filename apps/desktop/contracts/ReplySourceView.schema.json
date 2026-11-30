@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReplySourceView",
+  "type": "object",
+  "required": [
+    "age_ms",
+    "context_id",
+    "label",
+    "method",
+    "source_kind",
+    "text"
+  ],
+  "properties": {
+    "age_ms": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "chosen_end": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "chosen_start": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "context_id": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "source_kind": {
+      "$ref": "#/definitions/ReplySourceKind"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "ReplySourceKind": {
+      "type": "string",
+      "enum": [
+        "message",
+        "email",
+        "chat",
+        "document",
+        "unknown"
+      ]
+    }
+  }
+}

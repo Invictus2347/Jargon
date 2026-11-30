@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ManualCapability",
+  "type": "object",
+  "required": [
+    "arguments",
+    "description",
+    "grammar",
+    "kind",
+    "name",
+    "permission_notes",
+    "risk_note"
+  ],
+  "properties": {
+    "arguments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ArgumentField"
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "grammar": {
+      "$ref": "#/definitions/GrammarMetadata"
+    },
+    "kind": {
+      "$ref": "#/definitions/CapabilityKind"
+    },
+    "name": {
+      "type": "string"
+    },
+    "permission_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "ArgumentField": {
+      "type": "object",
+      "required": [
+        "description",
+        "name",
+        "required"
+      ],
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CapabilityKind": {
+      "type": "string",
+      "enum": [
+        "skill",
+        "plugin",
+        "command",
+        "resource"
+      ]
+    },
+    "GrammarKind": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "reported_text_token",
+        "reported_structured_mention"
+      ]
+    },
+    "GrammarMetadata": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "documentation": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "$ref": "#/definitions/GrammarKind"
+        },
+        "reported_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RemotePreview",
+  "description": "Safe exact-body view created only from a native prepared request.",
+  "type": "object",
+  "required": [
+    "consentRevision",
+    "conservativeInputTokens",
+    "exactJson",
+    "includedClasses",
+    "metadataOnly",
+    "model",
+    "origin",
+    "previewId",
+    "reservedOutputTokens",
+    "wireBytes"
+  ],
+  "properties": {
+    "consentRevision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "conservativeInputTokens": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "exactJson": {
+      "type": "string"
+    },
+    "imageMetadata": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ImageEvidenceV2"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "imageTokenCount": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "includedClasses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metadataOnly": {
+      "type": "boolean"
+    },
+    "model": {
+      "type": "string"
+    },
+    "origin": {
+      "type": "string"
+    },
+    "previewId": {
+      "type": "string"
+    },
+    "reservedOutputTokens": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "wireBytes": {
+      "type": "integer",
+      "format": "uint",
+      "minimum": 0.0
+    }
+  },
+  "definitions": {
+    "ImageEvidenceV2": {
+      "type": "object",
+      "required": [
+        "byte_count",
+        "capability_profile_id",
+        "capability_profile_revision",
+        "consent_revision",
+        "height",
+        "image_id",
+        "mime",
+        "preprocessing_revision",
+        "width"
+      ],
+      "properties": {
+        "byte_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "capability_profile_id": {
+          "type": "string"
+        },
+        "capability_profile_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "consent_revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "height": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "image_id": {
+          "type": "string"
+        },
+        "mime": {
+          "type": "string"
+        },
+        "preprocessing_revision": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

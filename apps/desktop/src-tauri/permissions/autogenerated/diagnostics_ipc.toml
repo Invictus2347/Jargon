@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-diagnostics-ipc"
+description = "Enables the diagnostics_ipc command without any pre-configured scope."
+commands.allow = ["diagnostics_ipc"]
+
+[[permission]]
+identifier = "deny-diagnostics-ipc"
+description = "Denies the diagnostics_ipc command without any pre-configured scope."
+commands.deny = ["diagnostics_ipc"]

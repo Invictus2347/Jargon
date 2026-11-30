@@ -1,0 +1,98 @@
+/* Action bar: a .group card with a destination row, optional detail, a copy row. */
+.insertion-receipt {
+  color: var(--text-body);
+}
+.insertion-receipt .row-label {
+  flex: 1;
+}
+.insertion-app-tile {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}
+.insertion-receipt .row-label small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.insertion-copy-row {
+  min-height: 0;
+  padding-block: 6px;
+}
+.insertion-copy-row .row-label {
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+}
+.insertion-copy-row .row-label > :first-child {
+  color: var(--text-secondary);
+}
+.insertion-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  background: var(--surface-sunken);
+}
+.insertion-detail p {
+  margin: 0;
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  line-height: var(--lh-snug);
+}
+.insertion-selection,
+.insertion-clipboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.insertion-selection pre {
+  max-height: 160px;
+  overflow-y: auto;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  background: var(--surface);
+}
+.insertion-receipt label {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  line-height: var(--lh-body);
+  font-size: var(--fs-footnote);
+}
+.insertion-detail button {
+  align-self: flex-start;
+}
+.insertion-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.insertion-detail .insertion-error {
+  color: var(--danger);
+}
+/* Secondary destination controls sit behind one quiet row. */
+.insertion-more {
+  border-top: 0.5px solid var(--separator);
+  padding: 0 var(--sp-4);
+}
+.insertion-more > summary {
+  min-height: 34px;
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-regular);
+  color: var(--text-secondary);
+}
+.insertion-more > summary:hover {
+  color: var(--text);
+}
+.insertion-more-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  padding-bottom: var(--sp-3);
+}
+.insertion-more-body p {
+  margin: 0;
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  line-height: var(--lh-snug);
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CaptureMeter",
+  "type": "object",
+  "required": [
+    "clipping",
+    "elapsed_ms",
+    "level",
+    "peak",
+    "sample_timestamp_ms",
+    "sequence",
+    "session"
+  ],
+  "properties": {
+    "clipping": {
+      "type": "boolean"
+    },
+    "elapsed_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "level": {
+      "type": "number",
+      "format": "float"
+    },
+    "peak": {
+      "type": "number",
+      "format": "float"
+    },
+    "sample_timestamp_ms": {
+      "type": "number",
+      "format": "double"
+    },
+    "sequence": {
+      "type": "number",
+      "format": "double"
+    },
+    "session": {
+      "$ref": "#/definitions/DictationKey"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "DictationKey": {
+      "type": "object",
+      "required": [
+        "generation",
+        "revision_id",
+        "session_id"
+      ],
+      "properties": {
+        "generation": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "revision_id": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

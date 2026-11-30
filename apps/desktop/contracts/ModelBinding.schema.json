@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ModelBinding",
+  "type": "object",
+  "required": [
+    "adapter_revision",
+    "connection_id",
+    "model_id",
+    "origin",
+    "route_revision"
+  ],
+  "properties": {
+    "adapter_revision": {
+      "type": "string"
+    },
+    "connection_id": {
+      "type": "string"
+    },
+    "model_id": {
+      "type": "string"
+    },
+    "model_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "origin": {
+      "type": "string"
+    },
+    "route_revision": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

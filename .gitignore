@@ -1,0 +1,49 @@
+# Operating system and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local tooling and scratch space
+.worktrees/
+.toolchains/
+.scratch/
+.claude/
+.codex/
+.cursor/
+CLAUDE.md
+
+# Dependencies and build output
+node_modules/
+target/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dmg
+*.tar.gz
+*.zip
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Credentials and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+Local.xcconfig
+
+# Models, recordings and session transcripts
+*.onnx
+*.gguf
+*.bin
+*.wav
+*.aiff
+*.m4a
+*.caf
+*.jsonl

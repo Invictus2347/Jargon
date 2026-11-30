@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Addition",
+  "type": "object",
+  "required": [
+    "category",
+    "id",
+    "occurrence",
+    "rationale",
+    "text"
+  ],
+  "properties": {
+    "category": {
+      "$ref": "#/definitions/AdditionCategory"
+    },
+    "id": {
+      "type": "string"
+    },
+    "occurrence": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "AdditionCategory": {
+      "type": "string",
+      "enum": [
+        "method",
+        "sequence",
+        "tradeoff",
+        "success_criterion"
+      ]
+    }
+  }
+}

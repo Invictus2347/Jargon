@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/repos/jaredwray/keyv/git/ref/tags/2023-10-07",
+  "retrieved_utc": "2026-09-20T22:55:31.983476+00:00",
+  "response": {
+    "ref": "refs/tags/2023-10-07",
+    "node_id": "MDM6UmVmOTY1NDA4MTA6cmVmcy90YWdzLzIwMjMtMTAtMDc=",
+    "url": "https://api.github.com/repos/jaredwray/keyv/git/refs/tags/2023-10-07",
+    "object": {
+      "sha": "78b247b5b7a8c9b12154fbfae4295d6fb29158cf",
+      "type": "commit",
+      "url": "https://api.github.com/repos/jaredwray/keyv/git/commits/78b247b5b7a8c9b12154fbfae4295d6fb29158cf"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-setup-relaunch"
+description = "Enables the setup_relaunch command without any pre-configured scope."
+commands.allow = ["setup_relaunch"]
+
+[[permission]]
+identifier = "deny-setup-relaunch"
+description = "Denies the setup_relaunch command without any pre-configured scope."
+commands.deny = ["setup_relaunch"]

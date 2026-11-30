@@ -1,0 +1,27 @@
+[package]
+name = "jargon-mappings"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+default = ["repository"]
+repository = ["dep:jargon-vault"]
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+uuid.workspace = true
+unicode-normalization = "=0.1.25"
+caseless = "=0.2.2"
+unicode-segmentation = "=1.13.3"
+jargon-vault = { workspace = true, optional = true }
+
+[dev-dependencies]
+tempfile.workspace = true

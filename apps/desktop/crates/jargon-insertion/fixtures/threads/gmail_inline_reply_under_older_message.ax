@@ -1,0 +1,35 @@
+# app: com.google.Chrome
+# title: Lease question - sam.ortega@example.invalid - Gmail
+# target.index: 2/3
+# target.sender: Beatrix Lowe
+# target.email: beatrix.lowe@example.invalid
+# basis: reply_box
+# target.body_contains: security deposit
+# target.body_excludes: Reminder
+# rendered_contains: [REPLY TARGET: the message the user's reply box is under]
+# rendered_excludes: still drafting this answer
+AXWebArea
+  AXHeading .hP "Lease question"
+  AXGroup .adn
+    AXStaticText .gD "Cyrus Hale"
+    AXStaticText .go "<cyrus.hale@example.invalid>"
+    AXStaticText .g3 "Oct 18, 8:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "When does the lease renewal paperwork need to be signed?"
+  AXGroup .adn
+    AXStaticText .gD "Beatrix Lowe"
+    AXStaticText .go "<beatrix.lowe@example.invalid>"
+    AXStaticText .g3 "Oct 18, 9:30 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "By the first of the month, and the security deposit is unchanged."
+  AXTextArea * "Message Body"
+    AXStaticText "still drafting this answer"
+  AXGroup .adn
+    AXStaticText .gD "Cyrus Hale"
+    AXStaticText .go "<cyrus.hale@example.invalid>"
+    AXStaticText .g3 "Oct 19, 8:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Reminder: please also send the parking form."

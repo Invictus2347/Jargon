@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StoreUpgrade",
+  "type": "object",
+  "required": [
+    "kind",
+    "source_schema_max",
+    "source_schema_min",
+    "target_schema"
+  ],
+  "properties": {
+    "kind": {
+      "$ref": "#/definitions/StoreKind"
+    },
+    "source_schema_max": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "source_schema_min": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "target_schema": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "StoreKind": {
+      "type": "string",
+      "enum": [
+        "personal",
+        "history"
+      ]
+    }
+  }
+}

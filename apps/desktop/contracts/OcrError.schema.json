@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OcrError",
+  "type": "string",
+  "enum": [
+    "unavailable",
+    "consent_required",
+    "source_denied",
+    "source_changed",
+    "deadline",
+    "cancelled",
+    "no_text",
+    "recognition_failed",
+    "invalid_output",
+    "expired",
+    "preview_required",
+    "route_changed",
+    "identity_changed"
+  ]
+}

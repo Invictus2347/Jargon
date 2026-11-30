@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Choice",
+  "type": "object",
+  "required": [
+    "evidence_refs",
+    "interpretation"
+  ],
+  "properties": {
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "interpretation": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

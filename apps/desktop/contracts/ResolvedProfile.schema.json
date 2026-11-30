@@ -1,0 +1,310 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ResolvedProfile",
+  "type": "object",
+  "required": [
+    "intent_source",
+    "style",
+    "values"
+  ],
+  "properties": {
+    "custom_role": {
+      "description": "The saved role text for a Custom perspective, resolved from preferences.",
+      "anyOf": [
+        {
+          "$ref": "#/definitions/CustomRole"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "intent_source": {
+      "$ref": "#/definitions/IntentSource"
+    },
+    "receipt": {
+      "anyOf": [
+        {
+          "$ref": "#/definitions/ProfileReceipt"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "style": {
+      "$ref": "#/definitions/EffectiveStyle"
+    },
+    "values": {
+      "$ref": "#/definitions/ProfileValues"
+    }
+  },
+  "definitions": {
+    "CustomRole": {
+      "description": "A user-authored Prompt-mode role. The brief is the user's own setting and is framed beneath the built-in policy; it cannot replace that policy.",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "prompt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "prompt": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "EffectiveStyle": {
+      "type": "object",
+      "required": [
+        "format",
+        "format_source",
+        "length",
+        "length_source",
+        "locale",
+        "locale_source",
+        "tone",
+        "tone_source"
+      ],
+      "properties": {
+        "format": {
+          "$ref": "#/definitions/Format"
+        },
+        "format_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "length": {
+          "$ref": "#/definitions/Length"
+        },
+        "length_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "locale_source": {
+          "$ref": "#/definitions/RuleRef"
+        },
+        "tone": {
+          "$ref": "#/definitions/Tone"
+        },
+        "tone_source": {
+          "$ref": "#/definitions/RuleRef"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "IntentSource": {
+      "type": "string",
+      "enum": [
+        "session",
+        "selected_profile",
+        "personal_default"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "Level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "Perspective": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "ProfileReceipt": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "revision",
+        "scope"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "scope": {
+          "$ref": "#/definitions/ProfileScope"
+        }
+      }
+    },
+    "ProfileScope": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "personal"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "domain"
+              ]
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "ProfileValues": {
+      "type": "object",
+      "required": [
+        "format",
+        "intent",
+        "length",
+        "level",
+        "locale",
+        "perspective",
+        "tone"
+      ],
+      "properties": {
+        "custom_role_id": {
+          "description": "The saved custom role this profile selects when `perspective` is Custom.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "format": {
+          "$ref": "#/definitions/Format"
+        },
+        "intent": {
+          "$ref": "#/definitions/Intent"
+        },
+        "length": {
+          "$ref": "#/definitions/Length"
+        },
+        "level": {
+          "$ref": "#/definitions/Level"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "perspective": {
+          "$ref": "#/definitions/Perspective"
+        },
+        "tone": {
+          "$ref": "#/definitions/Tone"
+        }
+      },
+      "additionalProperties": false
+    },
+    "RuleRef": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "source": {
+          "$ref": "#/definitions/RuleSource"
+        }
+      },
+      "additionalProperties": false
+    },
+    "RuleSource": {
+      "type": "string",
+      "enum": [
+        "neutral",
+        "personal_default",
+        "workspace_suggestion",
+        "selected_profile",
+        "session",
+        "spoken_task"
+      ]
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    }
+  }
+}

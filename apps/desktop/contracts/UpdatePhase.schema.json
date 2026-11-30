@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UpdatePhase",
+  "type": "string",
+  "enum": [
+    "staged",
+    "checkpointed",
+    "applying",
+    "awaiting_health",
+    "healthy",
+    "recovering",
+    "rolled_back"
+  ]
+}

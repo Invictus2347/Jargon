@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AdditionSpan",
+  "type": "object",
+  "required": [
+    "addition_id",
+    "end_utf8",
+    "start_utf8"
+  ],
+  "properties": {
+    "addition_id": {
+      "type": "string"
+    },
+    "end_utf8": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "start_utf8": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    }
+  },
+  "additionalProperties": false
+}

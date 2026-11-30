@@ -1,0 +1,9 @@
+# app: com.example.Chat
+# title: Project room
+# kind: flat
+# rendered_contains: Window: Project room
+# rendered_contains: Lunch at noon?
+AXWindow
+  AXStaticText "Kai: Standup moved to 10."
+  AXStaticText "Ravi: Works for me."
+  AXStaticText "Kai: Lunch at noon?"

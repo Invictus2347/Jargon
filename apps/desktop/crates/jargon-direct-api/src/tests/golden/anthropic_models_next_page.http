@@ -1,0 +1,7 @@
+GET /v1/models?limit=100&after_id=claude-next HTTP/1.1
+x-api-key: test-key-not-real
+anthropic-version: 2023-06-01
+accept: application/json
+accept-encoding: identity
+host: loopback
+

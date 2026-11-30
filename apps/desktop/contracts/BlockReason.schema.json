@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BlockReason",
+  "type": "string",
+  "enum": [
+    "no_model",
+    "text_input_unsupported",
+    "image_input_unsupported",
+    "adapter_unsupported",
+    "capability_unverified",
+    "profile_unqualified",
+    "disconnected",
+    "authentication_expired",
+    "model_unavailable",
+    "quota_exhausted",
+    "route_disallowed",
+    "permission_missing",
+    "source_scope_missing",
+    "text_consent_missing",
+    "image_consent_missing",
+    "preview_confirmation_missing",
+    "image_limits_unknown",
+    "probe_authorization_missing",
+    "capability_changed"
+  ]
+}

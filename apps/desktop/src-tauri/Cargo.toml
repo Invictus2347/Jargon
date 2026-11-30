@@ -1,0 +1,71 @@
+[package]
+name = "jargon-desktop"
+description = "Jargon local-first dictation"
+default-run = "jargon-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[lib]
+name = "jargon_domain"
+path = "src/lib.rs"
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3", features = [] }
+cc.workspace = true
+resvg = { version = "=0.45.1", default-features = false }
+
+[dependencies]
+tokio = { workspace = true, features = ["time", "net", "io-util"] }
+png.workspace = true
+ring.workspace = true
+base64.workspace = true
+reqwest = { workspace = true, features = ["rustls-tls"] }
+semver = "=1.0.28"
+tar.workspace = true
+flate2.workspace = true
+tauri = { version = "=2.11.5", features = ["tray-icon"] }
+serde.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+ts-rs.workspace = true
+libc.workspace = true
+sha2.workspace = true
+getrandom.workspace = true
+zeroize.workspace = true
+uuid.workspace = true
+tauri-plugin-global-shortcut = "=2.3.1"
+tauri-plugin-single-instance = "=2.4.0"
+tauri-plugin-deep-link = "=2.4.10"
+
+jargon-bundled-rewrite.workspace = true
+jargon-capabilities.workspace = true
+jargon-capture.workspace = true
+jargon-compose.workspace = true
+jargon-direct-api.workspace = true
+jargon-insertion.workspace = true
+jargon-latency.workspace = true
+jargon-local-endpoint.workspace = true
+jargon-mappings.workspace = true
+jargon-openrouter.workspace = true
+jargon-speech.workspace = true
+jargon-sync.workspace = true
+jargon-vault.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework.workspace = true
+
+[[bin]]
+name = "jargon-update-helper"
+path = "src/bin/jargon-update-helper.rs"
+
+[features]
+update-fixture-helper = []

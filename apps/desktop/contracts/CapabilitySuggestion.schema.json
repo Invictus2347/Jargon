@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CapabilitySuggestion",
+  "type": "object",
+  "required": [
+    "arguments_json",
+    "capability_id",
+    "reason"
+  ],
+  "properties": {
+    "arguments_json": {
+      "type": "string"
+    },
+    "capability_id": {
+      "type": "string"
+    },
+    "reason": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

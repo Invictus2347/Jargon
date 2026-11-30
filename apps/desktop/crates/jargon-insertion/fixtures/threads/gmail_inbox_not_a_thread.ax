@@ -1,0 +1,15 @@
+# app: com.google.Chrome
+# title: Inbox (2) - sam.ortega@example.invalid - Gmail
+# kind: flat
+# rendered_contains: Window: Inbox (2)
+AXWebArea
+  AXGroup
+    AXStaticText "Noor Haddad"
+    AXStaticText "Intro call"
+    AXStaticText "Could you send over the deck before our call?"
+    AXStaticText "8:00 AM"
+  AXGroup
+    AXStaticText "Femi Adeyemi"
+    AXStaticText "Shipping delay"
+    AXStaticText "The shipment slipped to next week."
+    AXStaticText "6:00 AM"

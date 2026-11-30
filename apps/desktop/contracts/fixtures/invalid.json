@@ -1,0 +1,42 @@
+[
+  {
+    "id": "invalid-json",
+    "payload": "{"
+  },
+  {
+    "id": "unknown-command",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"capture_screen\"}}"
+  },
+  {
+    "id": "unknown-version",
+    "payload": "{\"schema_version\": \"2\", \"command\": {\"kind\": \"get_session_snapshot\"}}"
+  },
+  {
+    "id": "authority-spoof",
+    "payload": "{\"schema_version\": \"1\", \"generation\": 999, \"command\": {\"kind\": \"begin\", \"practice_consent\": true}}"
+  },
+  {
+    "id": "unknown-command-field",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"begin\", \"practice_consent\": true, \"text\": \"PRIVATE_SENTINEL\"}}"
+  },
+  {
+    "id": "missing-consent",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"begin\"}}"
+  },
+  {
+    "id": "wrong-consent-type",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"begin\", \"practice_consent\": \"true\"}}"
+  },
+  {
+    "id": "unknown-session-field",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"stop\", \"session\": {\"session_id\": \"practice-1\", \"generation\": 1, \"revision_id\": 1, \"original\": \"PRIVATE_SENTINEL\"}}}"
+  },
+  {
+    "id": "null-command",
+    "payload": "{\"schema_version\": \"1\", \"command\": null}"
+  },
+  {
+    "id": "unknown-get-field",
+    "payload": "{\"schema_version\": \"1\", \"command\": {\"kind\": \"get_session_snapshot\", \"payload\": \"PRIVATE_SENTINEL\"}}"
+  }
+]

@@ -1,0 +1,208 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DiagnosticBundle",
+  "type": "object",
+  "required": [
+    "events",
+    "manifest"
+  ],
+  "properties": {
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/DiagnosticEvent"
+      }
+    },
+    "manifest": {
+      "$ref": "#/definitions/DiagnosticManifest"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "DiagnosticEvent": {
+      "type": "object",
+      "required": [
+        "at_ms",
+        "duration_ms",
+        "item_count",
+        "length",
+        "outcome",
+        "request_id",
+        "stage",
+        "versions"
+      ],
+      "properties": {
+        "at_ms": {
+          "type": "integer",
+          "format": "uint64",
+          "minimum": 0.0
+        },
+        "duration_ms": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "item_count": {
+          "type": "integer",
+          "format": "uint16",
+          "minimum": 0.0
+        },
+        "length": {
+          "$ref": "#/definitions/DiagnosticLengthBucket"
+        },
+        "outcome": {
+          "$ref": "#/definitions/DiagnosticOutcome"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "stage": {
+          "$ref": "#/definitions/DiagnosticStage"
+        },
+        "versions": {
+          "$ref": "#/definitions/DiagnosticVersions"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DiagnosticLengthBucket": {
+      "type": "string",
+      "enum": [
+        "empty",
+        "short",
+        "medium",
+        "long"
+      ]
+    },
+    "DiagnosticManifest": {
+      "type": "object",
+      "required": [
+        "contains_content",
+        "event_count",
+        "retention_days",
+        "schema_version"
+      ],
+      "properties": {
+        "contains_content": {
+          "type": "boolean"
+        },
+        "event_count": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "newest_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint64",
+          "minimum": 0.0
+        },
+        "oldest_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint64",
+          "minimum": 0.0
+        },
+        "retention_days": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "schema_version": {
+          "type": "integer",
+          "format": "uint16",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "DiagnosticModelVersion": {
+      "type": "string",
+      "enum": [
+        "none",
+        "unknown",
+        "whisper_base_en_ggml",
+        "parakeet_tdt06b_v3_int8",
+        "gpt41_mini20250414"
+      ]
+    },
+    "DiagnosticOutcome": {
+      "type": "string",
+      "enum": [
+        "succeeded",
+        "cancelled",
+        "permission_denied",
+        "model_unavailable",
+        "memory_pressure",
+        "provider_unavailable",
+        "target_changed",
+        "update_rejected",
+        "storage_unavailable",
+        "invalid_response",
+        "policy_denied",
+        "authentication",
+        "quota_exhausted",
+        "rate_limited",
+        "timed_out",
+        "failed",
+        "outcome_unknown"
+      ]
+    },
+    "DiagnosticStage": {
+      "type": "string",
+      "enum": [
+        "capture",
+        "asr",
+        "resolver",
+        "context",
+        "model_load",
+        "local_generation",
+        "remote_generation",
+        "review",
+        "insertion",
+        "invocation",
+        "update",
+        "storage"
+      ]
+    },
+    "DiagnosticVersions": {
+      "type": "object",
+      "required": [
+        "app",
+        "model",
+        "policy",
+        "runtime_schema"
+      ],
+      "properties": {
+        "app": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "uint16",
+            "minimum": 0.0
+          },
+          "maxItems": 3,
+          "minItems": 3
+        },
+        "model": {
+          "$ref": "#/definitions/DiagnosticModelVersion"
+        },
+        "policy": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "runtime_schema": {
+          "type": "integer",
+          "format": "uint16",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

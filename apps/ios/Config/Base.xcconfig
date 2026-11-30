@@ -1,0 +1,11 @@
+// Applied to every target.
+//
+// The bundle id prefix and the App Group id are globally unique, so a build for your own team needs its own.
+// Override either one in the untracked Local.xcconfig (copy Local.xcconfig.example); the other targets' ids,
+// the entitlements and the App Group id the code reads from Info.plist all follow from these two values.
+JARGON_BUNDLE_ID_PREFIX = com.jargon.ios
+JARGON_APP_GROUP = group.com.jargon.ios
+
+// Per-developer settings (signing team and the overrides above). Optional, so the project still generates and
+// builds for the simulator without one.
+#include? "../Local.xcconfig"

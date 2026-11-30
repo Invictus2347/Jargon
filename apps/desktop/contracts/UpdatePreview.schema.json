@@ -1,0 +1,103 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UpdatePreview",
+  "type": "object",
+  "required": [
+    "app_identity_verified",
+    "build",
+    "notice",
+    "phase",
+    "rollback_build",
+    "signed_manifest",
+    "stores",
+    "token",
+    "version"
+  ],
+  "properties": {
+    "app_identity_verified": {
+      "type": "boolean"
+    },
+    "build": {
+      "type": "integer",
+      "format": "uint64",
+      "minimum": 0.0
+    },
+    "notice": {
+      "type": "string"
+    },
+    "phase": {
+      "$ref": "#/definitions/UpdatePhase"
+    },
+    "rollback_build": {
+      "type": "integer",
+      "format": "uint64",
+      "minimum": 0.0
+    },
+    "signed_manifest": {
+      "type": "boolean"
+    },
+    "stores": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/StoreUpgrade"
+      }
+    },
+    "token": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "StoreKind": {
+      "type": "string",
+      "enum": [
+        "personal",
+        "history"
+      ]
+    },
+    "StoreUpgrade": {
+      "type": "object",
+      "required": [
+        "kind",
+        "source_schema_max",
+        "source_schema_min",
+        "target_schema"
+      ],
+      "properties": {
+        "kind": {
+          "$ref": "#/definitions/StoreKind"
+        },
+        "source_schema_max": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "source_schema_min": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "target_schema": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "UpdatePhase": {
+      "type": "string",
+      "enum": [
+        "staged",
+        "checkpointed",
+        "applying",
+        "awaiting_health",
+        "healthy",
+        "recovering",
+        "rolled_back"
+      ]
+    }
+  }
+}

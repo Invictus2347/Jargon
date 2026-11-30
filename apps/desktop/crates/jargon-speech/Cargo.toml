@@ -1,0 +1,30 @@
+[package]
+name = "jargon-speech"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+libc.workspace = true
+jargon-latency.workspace = true
+transcribe-rs = { version = "=0.3.8", features = ["onnx", "whisper-cpp"] }
+# Pin the optional runtime selected by transcribe-rs as part of artifact qualification.
+whisper-rs = "=0.16.0"
+whisper-rs-sys = "=0.15.0"
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror = "=2.0.18"
+flate2.workspace = true
+tar.workspace = true
+fs2.workspace = true
+reqwest = { workspace = true, features = ["blocking", "rustls-tls"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+hound = "=3.5.1"

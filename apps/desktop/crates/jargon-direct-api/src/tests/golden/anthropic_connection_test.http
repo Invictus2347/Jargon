@@ -1,0 +1,10 @@
+POST /v1/messages HTTP/1.1
+x-api-key: test-key-not-real
+anthropic-version: 2023-06-01
+content-type: application/json
+accept: application/json
+accept-encoding: identity
+host: loopback
+content-length: 164
+
+{"max_tokens":16,"messages":[{"content":"Reply with the single word OK.","role":"user"}],"model":"claude-haiku-5-5","output_config":{"effort":"low"},"stream":false}

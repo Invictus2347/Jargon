@@ -1,0 +1,15 @@
+# app: com.google.Chrome
+# title: Welcome aboard - sam.ortega@example.invalid - Gmail
+# target.index: 1/1
+# target.sender: Lucinda Shaw
+# subject: Welcome aboard
+# basis: latest
+AXWebArea
+  AXHeading .hP "Welcome aboard"
+  AXGroup .adn
+    AXStaticText .gD "Lucinda Shaw"
+    AXStaticText .go "<lucinda.shaw@example.invalid>"
+    AXStaticText .g3 "Oct 20, 9:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "Welcome to the team. Your first day is Monday and your laptop will be ready at the front desk."

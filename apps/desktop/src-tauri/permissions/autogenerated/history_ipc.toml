@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-history-ipc"
+description = "Enables the history_ipc command without any pre-configured scope."
+commands.allow = ["history_ipc"]
+
+[[permission]]
+identifier = "deny-history-ipc"
+description = "Denies the history_ipc command without any pre-configured scope."
+commands.deny = ["history_ipc"]

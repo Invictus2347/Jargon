@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DictationPhase",
+  "type": "string",
+  "enum": [
+    "idle",
+    "requesting_permission",
+    "loading_model",
+    "arming",
+    "recording",
+    "transcribing",
+    "ready",
+    "cancelled",
+    "failed"
+  ]
+}

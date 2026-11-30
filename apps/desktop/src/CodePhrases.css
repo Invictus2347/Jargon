@@ -1,0 +1,139 @@
+/* Code phrases: list of phrases (.group rows) plus an inline editor. */
+.code-phrase-editor label,
+.code-phrase-preview label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  font-size: var(--fs-footnote);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-3);
+}
+.code-phrase-editor input:not([type="checkbox"]),
+.code-phrase-editor textarea,
+.code-phrase-editor select,
+.code-phrase-preview textarea,
+.code-phrase-preview input:not([type="checkbox"]) {
+  width: 100%;
+}
+.code-phrase-editor textarea {
+  min-height: 64px;
+}
+.code-phrase-editor .code-phrase-body-input {
+  min-height: 120px;
+}
+.code-phrase-editor fieldset fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 var(--sp-2);
+}
+.code-phrase-editor fieldset fieldset > legend {
+  font-size: var(--fs-footnote);
+  font-weight: var(--fw-regular);
+  color: var(--text-secondary);
+  padding: 0;
+  margin-bottom: var(--sp-1);
+}
+.code-phrase-editor label.code-phrase-check,
+.code-phrase-preview label.code-phrase-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--text-body);
+  white-space: nowrap;
+}
+.code-phrase-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 var(--sp-4);
+}
+.code-phrase-alias {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-2);
+}
+.code-phrase-alias > label:first-child {
+  flex: 1;
+  margin: 0;
+}
+.code-phrase-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-4);
+}
+.code-phrase-error {
+  color: var(--danger);
+}
+.code-phrase-identity {
+  overflow-wrap: anywhere;
+  font-size: var(--fs-caption);
+  color: var(--text-tertiary);
+  margin: var(--sp-3) 0 0;
+}
+.code-phrase-candidate {
+  border-bottom: 0.5px solid var(--separator);
+  padding-bottom: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+.code-phrase-preview {
+  margin-top: var(--sp-3);
+}
+.code-phrase-preview > fieldset {
+  padding: var(--sp-4);
+}
+.code-phrase-review p {
+  line-height: var(--lh-body);
+}
+.code-phrase-preview pre,
+.code-phrase-candidate pre,
+.code-phrase-review pre {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+}
+@media (max-width: 760px) {
+  .code-phrase-pair {
+    grid-template-columns: 1fr;
+  }
+}
+/* Absolute sr-only labels must resolve inside this section, not the document. */
+.code-phrases {
+  position: relative;
+}
+.code-phrase-empty {
+  padding-block: var(--sp-6);
+}
+.code-phrase-art {
+  width: 160px;
+  height: 96px;
+  margin-bottom: var(--sp-3);
+}
+.code-phrase-art .art-card,
+.code-phrase-art .art-bubble {
+  fill: var(--surface);
+  stroke: var(--separator);
+  stroke-width: 1.5;
+}
+.code-phrase-art .art-bubble {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+}
+.code-phrase-art .art-line {
+  stroke: var(--text-tertiary);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.code-phrase-art .art-line.strong {
+  stroke: var(--accent);
+}
+.code-phrase-art .art-link {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 4;
+  stroke-linecap: round;
+}
+.code-phrase-art .art-dot {
+  fill: var(--accent);
+}

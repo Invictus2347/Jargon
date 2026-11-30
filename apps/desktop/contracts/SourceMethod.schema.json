@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SourceMethod",
+  "type": "string",
+  "enum": [
+    "manual",
+    "manifest",
+    "project_skill_metadata",
+    "personal_skill_metadata"
+  ]
+}

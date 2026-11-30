@@ -1,0 +1,184 @@
+.jargon-recording-halo,
+.jargon-processing-frame,
+.jargon-revision {
+  --motion-forest: var(--text);
+  --motion-chalk: var(--surface-sunken);
+  --motion-sage: var(--border-strong);
+  --motion-selection: var(--accent-soft);
+  color: var(--motion-forest);
+  background: var(--motion-chalk);
+  position: relative;
+  isolation: isolate;
+  border-radius: 12px;
+}
+.jargon-recording-halo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--motion-sage);
+  min-height: 44px;
+}
+.jargon-recording-halo img {
+  object-fit: contain;
+}
+.jargon-recording-halo meter {
+  width: 72px;
+  accent-color: var(--motion-forest);
+}
+.jargon-motion-decoration {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.jargon-motion-decoration > div {
+  height: 100%;
+}
+.jargon-halo-shape,
+.jargon-processing-shape {
+  height: 100%;
+  min-height: 44px;
+  border-radius: 12px;
+}
+.jargon-processing-frame {
+  border: 1px solid var(--motion-sage);
+  padding: 14px;
+}
+.jargon-processing-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.jargon-processing-status small {
+  display: block;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.jargon-processing-icon {
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+}
+.jargon-static-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--motion-forest);
+}
+.jargon-processing-content {
+  position: relative;
+}
+.jargon-revision {
+  padding: 12px;
+}
+.jargon-revision p {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+.jargon-revision pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  line-height: 1.55;
+  margin: 0 0 14px;
+  max-height: 28rem;
+  overflow: auto;
+}
+.jargon-revision-text {
+  user-select: text;
+}
+.jargon-revision ::selection {
+  color: var(--motion-forest);
+  background: var(--motion-selection);
+}
+.jargon-revision-added,
+.jargon-revision ins {
+  background: var(--motion-selection);
+  color: inherit;
+}
+.jargon-revision del {
+  text-decoration: line-through;
+}
+.jargon-revision summary {
+  cursor: pointer;
+  padding: 8px 0;
+  font-size: 13px;
+}
+.jargon-revision li {
+  overflow-wrap: anywhere;
+}
+.jargon-revision :focus-visible {
+  outline: 2px solid var(--motion-forest);
+  outline-offset: 3px;
+}
+.jargon-revision[data-animate="true"]
+  .jargon-revision-text
+  .jargon-revision-added {
+  animation: jargon-revision-arrive 220ms ease-out both;
+}
+@keyframes jargon-revision-arrive {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: var(--motion-selection);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jargon-motion-decoration {
+    display: none;
+  }
+  .jargon-revision[data-animate="true"]
+    .jargon-revision-text
+    .jargon-revision-added {
+    animation: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .jargon-recording-halo,
+  .jargon-processing-frame,
+  .jargon-revision {
+    background: var(--surface-sunken);
+  }
+}
+@media (forced-colors: active) {
+  .jargon-motion-decoration {
+    display: none;
+  }
+  .jargon-recording-halo,
+  .jargon-processing-frame,
+  .jargon-revision {
+    color: CanvasText;
+    background: Canvas;
+    border: 1px solid CanvasText;
+  }
+  .jargon-revision-added {
+    text-decoration: underline;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .jargon-motion-decoration {
+    display: none;
+  }
+  .jargon-recording-halo,
+  .jargon-processing-frame,
+  .jargon-revision {
+    border: 2px solid var(--motion-forest);
+    background: var(--motion-chalk);
+  }
+  .jargon-revision[data-animate="true"]
+    .jargon-revision-text
+    .jargon-revision-added {
+    animation: none;
+  }
+  .jargon-revision-added {
+    text-decoration: underline;
+  }
+}

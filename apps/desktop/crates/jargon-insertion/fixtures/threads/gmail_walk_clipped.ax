@@ -1,0 +1,14 @@
+# app: com.google.Chrome
+# title: Shipping delay - sam.ortega@example.invalid - Gmail
+# clipped: true
+# target.index: 1/1
+# complete: false
+# rendered_contains: cut short so newer messages may be missing
+AXWebArea
+  AXGroup .adn
+    AXStaticText .gD "Femi Adeyemi"
+    AXStaticText .go "<femi.adeyemi@example.invalid>"
+    AXStaticText .g3 "Oct 20, 6:00 AM"
+    AXGroup .a3s
+      AXGroup
+        AXStaticText "The shipment slipped to next week."

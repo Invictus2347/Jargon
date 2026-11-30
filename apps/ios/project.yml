@@ -1,0 +1,161 @@
+name: Jargon
+options:
+  bundleIdPrefix: com.jargon
+  deploymentTarget: { iOS: "26.0" }
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+settings:
+  base:
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  JargonKit: { path: Packages/JargonKit }
+targets:
+  Jargon:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    dependencies:
+      - package: JargonKit
+        products: [JargonCore, JargonSpeech, JargonRewrite]
+      - target: JargonKeyboard
+      - target: JargonWidgets
+      - target: JargonAction
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(JARGON_BUNDLE_ID_PREFIX)
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Jargon
+        JargonAppGroup: $(JARGON_APP_GROUP)
+        UILaunchScreen: {}
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: false }
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIBackgroundModes: [audio]
+        NSMicrophoneUsageDescription: Jargon listens only while you dictate. Audio stays on this iPhone.
+        NSSpeechRecognitionUsageDescription: Jargon turns your speech into text on this iPhone.
+        CFBundleURLTypes:
+          - CFBundleURLName: $(JARGON_BUNDLE_ID_PREFIX)
+            CFBundleURLSchemes: [jargon]
+        # Keychain group shared with JargonAction only (never the keyboard). Read by KeychainStore.sharedAccessGroup().
+        JargonKeychainAccessGroup: $(AppIdentifierPrefix)$(JARGON_BUNDLE_ID_PREFIX).shared
+    entitlements:
+      path: App/Jargon.entitlements
+      properties:
+        com.apple.security.application-groups: [$(JARGON_APP_GROUP)]
+        keychain-access-groups: [$(AppIdentifierPrefix)$(JARGON_BUNDLE_ID_PREFIX).shared]
+  JargonKeyboard:
+    type: app-extension
+    platform: iOS
+    sources: [Keyboard]
+    dependencies:
+      - package: JargonKit
+        products: [JargonCore]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(JARGON_BUNDLE_ID_PREFIX).keyboard
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Jargon
+        JargonAppGroup: $(JARGON_APP_GROUP)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes:
+            RequestsOpenAccess: true
+            PrimaryLanguage: en-US
+            IsASCIICapable: false
+            PrefersRightToLeft: false
+            HasDictationKey: true
+    entitlements:
+      path: Keyboard/JargonKeyboard.entitlements
+      properties:
+        com.apple.security.application-groups: [$(JARGON_APP_GROUP)]
+  # Share > Auto Prompt: an Action extension for selected text.
+  JargonAction:
+    type: app-extension
+    platform: iOS
+    sources: [Action]
+    dependencies:
+      - package: JargonKit
+        products: [JargonCore, JargonRewrite]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(JARGON_BUNDLE_ID_PREFIX).action
+    info:
+      path: Action/Info.plist
+      properties:
+        CFBundleDisplayName: Auto Prompt
+        JargonAppGroup: $(JARGON_APP_GROUP)
+        JargonKeychainAccessGroup: $(AppIdentifierPrefix)$(JARGON_BUNDLE_ID_PREFIX).shared
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.ui-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ActionViewController
+          NSExtensionAttributes:
+            NSExtensionServiceRoleType: NSExtensionServiceRoleTypeEditor
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+    entitlements:
+      path: Action/JargonAction.entitlements
+      properties:
+        com.apple.security.application-groups: [$(JARGON_APP_GROUP)]
+        keychain-access-groups: [$(AppIdentifierPrefix)$(JARGON_BUNDLE_ID_PREFIX).shared]
+  JargonWidgets:
+    type: app-extension
+    platform: iOS
+    sources: [Widgets, Shared]
+    dependencies:
+      - package: JargonKit
+        products: [JargonCore]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(JARGON_BUNDLE_ID_PREFIX).widgets
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Jargon
+        JargonAppGroup: $(JARGON_APP_GROUP)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widgets/JargonWidgets.entitlements
+      properties:
+        com.apple.security.application-groups: [$(JARGON_APP_GROUP)]
+  JargonTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - App/Session/Tests
+      - Tests/Surface
+      # Pure keyboard logic and the keyboard's own types, compiled into the tests (no extension needed).
+      - path: Keyboard
+        excludes: ["Info.plist", "*.entitlements", "PrivacyInfo.xcprivacy"]
+      - Action/ShareText.swift
+      - Action/AutoPromptActionModel.swift
+    dependencies:
+      - target: Jargon
+      - package: JargonKit
+        products: [JargonCore, JargonSpeech, JargonRewrite, JargonTestSupport]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(JARGON_BUNDLE_ID_PREFIX).tests
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) JARGON_SESSION_TESTS"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Jargon.app/Jargon"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+schemes:
+  Jargon:
+    build:
+      targets: { Jargon: all }
+    test:
+      targets: [JargonTests]
+    run: { config: Debug }

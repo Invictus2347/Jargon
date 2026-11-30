@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PreparationCandidate",
+  "type": "object",
+  "required": [
+    "arguments",
+    "description",
+    "id",
+    "name",
+    "revision",
+    "source"
+  ],
+  "properties": {
+    "arguments": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/ArgumentField"
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "ArgumentField": {
+      "type": "object",
+      "required": [
+        "description",
+        "name",
+        "required"
+      ],
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

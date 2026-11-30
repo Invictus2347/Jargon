@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MappingSummary",
+  "type": "object",
+  "required": [
+    "applied_count",
+    "requires_review",
+    "version_ids"
+  ],
+  "properties": {
+    "applied_count": {
+      "type": "integer",
+      "format": "uint32",
+      "minimum": 0.0
+    },
+    "notice": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "requires_review": {
+      "type": "boolean"
+    },
+    "version_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-invocation-ipc"
+description = "Enables the invocation_ipc command without any pre-configured scope."
+commands.allow = ["invocation_ipc"]
+
+[[permission]]
+identifier = "deny-invocation-ipc"
+description = "Denies the invocation_ipc command without any pre-configured scope."
+commands.deny = ["invocation_ipc"]

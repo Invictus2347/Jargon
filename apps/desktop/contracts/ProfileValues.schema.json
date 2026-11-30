@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProfileValues",
+  "type": "object",
+  "required": [
+    "format",
+    "intent",
+    "length",
+    "level",
+    "locale",
+    "perspective",
+    "tone"
+  ],
+  "properties": {
+    "custom_role_id": {
+      "description": "The saved custom role this profile selects when `perspective` is Custom.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "format": {
+      "$ref": "#/definitions/Format"
+    },
+    "intent": {
+      "$ref": "#/definitions/Intent"
+    },
+    "length": {
+      "$ref": "#/definitions/Length"
+    },
+    "level": {
+      "$ref": "#/definitions/Level"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "perspective": {
+      "$ref": "#/definitions/Perspective"
+    },
+    "tone": {
+      "$ref": "#/definitions/Tone"
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "Format": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "paragraphs",
+        "bullets",
+        "numbered"
+      ]
+    },
+    "Intent": {
+      "type": "string",
+      "enum": [
+        "prompt",
+        "fluent_writing"
+      ]
+    },
+    "Length": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "concise",
+        "expanded"
+      ]
+    },
+    "Level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "Perspective": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "software_engineer",
+        "founder",
+        "web_designer",
+        "marketer",
+        "physician",
+        "lawyer",
+        "researcher",
+        "product_manager",
+        "writer",
+        "custom"
+      ]
+    },
+    "Tone": {
+      "type": "string",
+      "enum": [
+        "preserve",
+        "neutral",
+        "warm",
+        "direct",
+        "formal"
+      ]
+    }
+  }
+}
