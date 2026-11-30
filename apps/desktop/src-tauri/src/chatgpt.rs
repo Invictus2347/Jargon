@@ -1860,7 +1860,10 @@ mod http_tests {
             .output()
             .expect("openssl generates the test key");
         assert!(generated.status.success());
-        ring::signature::RsaKeyPair::from_pkcs8(&generated.stdout).unwrap()
+        // OpenSSL writes PKCS #8; the LibreSSL that macOS ships writes a bare RSAPrivateKey.
+        ring::signature::RsaKeyPair::from_pkcs8(&generated.stdout)
+            .or_else(|_| ring::signature::RsaKeyPair::from_der(&generated.stdout))
+            .unwrap()
     }
 
     fn jwks(key: &ring::signature::RsaKeyPair) -> String {
