@@ -1,1 +1,762 @@
-[]
+[
+  {
+    "term": "optimistic UI",
+    "means": "update the screen at once as if the action succeeded, then reconcile or roll back if it fails",
+    "when": [
+      "before~the~server show*",
+      "before~the~server updat*",
+      "before~the~server appear*",
+      "instant* server",
+      "without wait* server",
+      "right~away server"
+    ],
+    "examples": [
+      "show the like right away before the server answers",
+      "make the toggle flip instantly even while the server is still saving it"
+    ],
+    "non_examples": [
+      "restart the server before the deploy goes out"
+    ]
+  },
+  {
+    "term": "perceived latency",
+    "means": "how long waiting feels to the user, which design can shorten without changing the real speed",
+    "when": [
+      "feel* faster",
+      "feel* snappier",
+      "feel* instant*",
+      "feel* responsive",
+      "wait* feel* shorter"
+    ],
+    "unless": [
+      "build compil* database query"
+    ],
+    "examples": [
+      "make the app feel faster even though the network is slow",
+      "the wait should feel shorter, it is a three second load"
+    ],
+    "non_examples": [
+      "the build is slow, profile the compiler"
+    ]
+  },
+  {
+    "term": "skeleton screen",
+    "means": "grey placeholder shapes in the layout of the content, shown while it loads",
+    "when": [
+      "grey box* load*",
+      "gray box* load*",
+      "grey bar* load*",
+      "gray bar* load*",
+      "placeholder* shape* load*",
+      "placeholder* box* load*",
+      "grey~boxes",
+      "gray~boxes"
+    ],
+    "examples": [
+      "show grey boxes while it loads instead of a spinner",
+      "gray bars where the text will be until the data arrives, like loading placeholders"
+    ],
+    "non_examples": [
+      "add a grey border around the profile photo"
+    ]
+  },
+  {
+    "term": "progressive disclosure",
+    "means": "show only the essentials first and reveal advanced options when the user asks for them",
+    "when": [
+      "only~show advanced",
+      "advanced hid*",
+      "advanced collaps*",
+      "advanced tuck*",
+      "advanced reveal*",
+      "advanced behind"
+    ],
+    "examples": [
+      "only show the advanced stuff when they need it",
+      "hide the advanced options behind a more button"
+    ],
+    "non_examples": [
+      "write advanced tips for a beginner guitar player"
+    ]
+  },
+  {
+    "term": "information scent",
+    "means": "how well labels and links signal where they lead, so people can follow them without guessing",
+    "when": [
+      "where~it~leads",
+      "where~this~leads",
+      "where~that~leads",
+      "label* mislead*",
+      "nav* label* guess*"
+    ],
+    "examples": [
+      "people cannot tell where this leads from the menu labels",
+      "make the nav labels say what is behind them so nobody has to guess where it leads"
+    ],
+    "non_examples": [
+      "the long road leads to the village"
+    ]
+  },
+  {
+    "term": "visual hierarchy",
+    "means": "the order in which the eye reads a screen, set by size, weight, contrast and grouping",
+    "when": [
+      "draw* eye*",
+      "see~first",
+      "first~thing see*",
+      "important stand* out",
+      "eye* land*"
+    ],
+    "examples": [
+      "make the buy button draw the eye before anything else",
+      "the most important number should be the first thing people see"
+    ],
+    "non_examples": [
+      "first read the legal terms and then sign"
+    ]
+  },
+  {
+    "term": "Gestalt grouping (proximity)",
+    "means": "things placed close together read as related; spacing and containers create groups",
+    "when": [
+      "group* relat*",
+      "belong~together",
+      "visual* group*"
+    ],
+    "examples": [
+      "group the related settings visually with some spacing",
+      "the labels and inputs should look like they belong together"
+    ],
+    "non_examples": [
+      "group the photos by date"
+    ]
+  },
+  {
+    "term": "Fitts's law",
+    "means": "bigger and closer targets are faster to hit; screen edges and corners are easy to reach",
+    "when": [
+      "easier~to~hit",
+      "easy~to~hit",
+      "easy~to~reach",
+      "bigger button* easier*",
+      "corner* easy*"
+    ],
+    "examples": [
+      "make the main button bigger so it is easier to hit",
+      "put the close button in the corner so it is easy to reach with the mouse"
+    ],
+    "non_examples": [
+      "reach out to my landlord about the heating"
+    ]
+  },
+  {
+    "term": "Hick's law",
+    "means": "more choices means longer decision time; fewer, grouped options speed decisions",
+    "when": [
+      "too~many~choices",
+      "too~many~options",
+      "too~many~buttons",
+      "fewer~choices",
+      "fewer~options",
+      "overwhelm* options*"
+    ],
+    "examples": [
+      "there are too many options on this screen, cut it down",
+      "the menu has too many buttons and people freeze"
+    ],
+    "non_examples": [
+      "list three options for the venue"
+    ]
+  },
+  {
+    "term": "recognition over recall",
+    "means": "show options for people to pick instead of making them remember what to type",
+    "when": [
+      "remember option* show*",
+      "remember show* menu*",
+      "have~to~remember show*",
+      "pick list* remember",
+      "remember command* list*"
+    ],
+    "examples": [
+      "users should not have to remember the shortcut names, just show them in a menu",
+      "let people pick from a list so they do not have to remember what to type"
+    ],
+    "non_examples": [
+      "remind me to pick up groceries from the list"
+    ]
+  },
+  {
+    "term": "affordance",
+    "means": "a visual property that tells you what you can do with a thing",
+    "when": [
+      "look* clickable",
+      "look* tappable",
+      "look* like button*",
+      "look* draggable",
+      "look* pressable"
+    ],
+    "examples": [
+      "the card does not look clickable",
+      "make the handle look draggable"
+    ],
+    "non_examples": [
+      "it looks like rain tomorrow"
+    ]
+  },
+  {
+    "term": "signifier",
+    "means": "a visible cue that shows an action is possible, such as a peeking card or a grip",
+    "when": [
+      "hint* can swipe",
+      "show* can swipe",
+      "hint* scrollable",
+      "hint* can scroll",
+      "show* can scroll",
+      "hint* can drag",
+      "show* can drag"
+    ],
+    "examples": [
+      "hint that the list can scroll sideways",
+      "show people they can swipe the card away"
+    ],
+    "non_examples": [
+      "I can show you the spreadsheet tomorrow"
+    ]
+  },
+  {
+    "term": "empty state",
+    "means": "the screen shown when there is no content yet, usually explaining and offering a first action",
+    "when": [
+      "nothing~here~yet",
+      "nothing~in~it",
+      "nothing~there~yet",
+      "no~items~yet",
+      "no~results",
+      "is~empty list*",
+      "is~empty inbox",
+      "is~empty screen",
+      "is~empty folder"
+    ],
+    "examples": [
+      "what to show when the list is empty",
+      "design the screen for when the search has no results"
+    ],
+    "non_examples": [
+      "my fridge is empty so plan dinner"
+    ]
+  },
+  {
+    "term": "toast",
+    "means": "a small non-blocking message that appears briefly and fades on its own",
+    "when": [
+      "snackbar",
+      "message* pop* disappear*",
+      "message* pop* fade*",
+      "fade* out message*"
+    ],
+    "examples": [
+      "a little message pops up at the bottom saying saved and then disappears",
+      "show a message after saving that fades out on its own"
+    ],
+    "non_examples": [
+      "send a message to the team about the launch"
+    ]
+  },
+  {
+    "term": "popover",
+    "means": "a small non-modal panel anchored to the control that opened it",
+    "when": [
+      "small~box next",
+      "little~box next",
+      "box* attached button*",
+      "box* attached icon*",
+      "box* anchored"
+    ],
+    "examples": [
+      "tap the avatar and a small box shows up next to it with options",
+      "when I click the icon a little box with settings appears attached to the icon"
+    ],
+    "non_examples": [
+      "put a small box around the heading"
+    ]
+  },
+  {
+    "term": "tooltip",
+    "means": "a short text hint that appears when hovering or focusing a control; not interactive",
+    "when": [
+      "tooltip",
+      "hint* hover*",
+      "label* hover*",
+      "explain* hover*"
+    ],
+    "examples": [
+      "show a tiny label when you hover over the icon",
+      "when someone hovers the button explain what it does in a hint"
+    ],
+    "non_examples": [
+      "hover the mouse over the file and rename it"
+    ]
+  },
+  {
+    "term": "modal dialog",
+    "means": "a window that blocks the content beneath until it is answered; non-modal does not block",
+    "when": [
+      "modal",
+      "popup* block*",
+      "dialog* block*",
+      "dialog* click* behind"
+    ],
+    "examples": [
+      "show a popup in the middle that blocks everything else until they answer",
+      "a dialog in the middle that you cannot click behind"
+    ],
+    "non_examples": [
+      "block out two hours in my calendar for the report"
+    ]
+  },
+  {
+    "term": "sheet / drawer",
+    "means": "a panel that slides in from an edge over the parent view for a scoped task",
+    "when": [
+      "panel* slid* side",
+      "panel* slid* right",
+      "panel* slid* left",
+      "panel* slid* bottom",
+      "panel* slid* edge",
+      "slides~up bottom*",
+      "bottom~sheet",
+      "drawer"
+    ],
+    "unless": [
+      "kitchen desk dresser bedroom"
+    ],
+    "examples": [
+      "a panel slides in from the right with the details",
+      "the settings come up as a panel sliding from the bottom"
+    ],
+    "non_examples": [
+      "slide the cursor along the timeline"
+    ]
+  },
+  {
+    "term": "scrim",
+    "means": "a translucent dimming layer behind a modal that focuses attention on the foreground",
+    "when": [
+      "dim* background",
+      "dim* behind",
+      "darken* behind",
+      "darken* background",
+      "dim~the~rest"
+    ],
+    "examples": [
+      "when the dialog opens dim the rest of the page behind it",
+      "darken the background so the popup stands out"
+    ],
+    "non_examples": [
+      "dim the lights in the scene description"
+    ]
+  },
+  {
+    "term": "focus ring (focus state)",
+    "means": "the visible outline on the element with keyboard focus, shown for keyboard navigation",
+    "when": [
+      "tab outline*",
+      "tabbing outline*",
+      "tab highlight*",
+      "tabbing highlight*",
+      "keyboard* outline*",
+      "keyboard* highlight*",
+      "focus* ring*",
+      "focus* outline*",
+      "focus~state"
+    ],
+    "examples": [
+      "when I tab through the form show an outline on the current field",
+      "keyboard users need to see which button is highlighted"
+    ],
+    "non_examples": [
+      "add a tab for billing in the settings"
+    ]
+  },
+  {
+    "term": "hit target",
+    "means": "the clickable or tappable area of a control, which can be larger than what is drawn",
+    "when": [
+      "small~to~tap",
+      "small~to~click",
+      "hard~to~tap",
+      "hard~to~click",
+      "bigger tap area*",
+      "tap~area"
+    ],
+    "examples": [
+      "the buttons are too small to tap on a phone",
+      "the little x is hard to click, make the clickable area bigger"
+    ],
+    "non_examples": [
+      "it is hard to clean the kitchen floor"
+    ]
+  },
+  {
+    "term": "contrast ratio",
+    "means": "the brightness ratio between text and background; WCAG asks 4.5:1 for body text",
+    "when": [
+      "hard~to~read text*",
+      "hard~to~read background*",
+      "faint text*",
+      "grey* text* white*",
+      "gray* text* white*",
+      "blend* into~the~background",
+      "low~contrast"
+    ],
+    "examples": [
+      "the light grey text on white is hard to read",
+      "the labels blend into the background"
+    ],
+    "non_examples": [
+      "make the essay easier to read"
+    ]
+  },
+  {
+    "term": "layout shift (CLS)",
+    "means": "content that moves unexpectedly while the page loads; fixed by reserving space for it",
+    "when": [
+      "jump* around load*",
+      "jump* when load*",
+      "shift* when load*",
+      "layout jump*",
+      "layout shift*",
+      "push* down load*",
+      "jump* image* load*",
+      "load* above move*"
+    ],
+    "examples": [
+      "the page jumps around when images load",
+      "the button moves down right as I am about to tap it because stuff loads above"
+    ],
+    "non_examples": [
+      "the page loads slowly on mobile"
+    ]
+  },
+  {
+    "term": "debounced search input",
+    "means": "wait until the user pauses typing before running the search, instead of on every keystroke",
+    "when": [
+      "wait* stop* typing",
+      "every~keystroke",
+      "every~keypress",
+      "search* as~you~type",
+      "search* as~they~type",
+      "search* while~typing"
+    ],
+    "examples": [
+      "search as the user types but wait until they stop typing before hitting the API",
+      "do not fire a request on every keystroke"
+    ],
+    "non_examples": [
+      "stop typing in all caps in the email"
+    ]
+  },
+  {
+    "term": "infinite scroll vs pagination",
+    "means": "load more as you scroll endlessly, or split content into numbered pages",
+    "when": [
+      "endless scroll*",
+      "infinite~scroll",
+      "keep* load* scroll*",
+      "load* more scroll*",
+      "page~numbers",
+      "load~more~button",
+      "next~page~button"
+    ],
+    "examples": [
+      "keep loading more posts as you scroll down",
+      "use page numbers at the bottom instead of one endless list"
+    ],
+    "non_examples": [
+      "scroll to the bottom of the document and sign"
+    ]
+  },
+  {
+    "term": "sticky header",
+    "means": "a header that stays pinned at the top of the view while the content scrolls",
+    "when": [
+      "sticky header*",
+      "sticky nav*",
+      "sticky bar*",
+      "sticky footer*",
+      "header* top scroll*",
+      "stay* top scroll*"
+    ],
+    "examples": [
+      "keep the header at the top when you scroll",
+      "the toolbar should stay at the top while scrolling"
+    ],
+    "non_examples": [
+      "buy sticky rice for the party"
+    ]
+  },
+  {
+    "term": "breadcrumbs",
+    "means": "a trail of links showing the path from the home page to the current page",
+    "when": [
+      "breadcrumb*",
+      "trail~of~links",
+      "path~to~the~current~page",
+      "where~you~are trail*"
+    ],
+    "examples": [
+      "add a breadcrumb trail",
+      "show a trail of links at the top, home then settings then profile"
+    ],
+    "non_examples": [
+      "leave a trail of crumbs in the story"
+    ]
+  },
+  {
+    "term": "inline validation",
+    "means": "check a field and show the error beside it as the user fills it in, not after submit",
+    "when": [
+      "error* under~the~field",
+      "error* below~the~field",
+      "invalid as~they~type",
+      "wrong as~they~type",
+      "validat* as~they~type",
+      "error* instead~of~after submit*"
+    ],
+    "examples": [
+      "show the error right under the field instead of after they submit",
+      "tell them the email is invalid as they type, not after they hit submit"
+    ],
+    "non_examples": [
+      "validate the budget with finance before submitting"
+    ]
+  },
+  {
+    "term": "undo instead of confirm",
+    "means": "let people reverse an action with undo rather than interrupting with a confirmation dialog",
+    "when": [
+      "are~you~sure dialog*",
+      "are~you~sure popup*",
+      "are~you~sure prompt*",
+      "are~you~sure message*",
+      "undo confirm*",
+      "undo~button",
+      "undo~buttons",
+      "take~it~back"
+    ],
+    "examples": [
+      "instead of an are you sure popup let them undo it",
+      "after deleting show undo for a few seconds rather than a confirmation"
+    ],
+    "non_examples": [
+      "are you sure about the date for the meeting"
+    ]
+  },
+  {
+    "term": "destructive action",
+    "means": "an action that deletes or cannot be reversed; style it distinctly and keep it apart from safe ones",
+    "when": [
+      "red delete*",
+      "permanent* delet*",
+      "can~t~be~undone",
+      "cannot~be~undone",
+      "irreversible",
+      "dangerous~action",
+      "dangerous~actions"
+    ],
+    "examples": [
+      "make the delete account button red and keep it away from the save button",
+      "deleting a project is permanent so make that action look dangerous"
+    ],
+    "non_examples": [
+      "red velvet cake recipe"
+    ]
+  },
+  {
+    "term": "zero-data state",
+    "means": "what a new user sees before they have any data; teaches and invites the first action",
+    "when": [
+      "before~they~have~any",
+      "before~any~data",
+      "no~data~yet",
+      "first~run screen*",
+      "first~run~experience"
+    ],
+    "examples": [
+      "what a new user sees on the dashboard before they have any data",
+      "a first run screen that nudges people to add their first item"
+    ],
+    "non_examples": [
+      "first run the tests and report any failures"
+    ]
+  },
+  {
+    "term": "truncation (ellipsis)",
+    "means": "cut off text that does not fit and end it with an ellipsis",
+    "when": [
+      "cut* off dots",
+      "long~titles dots",
+      "long~names dots",
+      "long~text dots",
+      "ellipsis"
+    ],
+    "examples": [
+      "if the file name is too long, cut it off with three dots",
+      "long titles should end in dots instead of wrapping"
+    ],
+    "non_examples": [
+      "cut the intro short and keep the rest"
+    ]
+  },
+  {
+    "term": "responsive breakpoints",
+    "means": "viewport widths at which the layout changes, such as stacking columns on small screens",
+    "when": [
+      "column* stack*",
+      "layout* adapt* screen~size",
+      "layout* adapt* screen~sizes",
+      "layout* change* small* screen*",
+      "breakpoint*",
+      "different layout* phone*"
+    ],
+    "examples": [
+      "on a phone the columns should stack into one",
+      "the layout should adapt to the screen size"
+    ],
+    "non_examples": [
+      "stack the boxes in the garage"
+    ]
+  },
+  {
+    "term": "safe area",
+    "means": "the part of the screen clear of the notch, home indicator and system bars",
+    "when": [
+      "notch",
+      "home~indicator",
+      "dynamic~island",
+      "behind~the~notch"
+    ],
+    "unless": [
+      "top~notch"
+    ],
+    "examples": [
+      "content is hidden under the notch",
+      "the bottom button is covered by the home indicator"
+    ],
+    "non_examples": [
+      "the app is top notch"
+    ]
+  },
+  {
+    "term": "design tokens",
+    "means": "named, shared values for color, spacing and type so the whole UI can change from one place",
+    "when": [
+      "design~token",
+      "design~tokens",
+      "color* one~place",
+      "colour* one~place",
+      "same spacing everywhere",
+      "spacing~scale"
+    ],
+    "examples": [
+      "define the colors and spacing in one place so I can change them everywhere",
+      "use the same spacing numbers everywhere instead of random pixel values"
+    ],
+    "non_examples": [
+      "the same color shirts for everyone"
+    ]
+  },
+  {
+    "term": "HUD / overlay",
+    "means": "a small floating display that sits above other windows without taking focus",
+    "when": [
+      "float* indicator*",
+      "float* status*",
+      "float* overlay*",
+      "always~on~top indicator*",
+      "heads~up~display",
+      "hud"
+    ],
+    "examples": [
+      "a little floating indicator that stays on top of other windows while recording",
+      "a floating status bubble on the screen"
+    ],
+    "non_examples": [
+      "float down the river in the story"
+    ]
+  },
+  {
+    "term": "pill (capsule)",
+    "means": "a shape with fully rounded ends, whose corner radius is half its height",
+    "when": [
+      "pill~shape",
+      "pill~shaped",
+      "pill~button",
+      "pill~buttons",
+      "pill~bar",
+      "capsule~shape",
+      "fully~rounded~ends",
+      "rounded~ends"
+    ],
+    "examples": [
+      "make the bar a rounded pill shape",
+      "buttons with fully rounded ends"
+    ],
+    "non_examples": [
+      "remind me to take the pill at noon"
+    ]
+  },
+  {
+    "term": "segmented control",
+    "means": "a row of mutually exclusive options where exactly one is selected",
+    "when": [
+      "segmented control*",
+      "segmented picker*",
+      "row* option* one~at~a~time",
+      "switch* side~by~side"
+    ],
+    "examples": [
+      "a row of three options and you can only choose one at a time",
+      "a little switch with day week and month side by side"
+    ],
+    "non_examples": [
+      "pick one of three options for dinner"
+    ]
+  },
+  {
+    "term": "command palette",
+    "means": "a shortcut-opened search box that finds and runs any command in the app",
+    "when": [
+      "command~palette",
+      "cmd~k",
+      "quick~switcher",
+      "shortcut search* jump*"
+    ],
+    "examples": [
+      "press cmd k and type to find any action",
+      "a search box that opens with a shortcut and lets you jump to any command"
+    ],
+    "non_examples": [
+      "the command line tool prints help"
+    ]
+  },
+  {
+    "term": "wayfinding",
+    "means": "cues that tell users where they are in an app and how to get elsewhere",
+    "when": [
+      "get~lost app*",
+      "know~where~they~are",
+      "which~section obvious*",
+      "which~tab obvious*"
+    ],
+    "examples": [
+      "users get lost navigating the app, they never know where they are",
+      "make it obvious which section of the app you are currently in"
+    ],
+    "non_examples": [
+      "give directions to the airport"
+    ]
+  }
+]
