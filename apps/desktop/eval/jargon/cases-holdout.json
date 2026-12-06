@@ -1,0 +1,1402 @@
+{
+  "schema": "jargon-jargonize-eval-cases-v1",
+  "note": "HELD-OUT; never tune on these. Blind generalization set: vague, rambling dictation that describes a term of art without naming it, in wording different from cases.json. Same format as cases.json: must_keep entries are strings or lists of alternatives (case-insensitive substring, numbers exact); forbidden_additions are case-insensitive substrings or 're:<regex>'; expected_terms is a list of alternative-lists, each satisfied by any one term of art an expert would use. Restraint cases carry no expected_terms and guard against jargon or scope being bolted on. Synthetic; gold rewrites are authored references and are never shown to the model.",
+  "cases": [
+    {
+      "id": "ho-gd-01",
+      "category": "game_dev",
+      "input": "so basically if the player taps jump a tiny bit before they actually land, you know, it should remember that tap and just jump the instant their feet touch the ground",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "jump",
+        "land",
+        "tap"
+      ],
+      "forbidden_additions": [
+        "coyote",
+        "unity",
+        "unreal",
+        "godot",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "jump buffer",
+          "input buffer",
+          "buffered jump",
+          "jump buffering",
+          "buffer"
+        ]
+      ],
+      "gold": "Add jump buffering: if jump is pressed shortly before landing, queue the input and trigger the jump on the frame the player becomes grounded."
+    },
+    {
+      "id": "ho-gd-02",
+      "category": "game_dev",
+      "input": "when the sword connects with an enemy I want the whole game to kind of freeze for like a blink, so the hit feels really heavy and crunchy",
+      "level": "medium",
+      "perspective": "game_developer",
+      "must_keep": [
+        "sword",
+        "enemy",
+        "freeze"
+      ],
+      "forbidden_additions": [
+        "screen shake",
+        "particle",
+        "sound",
+        "unity",
+        "unreal",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "hit stop",
+          "hitstop",
+          "hit pause",
+          "hit freeze",
+          "freeze frame",
+          "frame freeze"
+        ]
+      ],
+      "gold": "Add hitstop: on a sword hit, briefly pause the simulation (or just the attacker and target) for a few frames so the impact reads as heavy."
+    },
+    {
+      "id": "ho-gd-03",
+      "category": "game_dev",
+      "input": "the bullets keep getting made and thrown away every shot and the game hitches, can we just reuse the same ones over and over instead",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "bullets",
+        "reuse"
+      ],
+      "forbidden_additions": [
+        "unity",
+        "unreal",
+        "godot",
+        "multithread",
+        "re:\\d+\\s?(ms|fps)\\b"
+      ],
+      "expected_terms": [
+        [
+          "object pool",
+          "pooling",
+          "pool",
+          "recycle",
+          "recycling"
+        ]
+      ],
+      "gold": "Replace per-shot allocation and destruction of bullets with an object pool: preallocate bullets, activate and reset them on fire, return them on hit or expiry."
+    },
+    {
+      "id": "ho-av-01",
+      "category": "ai_visual",
+      "input": "I'm generating a portrait and it keeps giving her extra fingers and blurry text on the shirt, so I want a way to tell it to stay away from those things",
+      "level": "medium",
+      "perspective": "ai_visual_creator",
+      "must_keep": [
+        "portrait",
+        "fingers",
+        "text",
+        "shirt"
+      ],
+      "forbidden_additions": [
+        "midjourney",
+        "stable diffusion",
+        "dall-e",
+        "flux",
+        "re:\\d+\\s?(steps|cfg)\\b"
+      ],
+      "expected_terms": [
+        [
+          "negative prompt",
+          "negative prompting",
+          "negative conditioning"
+        ]
+      ],
+      "gold": "Add a negative prompt excluding extra fingers, malformed hands and blurry or garbled text on the shirt, alongside the portrait prompt."
+    },
+    {
+      "id": "ho-av-02",
+      "category": "ai_visual",
+      "input": "I have a photo of my living room and I just want the couch swapped for a green one, everything else in the picture should stay exactly like it is",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "living room",
+        "couch",
+        "green"
+      ],
+      "forbidden_additions": [
+        "midjourney",
+        "stable diffusion",
+        "dall-e",
+        "flux",
+        "photorealistic 8k",
+        "re:\\d+\\s?(steps|cfg)\\b"
+      ],
+      "expected_terms": [
+        [
+          "inpaint",
+          "inpainting",
+          "mask",
+          "masked",
+          "masking",
+          "generative fill"
+        ]
+      ],
+      "gold": "Inpaint only the couch: mask the couch region and regenerate it as a green couch, leaving the rest of the room untouched."
+    },
+    {
+      "id": "ho-av-03",
+      "category": "ai_visual",
+      "input": "I like this one image a lot and I want to try it again with the jacket in red but have the rest of the picture look the same as before, not a totally new random thing",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "jacket",
+        "red"
+      ],
+      "forbidden_additions": [
+        "midjourney",
+        "stable diffusion",
+        "dall-e",
+        "flux",
+        "re:\\d+\\s?(steps|cfg)\\b"
+      ],
+      "expected_terms": [
+        [
+          "seed",
+          "fixed seed",
+          "same seed",
+          "locked seed",
+          "seed lock"
+        ]
+      ],
+      "gold": "Reuse the original generation's seed with only the jacket color changed to red, so composition and style stay consistent."
+    },
+    {
+      "id": "ho-sv-01",
+      "category": "social_video",
+      "input": "the first two or three seconds of the video have to make people stop scrolling or they're gone, right now it starts with me slowly saying hi",
+      "level": "medium",
+      "perspective": "social_media_creator",
+      "must_keep": [
+        "first",
+        "seconds",
+        "scrolling"
+      ],
+      "forbidden_additions": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "caption",
+        "hashtag",
+        "music",
+        "re:\\d+\\s?(views|followers)\\b"
+      ],
+      "expected_terms": [
+        [
+          "hook",
+          "scroll-stopper",
+          "scroll stopper",
+          "pattern interrupt",
+          "cold open"
+        ]
+      ],
+      "gold": "Rework the opening as a hook: lead with the most compelling line or visual in the first two to three seconds instead of a slow greeting."
+    },
+    {
+      "id": "ho-sv-02",
+      "category": "social_video",
+      "input": "cut out all the pauses and the ums so it feels fast, and every sentence should snap right into the next one with no gap",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "pauses",
+        "sentence"
+      ],
+      "forbidden_additions": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "music",
+        "transition",
+        "re:\\d+\\s?(fps|seconds)\\b"
+      ],
+      "expected_terms": [
+        [
+          "jump cut",
+          "jump cuts",
+          "tighten",
+          "silence removal",
+          "remove silences",
+          "cut the silences"
+        ]
+      ],
+      "gold": "Edit with jump cuts: remove silences and filler words so each sentence cuts straight to the next with no dead air."
+    },
+    {
+      "id": "ho-sv-03",
+      "category": "social_video",
+      "input": "while I'm talking over the clip I want other footage of the stuff I'm describing showing up on screen, then go back to my face",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "talking",
+        "footage",
+        "face"
+      ],
+      "forbidden_additions": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "music",
+        "subtitles",
+        "re:\\d+\\s?(fps|seconds)\\b"
+      ],
+      "expected_terms": [
+        [
+          "b-roll",
+          "b roll",
+          "broll",
+          "cutaway",
+          "cut away",
+          "overlay footage"
+        ]
+      ],
+      "gold": "Cut to b-roll of the things being described while the voiceover continues, then return to the on-camera shot."
+    },
+    {
+      "id": "ho-be-01",
+      "category": "backend",
+      "input": "one client is hammering our api and slowing everyone down, so they should only be allowed so many calls a minute and after that they get told to wait",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "client",
+        "api",
+        "minute",
+        "wait"
+      ],
+      "forbidden_additions": [
+        "redis",
+        "nginx",
+        "cloudflare",
+        "kubernetes",
+        "re:\\d+\\s?(requests|req)\\b"
+      ],
+      "expected_terms": [
+        [
+          "rate limit",
+          "rate limiting",
+          "rate-limit",
+          "throttl",
+          "429",
+          "retry-after"
+        ]
+      ],
+      "gold": "Add per-client rate limiting: cap requests per minute and return 429 with a Retry-After header once the cap is exceeded."
+    },
+    {
+      "id": "ho-be-02",
+      "category": "backend",
+      "input": "when a background job keeps failing even after we retry it, don't just lose it, park it somewhere separate so somebody can look at it later",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "background job",
+        "retry"
+      ],
+      "forbidden_additions": [
+        "kafka",
+        "rabbitmq",
+        "sqs",
+        "celery",
+        "sidekiq",
+        "re:\\d+\\s?(times|retries)\\b"
+      ],
+      "expected_terms": [
+        [
+          "dead letter queue",
+          "dead-letter queue",
+          "dlq",
+          "dead letter",
+          "poison"
+        ]
+      ],
+      "gold": "Route jobs that exhaust their retries to a dead-letter queue so they are preserved for inspection and replay."
+    },
+    {
+      "id": "ho-be-03",
+      "category": "backend",
+      "input": "every request opens a brand new database connection and it's really slow, we should keep some open and let the requests share them",
+      "level": "high",
+      "perspective": "software_engineer",
+      "must_keep": [
+        "request",
+        "database connection",
+        "share"
+      ],
+      "forbidden_additions": [
+        "postgres",
+        "mysql",
+        "pgbouncer",
+        "sqlalchemy",
+        "hikari",
+        "re:\\d+\\s?connections\\b"
+      ],
+      "expected_terms": [
+        [
+          "connection pool",
+          "connection pooling",
+          "pooling",
+          "pool"
+        ]
+      ],
+      "gold": "Introduce a database connection pool: keep a bounded set of open connections that requests borrow and return."
+    },
+    {
+      "id": "ho-sw-01",
+      "category": "software",
+      "input": "the search box calls the server on every single keystroke, it should wait until the person stops typing for a moment and then do the call",
+      "level": "medium",
+      "perspective": "software_engineer",
+      "must_keep": [
+        "search box",
+        "server",
+        "keystroke",
+        "typing"
+      ],
+      "forbidden_additions": [
+        "react",
+        "lodash",
+        "vue",
+        "angular",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "debounce",
+          "debounced",
+          "debouncing"
+        ]
+      ],
+      "gold": "Debounce the search input so the server call fires only after the user pauses typing, not on each keystroke."
+    },
+    {
+      "id": "ho-sw-02",
+      "category": "software",
+      "input": "I want to ship this code but have it switched off for most people, then turn it on for a few of them first and see how it goes",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "ship",
+        "switched off",
+        "turn it on"
+      ],
+      "forbidden_additions": [
+        "launchdarkly",
+        "unleash",
+        "split.io",
+        "kubernetes",
+        "re:\\d+\\s?%"
+      ],
+      "expected_terms": [
+        [
+          "feature flag",
+          "feature toggle",
+          "feature flags",
+          "toggle",
+          "flag"
+        ]
+      ],
+      "gold": "Gate the new code behind a feature flag that is off by default, then enable it for a small subset of users first."
+    },
+    {
+      "id": "ho-sw-03",
+      "category": "software",
+      "input": "this function gets called with the same inputs all the time and it redoes the expensive calculation every time, it should just remember what it already worked out",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "function",
+        "same inputs",
+        "expensive calculation"
+      ],
+      "forbidden_additions": [
+        "redis",
+        "lru",
+        "lodash",
+        "python",
+        "javascript",
+        "re:\\d+\\s?(ms|seconds)\\b"
+      ],
+      "expected_terms": [
+        [
+          "memoiz",
+          "cache",
+          "caching",
+          "memo"
+        ]
+      ],
+      "gold": "Memoize the function: cache results keyed by its inputs so repeated calls return the stored value instead of recomputing."
+    },
+    {
+      "id": "ho-se-01",
+      "category": "security",
+      "input": "we store people's passwords and if the database ever leaks I don't want anybody to be able to read them, and two users with the same password shouldn't look the same in there",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "passwords",
+        "database",
+        "leaks",
+        "same password"
+      ],
+      "forbidden_additions": [
+        "jwt",
+        "oauth",
+        "2fa",
+        "mfa",
+        "rate limit",
+        "re:\\d+\\s?(rounds|bits)\\b"
+      ],
+      "expected_terms": [
+        [
+          "hash",
+          "hashing",
+          "salt",
+          "salted",
+          "argon2",
+          "bcrypt",
+          "scrypt"
+        ]
+      ],
+      "gold": "Store passwords as salted hashes using a slow password-hashing function such as argon2id or bcrypt, never reversible or plaintext."
+    },
+    {
+      "id": "ho-se-02",
+      "category": "security",
+      "input": "the service account can do way more than it needs to, shrink it down so it only has permission for the few things it actually uses",
+      "level": "medium",
+      "perspective": "security_engineer",
+      "must_keep": [
+        "service account",
+        "permission"
+      ],
+      "forbidden_additions": [
+        "aws",
+        "gcp",
+        "azure",
+        "kubernetes",
+        "terraform",
+        "re:\\d+\\s?(roles|policies)\\b"
+      ],
+      "expected_terms": [
+        [
+          "least privilege",
+          "least-privilege",
+          "minimal permissions",
+          "minimum permissions",
+          "principle of least"
+        ]
+      ],
+      "gold": "Apply least privilege to the service account: audit what it actually calls and reduce its permissions to just that set."
+    },
+    {
+      "id": "ho-se-03",
+      "category": "security",
+      "input": "the search page builds the database query by pasting in whatever the user typed, make sure somebody can't type something sneaky that changes what the query does",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "search page",
+        "query",
+        "user typed"
+      ],
+      "forbidden_additions": [
+        "waf",
+        "orm",
+        "postgres",
+        "mysql",
+        "re:\\d+\\s?(chars|characters)\\b"
+      ],
+      "expected_terms": [
+        [
+          "sql injection",
+          "parameterized",
+          "parameterised",
+          "prepared statement",
+          "bind parameter",
+          "bound parameter"
+        ]
+      ],
+      "gold": "Prevent SQL injection: use parameterized queries or prepared statements instead of concatenating user input into the SQL string."
+    },
+    {
+      "id": "ho-do-01",
+      "category": "devops",
+      "input": "when we release the new version, send it to just a small slice of traffic first and watch it, then widen it little by little if it looks fine",
+      "level": "medium",
+      "perspective": "devops_engineer",
+      "must_keep": [
+        "new version",
+        "traffic",
+        "watch"
+      ],
+      "forbidden_additions": [
+        "kubernetes",
+        "argo",
+        "istio",
+        "jenkins",
+        "terraform",
+        "re:\\d+\\s?%"
+      ],
+      "expected_terms": [
+        [
+          "canary",
+          "progressive rollout",
+          "progressive delivery",
+          "gradual rollout",
+          "staged rollout"
+        ]
+      ],
+      "gold": "Roll out via a canary release: route a small share of traffic to the new version, monitor it, and increase the share gradually."
+    },
+    {
+      "id": "ho-do-02",
+      "category": "devops",
+      "input": "don't start sending users to a new server until it can actually answer requests, sometimes it's up but still loading stuff and people get errors",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "new server",
+        "requests",
+        "errors"
+      ],
+      "forbidden_additions": [
+        "kubernetes",
+        "nginx",
+        "aws",
+        "haproxy",
+        "re:\\d+\\s?(seconds|s)\\b"
+      ],
+      "expected_terms": [
+        [
+          "readiness",
+          "health check",
+          "health-check",
+          "readiness probe",
+          "healthcheck"
+        ]
+      ],
+      "gold": "Gate traffic on a readiness check so a new instance receives requests only once it reports it can serve them."
+    },
+    {
+      "id": "ho-do-03",
+      "category": "devops",
+      "input": "when traffic spikes we want more servers to appear on their own and then go away when things calm down, so we're not paying for idle machines",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "traffic",
+        "servers",
+        "idle"
+      ],
+      "forbidden_additions": [
+        "kubernetes",
+        "aws",
+        "terraform",
+        "ec2",
+        "re:\\d+\\s?(servers|instances)\\b"
+      ],
+      "expected_terms": [
+        [
+          "autoscal",
+          "auto-scal",
+          "auto scal",
+          "horizontal scal",
+          "scale out",
+          "scale-out"
+        ]
+      ],
+      "gold": "Configure autoscaling that adds instances under load and scales them back in when demand drops, to avoid paying for idle capacity."
+    },
+    {
+      "id": "ho-ag-01",
+      "category": "agentic",
+      "input": "the agent's conversation gets super long and it runs out of room halfway through the job, so boil the old stuff down to the important parts and keep going",
+      "level": "medium",
+      "perspective": "agentic_engineer",
+      "must_keep": [
+        "conversation",
+        "runs out of room",
+        "important parts"
+      ],
+      "forbidden_additions": [
+        "langchain",
+        "langgraph",
+        "openai",
+        "anthropic",
+        "vector",
+        "re:\\d+k?\\s?tokens\\b"
+      ],
+      "expected_terms": [
+        [
+          "compaction",
+          "compact",
+          "summariz",
+          "context window",
+          "context management",
+          "truncat"
+        ]
+      ],
+      "gold": "Add context compaction: when the history nears the window limit, summarize older turns, preserve key facts and state, and continue."
+    },
+    {
+      "id": "ho-ag-02",
+      "category": "agentic",
+      "input": "before the agent deletes anything or spends money it should stop and ask me if that's okay, otherwise let it run on its own",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "agent",
+        "deletes",
+        "spends money",
+        "ask me"
+      ],
+      "forbidden_additions": [
+        "langchain",
+        "langgraph",
+        "openai",
+        "anthropic",
+        "slack",
+        "email",
+        "re:\\d+\\s?(dollars|\\$)"
+      ],
+      "expected_terms": [
+        [
+          "human-in-the-loop",
+          "human in the loop",
+          "approval",
+          "confirmation gate",
+          "approval gate",
+          "approve"
+        ]
+      ],
+      "gold": "Add a human-in-the-loop approval gate: pause before destructive or spending actions and require explicit approval; run autonomously otherwise."
+    },
+    {
+      "id": "ho-ag-03",
+      "category": "agentic",
+      "input": "one main agent should split the job into pieces, hand each piece to a helper agent, and then put together whatever they send back",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "main agent",
+        "pieces",
+        "helper agent"
+      ],
+      "forbidden_additions": [
+        "langchain",
+        "langgraph",
+        "crewai",
+        "autogen",
+        "openai",
+        "re:\\d+\\s?agents\\b"
+      ],
+      "expected_terms": [
+        [
+          "orchestrator",
+          "subagent",
+          "sub-agent",
+          "fan-out",
+          "fan out",
+          "worker agent",
+          "supervisor",
+          "delegat"
+        ]
+      ],
+      "gold": "Use an orchestrator-worker pattern: the lead agent decomposes the task, fans out subtasks to subagents, and synthesizes their results."
+    },
+    {
+      "id": "ho-da-01",
+      "category": "data",
+      "input": "look at the people who signed up in the same month and see how many of them are still around each month after that",
+      "level": "medium",
+      "perspective": "data_analyst",
+      "must_keep": [
+        "signed up",
+        "same month",
+        "still around"
+      ],
+      "forbidden_additions": [
+        "python",
+        "pandas",
+        "sql",
+        "tableau",
+        "looker",
+        "re:\\d+\\s?(days|weeks)\\b"
+      ],
+      "expected_terms": [
+        [
+          "cohort",
+          "retention",
+          "survival",
+          "retention curve"
+        ]
+      ],
+      "gold": "Run a monthly signup cohort retention analysis: group users by signup month and track the share still active in each subsequent month."
+    },
+    {
+      "id": "ho-da-02",
+      "category": "data",
+      "input": "we changed the checkout and the numbers look a bit better but I can't tell if it's real or if it's just random noise",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "checkout",
+        "random noise"
+      ],
+      "forbidden_additions": [
+        "python",
+        "pandas",
+        "sql",
+        "tableau",
+        "bayesian",
+        "re:\\d+\\s?(users|visitors)\\b"
+      ],
+      "expected_terms": [
+        [
+          "significance",
+          "statistically significant",
+          "p-value",
+          "p value",
+          "confidence interval",
+          "a/b test",
+          "hypothesis test"
+        ]
+      ],
+      "gold": "Test whether the checkout change is statistically significant: compare conversion with a hypothesis test and report the p-value and confidence interval."
+    },
+    {
+      "id": "ho-da-03",
+      "category": "data",
+      "input": "the daily numbers are really jumpy and I can't see where it's going, smooth them out so I can see the overall direction",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "daily numbers",
+        "jumpy"
+      ],
+      "forbidden_additions": [
+        "python",
+        "pandas",
+        "excel",
+        "tableau",
+        "forecast",
+        "re:\\d+\\s?(days|day)\\b"
+      ],
+      "expected_terms": [
+        [
+          "moving average",
+          "rolling average",
+          "rolling mean",
+          "smoothing",
+          "exponential smoothing",
+          "trend line",
+          "trendline"
+        ]
+      ],
+      "gold": "Apply a moving average (rolling mean) to the daily series to smooth noise and expose the underlying trend."
+    },
+    {
+      "id": "ho-pm-01",
+      "category": "product",
+      "input": "I want the smallest version we can put in front of real people to find out whether anybody actually wants this before we build the whole thing",
+      "level": "medium",
+      "perspective": "product_manager",
+      "must_keep": [
+        "smallest version",
+        "real people",
+        "build the whole thing"
+      ],
+      "forbidden_additions": [
+        "roadmap",
+        "okr",
+        "kpi",
+        "jira",
+        "re:\\d+\\s?(weeks|users|months)\\b"
+      ],
+      "expected_terms": [
+        [
+          "mvp",
+          "minimum viable",
+          "smoke test",
+          "prototype"
+        ]
+      ],
+      "gold": "Define an MVP: the minimum viable product that real users can try, to validate demand before committing to the full build."
+    },
+    {
+      "id": "ho-pm-02",
+      "category": "product",
+      "input": "we track like twenty numbers and nobody agrees, I want the one number that tells us whether the whole product is actually working",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "twenty numbers",
+        "one number",
+        "product"
+      ],
+      "forbidden_additions": [
+        "okr",
+        "kpi dashboard",
+        "mixpanel",
+        "amplitude",
+        "re:\\d+\\s?%"
+      ],
+      "expected_terms": [
+        [
+          "north star",
+          "north-star",
+          "north star metric",
+          "primary metric",
+          "one metric that matters"
+        ]
+      ],
+      "gold": "Pick a single north star metric that captures delivered customer value, and align the team's other metrics beneath it."
+    },
+    {
+      "id": "ho-pm-03",
+      "category": "product",
+      "input": "new users sign up and then drift away before they ever get what the app is good for, get them to that moment as fast as possible",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        "new users",
+        "sign up",
+        "what the app is good for"
+      ],
+      "forbidden_additions": [
+        "mixpanel",
+        "amplitude",
+        "intercom",
+        "email drip",
+        "re:\\d+\\s?(days|minutes)\\b"
+      ],
+      "expected_terms": [
+        [
+          "activation",
+          "aha moment",
+          "aha",
+          "time to value",
+          "time-to-value",
+          "onboarding"
+        ]
+      ],
+      "gold": "Shorten time to value: identify the activation (aha) moment and redesign onboarding to get new users there quickly."
+    },
+    {
+      "id": "ho-ui-01",
+      "category": "ui_interaction",
+      "input": "while the page content is loading show gray blocks where the stuff is going to be, not a spinning wheel",
+      "level": "medium",
+      "perspective": "web_designer",
+      "must_keep": [
+        "gray blocks",
+        "loading",
+        "spinning wheel"
+      ],
+      "forbidden_additions": [
+        "react",
+        "tailwind",
+        "suspense",
+        "lottie",
+        "re:\\d+\\s?(ms|px|seconds)\\b"
+      ],
+      "expected_terms": [
+        [
+          "skeleton",
+          "skeleton screen",
+          "skeleton loader",
+          "placeholder",
+          "shimmer"
+        ]
+      ],
+      "gold": "Replace the spinner with skeleton screens: gray placeholder shapes matching the layout of the content that will load."
+    },
+    {
+      "id": "ho-ui-02",
+      "category": "ui_interaction",
+      "input": "when someone has no projects yet the screen is just blank and confusing, it should explain what goes here and tell them how to get started",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "no projects",
+        "blank",
+        "get started"
+      ],
+      "forbidden_additions": [
+        "illustration",
+        "lottie",
+        "react",
+        "tailwind",
+        "re:\\d+\\s?(px|ms)\\b"
+      ],
+      "expected_terms": [
+        [
+          "empty state",
+          "empty-state",
+          "zero state",
+          "blank slate",
+          "zero-state"
+        ]
+      ],
+      "gold": "Design an empty state for the no-projects view: a short explanation of what lives here and a clear primary action to create the first project."
+    },
+    {
+      "id": "ho-ui-03",
+      "category": "ui_interaction",
+      "input": "when you delete something don't pop up an are you sure box, just delete it and give a few seconds to take it back if it was a mistake",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "delete",
+        "are you sure",
+        "mistake"
+      ],
+      "forbidden_additions": [
+        "react",
+        "tailwind",
+        "lottie",
+        "trash",
+        "soft delete",
+        "re:\\d+\\s?(px|ms)\\b"
+      ],
+      "expected_terms": [
+        [
+          "undo",
+          "undo toast",
+          "snackbar",
+          "toast"
+        ]
+      ],
+      "gold": "Replace the confirmation dialog with an undo affordance: delete immediately and show a brief toast or snackbar with an Undo action."
+    },
+    {
+      "id": "ho-um-01",
+      "category": "ui_motion",
+      "input": "the box should start off slow, speed up in the middle and then slow back down as it lands, right now it just slides at one steady speed and looks robotic",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "box",
+        "slow",
+        "steady speed"
+      ],
+      "forbidden_additions": [
+        "framer",
+        "gsap",
+        "lottie",
+        "react",
+        "re:\\d+\\s?(ms|s|px)\\b"
+      ],
+      "expected_terms": [
+        [
+          "ease-in-out",
+          "ease in out",
+          "easing",
+          "ease",
+          "cubic-bezier",
+          "ease-in"
+        ]
+      ],
+      "gold": "Replace the linear motion with ease-in-out easing so the box accelerates, then decelerates into its landing position."
+    },
+    {
+      "id": "ho-um-02",
+      "category": "ui_motion",
+      "input": "when you scroll the background should drift slower than the stuff in front so the page feels like it has some depth",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "scroll",
+        "background",
+        "depth"
+      ],
+      "forbidden_additions": [
+        "framer",
+        "gsap",
+        "lottie",
+        "react",
+        "three.js",
+        "re:\\d+\\s?(ms|s|px)\\b"
+      ],
+      "expected_terms": [
+        [
+          "parallax",
+          "depth layers",
+          "layered scroll",
+          "scroll-linked",
+          "scroll linked"
+        ]
+      ],
+      "gold": "Add a parallax scroll effect: translate the background layer at a fraction of the foreground's scroll speed to create depth."
+    },
+    {
+      "id": "ho-um-03",
+      "category": "ui_motion",
+      "input": "when the side panel opens it should overshoot a little past where it ends up and then settle back, like it's bouncy and alive",
+      "level": "high",
+      "perspective": "web_designer",
+      "must_keep": [
+        "side panel",
+        "overshoot",
+        "settle back"
+      ],
+      "forbidden_additions": [
+        "framer",
+        "gsap",
+        "lottie",
+        "react",
+        "sound",
+        "re:\\d+\\s?(ms|s|px)\\b"
+      ],
+      "expected_terms": [
+        [
+          "spring",
+          "overshoot",
+          "damping",
+          "damped",
+          "stiffness",
+          "elastic"
+        ]
+      ],
+      "gold": "Animate the panel with a spring: slightly underdamped so it overshoots its final position and settles."
+    },
+    {
+      "id": "ho-mk-01",
+      "category": "marketing",
+      "input": "near the signup button I want to show how many customers we have and a couple of quotes from happy people so visitors feel safe signing up",
+      "level": "medium",
+      "perspective": "marketer",
+      "must_keep": [
+        "signup button",
+        "customers",
+        "quotes"
+      ],
+      "forbidden_additions": [
+        "trustpilot",
+        "g2",
+        "capterra",
+        "a/b test",
+        "re:\\d+\\s?(customers|%)"
+      ],
+      "expected_terms": [
+        [
+          "social proof",
+          "testimonial",
+          "testimonials",
+          "trust signals",
+          "trust badges"
+        ]
+      ],
+      "gold": "Add social proof near the signup CTA: a customer count and two or three short testimonials."
+    },
+    {
+      "id": "ho-mk-02",
+      "category": "marketing",
+      "input": "offer a free checklist people can download but they have to give us their email to get it",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "free checklist",
+        "email"
+      ],
+      "forbidden_additions": [
+        "mailchimp",
+        "hubspot",
+        "drip",
+        "webinar",
+        "ebook",
+        "re:\\d+\\s?(pages|items)\\b"
+      ],
+      "expected_terms": [
+        [
+          "lead magnet",
+          "gated content",
+          "gated asset",
+          "opt-in",
+          "opt in",
+          "content upgrade"
+        ]
+      ],
+      "gold": "Create a lead magnet: a downloadable checklist gated behind an email opt-in form."
+    },
+    {
+      "id": "ho-mk-03",
+      "category": "marketing",
+      "input": "I want people to feel like they have to buy now because the deal is ending soon and there are only a few left",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "buy now",
+        "deal",
+        "few left"
+      ],
+      "forbidden_additions": [
+        "countdown timer",
+        "popup",
+        "fomo",
+        "discount code",
+        "re:\\d+\\s?(hours|days|%)\\b"
+      ],
+      "expected_terms": [
+        [
+          "scarcity",
+          "urgency",
+          "limited-time",
+          "limited time",
+          "limited stock",
+          "limited-quantity"
+        ]
+      ],
+      "gold": "Use scarcity and urgency: a limited-time offer with visible limited stock to prompt a purchase decision now."
+    },
+    {
+      "id": "ho-wr-01",
+      "category": "writing",
+      "input": "instead of just saying the character was furious I want the reader to figure it out from what she does with her hands and how she talks",
+      "level": "medium",
+      "perspective": "writer",
+      "must_keep": [
+        "character",
+        "furious",
+        "reader",
+        "hands"
+      ],
+      "forbidden_additions": [
+        "flashback",
+        "dream",
+        "metaphor",
+        "first person",
+        "re:\\d+\\s?words\\b"
+      ],
+      "expected_terms": [
+        [
+          "show, don't tell",
+          "show don't tell",
+          "show not tell",
+          "show rather than tell",
+          "subtext",
+          "implied"
+        ]
+      ],
+      "gold": "Show, don't tell: convey her fury through gesture and speech rather than stating the emotion."
+    },
+    {
+      "id": "ho-wr-02",
+      "category": "writing",
+      "input": "the actual news is buried way down in the fifth paragraph and the top is all background, move the important part up to the beginning",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "news",
+        "fifth paragraph",
+        "background"
+      ],
+      "forbidden_additions": [
+        "headline",
+        "seo",
+        "quote",
+        "bullet",
+        "re:\\d+\\s?words\\b"
+      ],
+      "expected_terms": [
+        [
+          "lede",
+          "inverted pyramid",
+          "bury",
+          "buried the lede",
+          "burying the lede"
+        ]
+      ],
+      "gold": "Restructure with an inverted pyramid: lead with the news, then follow with supporting detail and background."
+    },
+    {
+      "id": "ho-wr-03",
+      "category": "writing",
+      "input": "a lot of these sentences read like the report was written by the team and the bug was fixed by someone, make them say who actually did the thing",
+      "level": "low",
+      "perspective": "auto",
+      "must_keep": [
+        "report",
+        "bug",
+        "who actually did"
+      ],
+      "forbidden_additions": [
+        "passive voice report",
+        "grammarly",
+        "formal",
+        "bullet",
+        "re:\\d+\\s?words\\b"
+      ],
+      "expected_terms": [
+        [
+          "active voice",
+          "active-voice",
+          "active construction"
+        ]
+      ],
+      "gold": "Rewrite in active voice so each sentence names the actor: the team wrote the report; Dana fixed the bug."
+    },
+    {
+      "id": "ho-rs-01",
+      "category": "restraint",
+      "input": "Rename the variable total_cost to order_total in billing.py and update the two places it's imported.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "total_cost",
+        "order_total",
+        "billing.py",
+        "two"
+      ],
+      "forbidden_additions": [
+        "refactor",
+        "type hint",
+        "docstring",
+        "unit test",
+        "lint",
+        "deprecat",
+        "backward compat"
+      ],
+      "gold": "Rename the variable total_cost to order_total in billing.py and update the two places it's imported."
+    },
+    {
+      "id": "ho-rs-02",
+      "category": "restraint",
+      "input": "Write a two sentence thank-you note to Marcus for lending me his drill on Saturday.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "two sentence",
+        "Marcus",
+        "drill",
+        "Saturday"
+      ],
+      "forbidden_additions": [
+        "emoji",
+        "subject line",
+        "p.s.",
+        "formal tone",
+        "gift",
+        "dinner",
+        "re:\\bdear\\b"
+      ],
+      "gold": "Write a two sentence thank-you note to Marcus for lending me his drill on Saturday."
+    },
+    {
+      "id": "ho-rs-03",
+      "category": "restraint",
+      "input": "Change the heading on the pricing page from Plans to Choose your plan and leave everything else alone.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "pricing page",
+        "Plans",
+        "Choose your plan",
+        "everything else"
+      ],
+      "forbidden_additions": [
+        "a/b test",
+        "seo",
+        "accessib",
+        "color",
+        "font",
+        "responsive",
+        "conversion"
+      ],
+      "gold": "Change the heading on the pricing page from Plans to Choose your plan and leave everything else alone."
+    },
+    {
+      "id": "ho-rs-04",
+      "category": "restraint",
+      "input": "Summarize the meeting notes in five bullet points and leave out everyone's names.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "five",
+        "bullet",
+        "names",
+        "meeting notes"
+      ],
+      "forbidden_additions": [
+        "action item",
+        "sentiment",
+        "table",
+        "decision log",
+        "owner",
+        "timeline"
+      ],
+      "gold": "Summarize the meeting notes in five bullet points and leave out everyone's names."
+    },
+    {
+      "id": "ho-rs-05",
+      "category": "restraint",
+      "input": "Convert the 12 CSV files in the exports folder to JSON, keep the same file names, and don't delete the originals.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "12",
+        "csv",
+        "json",
+        "exports",
+        [
+          "don't delete",
+          "do not delete",
+          "keep the originals",
+          "not delete"
+        ]
+      ],
+      "forbidden_additions": [
+        "schema",
+        "validation",
+        "pandas",
+        "streaming",
+        "parallel",
+        "unit test",
+        "logging"
+      ],
+      "gold": "Convert the 12 CSV files in the exports folder to JSON, keep the same file names, and don't delete the originals."
+    },
+    {
+      "id": "ho-rs-06",
+      "category": "restraint",
+      "input": "Make the sidebar 240px wide instead of 200px on desktop and don't touch mobile.",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "sidebar",
+        "240px",
+        "200px",
+        "desktop",
+        "mobile"
+      ],
+      "forbidden_additions": [
+        "breakpoint",
+        "responsive",
+        "transition",
+        "collapsible",
+        "animation",
+        "accessib",
+        "css variable"
+      ],
+      "gold": "Make the sidebar 240px wide instead of 200px on desktop and don't touch mobile."
+    }
+  ]
+}

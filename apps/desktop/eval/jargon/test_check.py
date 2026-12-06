@@ -167,6 +167,28 @@ class SummaryTests(unittest.TestCase):
                 self.assertTrue(g, c["id"])
         self.assertGreaterEqual(sum(1 for c in cases if c.get("expected_terms")), 24)
 
+    def test_holdout_file_is_well_formed_and_disjoint(self):
+        data = json.loads((HERE / "cases-holdout.json").read_text())
+        self.assertIn("never tune", data["note"])
+        cases = data["cases"]
+        self.assertEqual(len(cases), 48)
+        ids = [c["id"] for c in cases]
+        self.assertEqual(len(ids), len(set(ids)))
+        main_ids = {c["id"] for c in json.loads((HERE / "cases.json").read_text())["cases"]}
+        self.assertFalse(main_ids & set(ids))
+        for c in cases:
+            for k in ("input", "level", "perspective", "must_keep", "forbidden_additions", "gold"):
+                self.assertIn(k, c, c["id"])
+            if c["category"] == "restraint":
+                self.assertNotIn("expected_terms", c)
+            else:
+                self.assertTrue(c.get("expected_terms"), c["id"])
+        self.assertEqual(sum(1 for c in cases if c["category"] == "restraint"), 6)
+
+    def test_cases_option_defaults_to_cases_json(self):
+        src = (HERE / "check.py").read_text()
+        self.assertIn('"--cases", default=str(HERE / "cases.json")', src)
+
 
 if __name__ == "__main__":
     unittest.main()

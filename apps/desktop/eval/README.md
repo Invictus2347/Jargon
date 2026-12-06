@@ -91,3 +91,15 @@ Reports break results down by profile, arm, family, category and settings combin
 ## Bundled-model machine checks
 
 `jargon/run.sh CHECKOUT_APPS_DESKTOP LABEL [WORK_DIR]` builds `jargon/harness` against the `jargon-compose` and `jargon-local-endpoint` crates of the given checkout, starts the installed bundled Qwen3 4B runtime from `~/Library/Application Support/com.jargon.desktop` on a free loopback port with the app's flags, runs `jargon/cases.json` into `jargon/runs/LABEL/`, and stops the server. `python3 -I jargon/check.py --label LABEL [--label OTHER]` then writes `jargon/report.md` and `jargon/machine-check.json`: schema validation, must-keep facts, forbidden additions, new numbers and length ratio per case. These are machine checks, not a quality score.
+
+## Held-out generalization set
+
+`jargon/cases-holdout.json` holds 48 blind cases (3 each for 14 vocabulary categories plus 6 `restraint` cases) in the same format as `jargon/cases.json`. Inputs describe a term of art without naming it, in wording unlike `cases.json`; `expected_terms` list the term an expert would use with reasonable alternatives. It exists to measure whether vocabulary changes generalize, so never tune on it: do not read its cases while editing vocabulary, and do not add its ids or phrasings to `cases.json`. Run it with the same harness and score it with `check.py --cases`:
+
+```sh
+CASES=$PWD/apps/desktop/eval/jargon/cases-holdout.json OUT_DIR=$PWD/apps/desktop/eval/jargon/runs/holdout-LABEL \
+  apps/desktop/eval/jargon/run.sh $PWD/apps/desktop holdout-LABEL
+python3 -I apps/desktop/eval/jargon/check.py --cases apps/desktop/eval/jargon/cases-holdout.json --label holdout-LABEL
+```
+
+`--cases` defaults to `cases.json`.
