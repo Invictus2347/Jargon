@@ -120,12 +120,14 @@ impl CustomRole {
 /// The complete provider system text: the built-in policy, then, for Prompt
 /// intent only, the selected role brief. `compact` selects the short form a
 /// small-context route can afford; a custom role has no shorter form.
+#[allow(clippy::too_many_arguments)]
 pub(crate) fn system_text(
     policy: &str,
     intent: crate::Intent,
     perspective: Perspective,
     custom: Option<&CustomRole>,
     packs: &[crate::lexicon::Pack],
+    cues: &[&crate::cues::Cue],
     level: crate::Level,
     compact: bool,
 ) -> Option<String> {
@@ -151,6 +153,10 @@ pub(crate) fn system_text(
     if let Some(lexicon) = crate::lexicon::lexicon_text(packs, compact, level) {
         text.push_str("\n\n");
         text.push_str(&lexicon);
+    }
+    if let Some(terms) = crate::cues::cues_text(cues, compact) {
+        text.push_str("\n\n");
+        text.push_str(&terms);
     }
     Some(text)
 }

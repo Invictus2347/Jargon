@@ -500,14 +500,41 @@ fn render(cases: &[(String, String)]) -> String {
         .collect()
 }
 
+/// With `JARGON_BLESS_GOLDEN=1`, rewrites the pinned block in this file to the
+/// current output instead of comparing; run once after an intended wire change.
+fn pinned(name: &str, actual: &str, expected: &str) {
+    if std::env::var_os("JARGON_BLESS_GOLDEN").is_none() {
+        assert_eq!(actual, expected);
+        return;
+    }
+    let path = concat!(env!("CARGO_MANIFEST_DIR"), "/src/tests/golden_cases.rs");
+    let source = std::fs::read_to_string(path).unwrap();
+    let open = format!("const {name}: &str = concat!(\n");
+    let start = source.find(&open).unwrap() + open.len();
+    let end = start + source[start..].find("\n);").unwrap() + 1;
+    let body: String = actual
+        .lines()
+        .map(|line| format!("    {:?},\n", format!("{line}\n")))
+        .collect();
+    std::fs::write(
+        path,
+        format!("{}{body}{}", &source[..start], &source[end..]),
+    )
+    .unwrap();
+}
+
 #[test]
 fn compiled_wire_is_byte_identical_to_the_pinned_digests() {
-    assert_eq!(render(&compile_cases()), COMPILE_GOLDEN);
+    pinned("COMPILE_GOLDEN", &render(&compile_cases()), COMPILE_GOLDEN);
 }
 
 #[test]
 fn validation_output_is_byte_identical_to_the_pinned_digests() {
-    assert_eq!(render(&validate_cases()), VALIDATE_GOLDEN);
+    pinned(
+        "VALIDATE_GOLDEN",
+        &render(&validate_cases()),
+        VALIDATE_GOLDEN,
+    );
 }
 
 const COMPILE_GOLDEN: &str = concat!(
