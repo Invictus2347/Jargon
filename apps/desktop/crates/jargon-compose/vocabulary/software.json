@@ -1,1 +1,526 @@
-[]
+[
+  {
+    "term": "reproduction steps",
+    "means": "the minimal numbered steps that reliably trigger a bug",
+    "when": [
+      "steps~to~reproduce",
+      "how~to~reproduce",
+      "reproduc*",
+      "steps make~it~happen",
+      "make~it~happen every~time"
+    ],
+    "unless": [
+      "lobby*"
+    ],
+    "examples": [
+      "here is how to make it happen every time, click save then reload and it breaks",
+      "write up exact steps to reproduce the crash"
+    ],
+    "non_examples": [
+      "the steps to the lobby are on the left"
+    ]
+  },
+  {
+    "term": "expected vs actual behavior",
+    "means": "state what should happen next to what really happens",
+    "when": [
+      "supposed~to but",
+      "should~be but~instead",
+      "expected actual",
+      "instead~of should"
+    ],
+    "examples": [
+      "it's supposed to show three items but instead it shows none",
+      "the total should be ten but instead it says twelve"
+    ],
+    "non_examples": [
+      "it should be ready by Friday"
+    ]
+  },
+  {
+    "term": "regression",
+    "means": "something that worked before and broke after a change",
+    "when": [
+      "used~to~work",
+      "worked~before",
+      "worked~yesterday",
+      "stopped~working~after",
+      "broke~after* update*",
+      "regression*"
+    ],
+    "unless": [
+      "phone*"
+    ],
+    "examples": [
+      "the export used to work and broke after the last update",
+      "it worked yesterday and now it doesn't, fix it and add a test so it stays fixed"
+    ],
+    "non_examples": [
+      "my old phone stopped working after the drop"
+    ]
+  },
+  {
+    "term": "flaky test",
+    "means": "a test that sometimes passes and sometimes fails with no code change",
+    "when": [
+      "sometimes~passes",
+      "sometimes~fails",
+      "passes~sometimes",
+      "fails~sometimes",
+      "fails* randomly",
+      "intermittent*",
+      "flak*"
+    ],
+    "unless": [
+      "team*",
+      "ship*"
+    ],
+    "examples": [
+      "the test sometimes passes and sometimes fails with the same code",
+      "this check fails randomly on CI but not on my machine"
+    ],
+    "non_examples": [
+      "the team sometimes fails to ship on Fridays"
+    ]
+  },
+  {
+    "term": "bisect",
+    "means": "binary-search the commit history to find the change that introduced a bug",
+    "when": [
+      "bisect*",
+      "find~which~commit",
+      "which~commit~broke",
+      "commit* broke* it",
+      "narrow* down* commit*"
+    ],
+    "examples": [
+      "figure out which commit broke it by narrowing down the history",
+      "find which commit introduced the bug"
+    ],
+    "non_examples": [
+      "commit my changes with a short message"
+    ]
+  },
+  {
+    "term": "root cause",
+    "means": "the underlying reason a failure occurs, not just its visible symptom",
+    "when": [
+      "root~cause",
+      "real~reason* fail*",
+      "why actually* happen*",
+      "underlying* cause*",
+      "not just the symptom*",
+      "dig into* why"
+    ],
+    "unless": [
+      "roman*",
+      "empire*"
+    ],
+    "examples": [
+      "don't just patch the symptom, find the underlying cause of the crash",
+      "dig into why it actually fails"
+    ],
+    "non_examples": [
+      "tell me the cause of the Roman empire's fall"
+    ]
+  },
+  {
+    "term": "hypothesis",
+    "means": "a testable guess about the cause, to confirm or reject by experiment",
+    "when": [
+      "my~guess* is",
+      "i~think* it's because*",
+      "probably* because* cache*",
+      "hypothesi*",
+      "test* my theory*"
+    ],
+    "unless": [
+      "rain*",
+      "weather*"
+    ],
+    "examples": [
+      "my guess is the cache is stale, check whether that's really it before changing anything",
+      "I think it's because of the timezone, test my theory first"
+    ],
+    "non_examples": [
+      "my guess is it will rain tomorrow"
+    ]
+  },
+  {
+    "term": "refactor without behavior change",
+    "means": "restructure code while keeping all observable behavior identical",
+    "when": [
+      "clean~up without~changing*",
+      "restructure* same~behavio*",
+      "without~changing~what~it~does",
+      "refactor*",
+      "tidy* code* behave* same"
+    ],
+    "unless": [
+      "kitchen*",
+      "guests*"
+    ],
+    "examples": [
+      "clean up this module without changing what it does",
+      "tidy the code so it's easier to read but it should behave the same"
+    ],
+    "non_examples": [
+      "clean up the kitchen before guests arrive"
+    ]
+  },
+  {
+    "term": "dead code",
+    "means": "code that can never run or is no longer used and can be deleted",
+    "when": [
+      "dead~code",
+      "unused* code*",
+      "never* called*",
+      "unused* functions*",
+      "unreachable* code*",
+      "delete* unused*"
+    ],
+    "unless": [
+      "photo*",
+      "phone*"
+    ],
+    "examples": [
+      "find unused functions and delete the code nothing calls",
+      "remove anything in here that's never called"
+    ],
+    "non_examples": [
+      "delete the unused photos from my phone"
+    ]
+  },
+  {
+    "term": "feature flag",
+    "means": "a switch that turns a feature on or off without redeploying",
+    "when": [
+      "turn* on off without* deploy*",
+      "behind* a flag",
+      "feature~flag*",
+      "toggle* without* deploy*",
+      "ship* dark*",
+      "roll* out to some* users*"
+    ],
+    "unless": [
+      "poster*"
+    ],
+    "examples": [
+      "let me turn it on or off without deploying again",
+      "ship it behind a toggle and roll it out to some users first"
+    ],
+    "non_examples": [
+      "the flag on the poster should be red"
+    ]
+  },
+  {
+    "term": "property-based testing",
+    "means": "test that an invariant holds across many generated inputs, not hand-picked ones",
+    "when": [
+      "generated* inputs*",
+      "random* inputs* invariant*",
+      "property~based*",
+      "for any input* holds*",
+      "many random* cases*"
+    ],
+    "examples": [
+      "test that it holds for any input by generating lots of random cases",
+      "check the rule against many generated inputs instead of a few examples"
+    ],
+    "non_examples": [
+      "add a test for the empty input case"
+    ]
+  },
+  {
+    "term": "fuzzing",
+    "means": "feed malformed or random input to find crashes and unexpected behavior",
+    "when": [
+      "fuzz*",
+      "throw* garbage* at",
+      "malformed* random* input*",
+      "random* junk* input*",
+      "try to break* parser*",
+      "malformed junk*"
+    ],
+    "unless": [
+      "search*"
+    ],
+    "examples": [
+      "throw random garbage at the parser and see if it crashes",
+      "feed it malformed junk input to try to break it"
+    ],
+    "non_examples": [
+      "fuzzy search for contact names"
+    ]
+  },
+  {
+    "term": "golden / snapshot test",
+    "means": "compare output to a saved known-good copy and flag any difference",
+    "when": [
+      "snapshot* test*",
+      "golden* file*",
+      "golden* test*",
+      "compare* saved* output*",
+      "known~good* output* compare*",
+      "expected* output* file*",
+      "fail* test* changes*",
+      "save* current~output*"
+    ],
+    "unless": [
+      "sunset*",
+      "album*"
+    ],
+    "examples": [
+      "save the current output and fail the test if it ever changes",
+      "compare against a stored known good output"
+    ],
+    "non_examples": [
+      "take a snapshot of the sunset for the album"
+    ]
+  },
+  {
+    "term": "regression gate",
+    "means": "a check that must pass before a change merges, blocking any reintroduced failure",
+    "when": [
+      "block* merge*",
+      "fail* the build* if",
+      "must* pass* before* merge*",
+      "gate* on tests*",
+      "ci check* required*",
+      "regression~gate",
+      "let change* merge*",
+      "required check*"
+    ],
+    "unless": [
+      "window*"
+    ],
+    "examples": [
+      "don't let a change merge if any of these tests fail",
+      "make that a required check so the bug can never come back"
+    ],
+    "non_examples": [
+      "block the window from opening"
+    ]
+  },
+  {
+    "term": "determinism",
+    "means": "same inputs always produce same outputs, with no hidden time or randomness",
+    "when": [
+      "same~input* same~output*",
+      "deterministic*",
+      "same~result* every~time*",
+      "reproducible* output*",
+      "random* seed*",
+      "no hidden* randomness*"
+    ],
+    "unless": [
+      "recipe*",
+      "cookie*"
+    ],
+    "examples": [
+      "the same input should always give the same output, no hidden randomness",
+      "make the results reproducible every time by seeding the random numbers"
+    ],
+    "non_examples": [
+      "give me the same cookie recipe every time"
+    ]
+  },
+  {
+    "term": "memoization",
+    "means": "cache a function's result by its arguments so repeat calls are instant",
+    "when": [
+      "memoiz*",
+      "cache* function* result*",
+      "avoid* recomput*",
+      "remember* result* same arguments*",
+      "don't~recompute*"
+    ],
+    "examples": [
+      "remember the result for the same arguments so we don't recompute it",
+      "cache the function result so repeat calls are instant"
+    ],
+    "non_examples": [
+      "remember my password on this device"
+    ]
+  },
+  {
+    "term": "debounce / throttle",
+    "means": "debounce waits for quiet before firing once; throttle caps firing to once per interval",
+    "when": [
+      "fires* too~often",
+      "wait* until* stop* typing*",
+      "stop* typing* then",
+      "only~once~per second*",
+      "rapid* calls* one",
+      "debounc*",
+      "throttl*"
+    ],
+    "unless": [
+      "store*"
+    ],
+    "examples": [
+      "wait until the user stops typing and then run the search once",
+      "it fires too often while scrolling, limit it to once per second"
+    ],
+    "non_examples": [
+      "the user stops by the store daily"
+    ]
+  },
+  {
+    "term": "cache invalidation",
+    "means": "deciding when stored copies are stale and must be refreshed or dropped",
+    "when": [
+      "stale* cache*",
+      "old data* shows*",
+      "cache* never* refresh*",
+      "still* showing* old version*",
+      "clear* cache* when changes*",
+      "cache* invalidat*",
+      "cached~copy*",
+      "drop cached*"
+    ],
+    "unless": [
+      "laptop*"
+    ],
+    "examples": [
+      "the page still shows the old data after I edit it, the cache needs to refresh when things change",
+      "drop the cached copy whenever the record changes"
+    ],
+    "non_examples": [
+      "clear the browser cache on my laptop"
+    ]
+  },
+  {
+    "term": "schema migration",
+    "means": "a versioned, reversible change to a database's structure, applied in order",
+    "when": [
+      "change* database* structure*",
+      "add column*",
+      "rename* column*",
+      "migration*",
+      "alter* table*",
+      "change* the shape* of stored* data*"
+    ],
+    "unless": [
+      "slide*"
+    ],
+    "examples": [
+      "add a column to the users table and migrate existing rows safely",
+      "change the shape of the stored data without losing anything"
+    ],
+    "non_examples": [
+      "add a column to the pricing table on the slide"
+    ]
+  },
+  {
+    "term": "breaking change / semver",
+    "means": "a change that breaks existing users; semver signals it with a major version bump",
+    "when": [
+      "break* existing* users*",
+      "break* backward* compatib*",
+      "semver*",
+      "major* version* bump*",
+      "breaking~change*",
+      "don't* break* callers*",
+      "break callers*"
+    ],
+    "unless": [
+      "plate*"
+    ],
+    "examples": [
+      "this would break existing users, so bump the major version and document it",
+      "make sure we don't break callers of the API"
+    ],
+    "non_examples": [
+      "don't break the plate"
+    ]
+  },
+  {
+    "term": "dependency pinning",
+    "means": "fix exact dependency versions so builds are reproducible",
+    "when": [
+      "pin version*",
+      "lock* versions*",
+      "exact* versions*",
+      "dependency* pinning",
+      "lockfile*",
+      "unpinned*"
+    ],
+    "unless": [
+      "wall*"
+    ],
+    "examples": [
+      "lock the versions so everyone builds with exactly the same packages",
+      "pin the dependencies to exact versions"
+    ],
+    "non_examples": [
+      "pin the map to the wall"
+    ]
+  },
+  {
+    "term": "type narrowing",
+    "means": "refining a broad type to a specific one via checks so the compiler knows",
+    "when": [
+      "narrow* the type*",
+      "type~guard*",
+      "type~narrowing",
+      "could* be null* check*",
+      "null* check* compiler*",
+      "discriminated* union*"
+    ],
+    "unless": [
+      "table*",
+      "columns*"
+    ],
+    "examples": [
+      "check for null first so the compiler knows the type is safe after that",
+      "add a type guard so it's narrowed to the specific case"
+    ],
+    "non_examples": [
+      "narrow the table down to two columns"
+    ]
+  },
+  {
+    "term": "pure function",
+    "means": "a function with no side effects whose output depends only on its inputs",
+    "when": [
+      "pure* function*",
+      "no side* effects*",
+      "side~effect*",
+      "doesn't* touch* anything* outside*",
+      "only depends* on its inputs*"
+    ],
+    "unless": [
+      "medicine*"
+    ],
+    "examples": [
+      "make it a function that only depends on its inputs and doesn't touch anything outside",
+      "remove the side effects from this helper so it's pure"
+    ],
+    "non_examples": [
+      "there are no side effects from the medicine"
+    ]
+  },
+  {
+    "term": "error boundary",
+    "means": "a component that catches render errors and shows a fallback instead of crashing the app",
+    "when": [
+      "error~boundar*",
+      "one component* crash* whole* page*",
+      "crash* whole* app one",
+      "fallback* ui if crash*",
+      "catch* render* errors*"
+    ],
+    "unless": [
+      "map",
+      "park*"
+    ],
+    "examples": [
+      "if one component crashes the whole page goes blank, show a fallback instead",
+      "catch render errors so the rest of the app keeps working"
+    ],
+    "non_examples": [
+      "draw a boundary on the map for the park"
+    ]
+  }
+]
