@@ -26,7 +26,7 @@ The prompt compiler turns one dictated request plus the user's visible controls 
 | `capabilities`    | up to 10 capability summaries with parameter schema and destination binding                                                                                                                                                                                           |
 | `connection`      | connection profile, model profile revision, tokenizer revision, approved origin, credential reference, route consent reference, context and output token limits                                                                                                       |
 
-Perspectives are `auto`, `software_engineer`, `founder`, `web_designer`, `marketer`, `physician`, `lawyer`, `researcher`, `product_manager`, `writer` and `custom`. A custom role is a user-written brief (name up to 60 characters, brief up to 2,000 characters, at most 24 saved roles) that is framed beneath the built-in policy and cannot replace it. Supported locales are `en-US` and `en-GB`.
+Perspectives are `auto`, `software_engineer`, `founder`, `web_designer`, `marketer`, `physician`, `lawyer`, `researcher`, `product_manager`, `writer`, `game_developer`, `agentic_engineer`, `social_media_creator`, `data_analyst`, `devops_engineer`, `ai_visual_creator`, `security_engineer` and `custom`. A custom role is a user-written brief (name up to 60 characters, brief up to 2,000 characters, at most 24 saved roles) that is framed beneath the built-in policy and cannot replace it. Supported locales are `en-US` and `en-GB`.
 
 `ComposeRequestV2` (`vision.rs`) wraps a V1 request with optional `image_evidence` (one screenshot reference) and an optional `image_reply` task. The image bytes stay a separate native attachment; the V2 metadata envelope is still limited to 64 KiB. Images are limited to 2048 px on each side and 4 MiB.
 
@@ -69,7 +69,7 @@ The system text sent to the model is assembled from files in the crate:
 - `policy-grounding.txt`, appended only when a reply carries a structured reading of an email thread.
 - `policy-destination.txt`, appended only when a reply carries a reading of the focused field (search box, single line, multi-line; mail, chat, document, code), so the output fits that field.
 - `policy-command-image.txt`, appended only when a screenshot accompanies a spoken Command.
-- For Prompt intent only: a role brief from `roles.rs` (`PERSPECTIVE_POLICY_VERSION = "perspective-v3"`), either built in or the user's custom brief, and up to two domain vocabulary packs from `lexicon.rs` (interface, motion, software, product, marketing, writing). Packs are chosen deterministically from whole-word cues in the request plus a prior for the selected perspective; no match means no pack. A pack only offers terms of art for what the user described and never adds scope.
+- For Prompt intent only: a role brief from `roles.rs` (`PERSPECTIVE_POLICY_VERSION = "perspective-v5"`), either built in or the user's custom brief, and up to two domain vocabulary packs from `lexicon.rs` (interface, motion, software, product, marketing, writing, game, systems, agents, social, data, ops, visual, security). Packs are chosen deterministically from whole-word cues in the request plus a prior for the selected perspective; no match means no pack. A pack only offers terms of art for what the user described and never adds scope.
 
 User text is always a separate data object and is never interpolated into the system text.
 

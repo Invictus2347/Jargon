@@ -251,7 +251,7 @@ custom_roles: Array<CustomRole>, custom_role_id: string | null, };
 export type AutoSend = { openai: boolean, anthropic: boolean, openrouter: boolean, chatgpt: boolean, claude_code: boolean, codex: boolean, grok: boolean, antigravity: boolean, gemini: boolean, cursor: boolean, opencode: boolean, copilot: boolean, qwen: boolean, kimi: boolean, };
 export type Mode = "dictate" | "jargon";
 export type EnhancementLevel = "low" | "medium" | "high";
-export type Perspective = "auto" | "software_engineer" | "founder" | "web_designer" | "marketer" | "physician" | "lawyer" | "researcher" | "product_manager" | "writer" | "custom";
+export type Perspective = "auto" | "software_engineer" | "founder" | "web_designer" | "marketer" | "physician" | "lawyer" | "researcher" | "product_manager" | "writer" | "game_developer" | "agentic_engineer" | "social_media_creator" | "data_analyst" | "devops_engineer" | "ai_visual_creator" | "security_engineer" | "custom";
 export type CustomRole = { id: string, name: string, prompt: string, };
 export type ShortcutBehavior = "hold" | "toggle";
 export type ContextualSource = "readable_text" | "screenshot";
@@ -318,7 +318,7 @@ export type PolicyStamp = { built_in_policy_version: string, perspective_policy_
 export type ReviewReceipt = { outcome: string, selected_mapping_refs: Array<MappingRef>, selected_context_ids: Array<string>, identity: Identity, policy: PolicyStamp, level: Level, selected_perspective: Perspective, selected_role_name: string | null, resolved_perspective: ResolvedPerspective | null, intent: Intent, style: EffectiveStyle, connection_profile_id: string, model_profile_revision: number, material_flags: Array<string>, requires_review: boolean, };
 export type AdditionSpan = { addition_id: string, start_utf8: number, end_utf8: number, };
 export type Level = "low" | "medium" | "high";
-export type ResolvedPerspective = "neutral" | "software_engineer" | "founder" | "web_designer" | "marketer" | "physician" | "lawyer" | "researcher" | "product_manager" | "writer" | "custom";
+export type ResolvedPerspective = "neutral" | "software_engineer" | "founder" | "web_designer" | "marketer" | "physician" | "lawyer" | "researcher" | "product_manager" | "writer" | "game_developer" | "agentic_engineer" | "social_media_creator" | "data_analyst" | "devops_engineer" | "ai_visual_creator" | "security_engineer" | "custom";
 export type RuleSource = "neutral" | "personal_default" | "workspace_suggestion" | "selected_profile" | "session" | "spoken_task";
 export type RuleRef = { source: RuleSource, id: string, revision: number, };
 export type EffectiveStyle = { tone: Tone, format: Format, length: Length, locale: string, tone_source: RuleRef, format_source: RuleRef, length_source: RuleRef, locale_source: RuleRef, };

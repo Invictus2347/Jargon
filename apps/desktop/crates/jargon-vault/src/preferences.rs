@@ -32,6 +32,13 @@ pub enum Perspective {
     Researcher,
     ProductManager,
     Writer,
+    GameDeveloper,
+    AgenticEngineer,
+    SocialMediaCreator,
+    DataAnalyst,
+    DevopsEngineer,
+    AiVisualCreator,
+    SecurityEngineer,
     Custom,
 }
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, JsonSchema, TS)]

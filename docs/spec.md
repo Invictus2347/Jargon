@@ -254,7 +254,9 @@ Under Settings > Roles & library:
 - **Enhancement**: Low (default), Medium or High.
 - **Prompt role**: who the Prompt key writes as. Built-in roles: General prompt engineer (default),
   Software engineer, Founder, Designer, Marketer, Physician / doctor, Lawyer, Researcher / academic,
-  Product manager, Writer. Up to 24 custom roles (name up to 60 characters, brief up to 2,000).
+  Product manager, Writer, Game developer, AI / agentic engineer, Social media & AI content creator,
+  Data analyst / scientist, DevOps / SRE, AI image & video creator, Security engineer. Up to 24
+  custom roles (name up to 60 characters, brief up to 2,000).
 - **Command and rewrites are for**: People (default) or AI prompts.
 - **Tone** (Keep mine, Neutral, Warm, Direct, Formal), **Format** (Keep mine, Paragraphs, Bullets,
   Numbered) and **Length** (Keep mine, Concise, Expanded). All default to Keep mine.

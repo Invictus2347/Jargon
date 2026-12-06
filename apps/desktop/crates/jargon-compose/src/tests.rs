@@ -720,6 +720,13 @@ fn every_builtin_role_brief_reaches_the_prompt_system_text_under_the_base_policy
         Perspective::Researcher,
         Perspective::ProductManager,
         Perspective::Writer,
+        Perspective::GameDeveloper,
+        Perspective::AgenticEngineer,
+        Perspective::SocialMediaCreator,
+        Perspective::DataAnalyst,
+        Perspective::DevopsEngineer,
+        Perspective::AiVisualCreator,
+        Perspective::SecurityEngineer,
     ];
     let mut seen = BTreeSet::new();
     for perspective in all {

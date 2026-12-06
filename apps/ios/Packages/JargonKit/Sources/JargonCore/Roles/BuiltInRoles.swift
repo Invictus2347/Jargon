@@ -1,6 +1,6 @@
 import Foundation
 
-/// The ten desktop role presets (`apps/desktop/src/roles.ts` BUILT_IN_ROLES). Ids equal the desktop
+/// The seventeen desktop role presets (`apps/desktop/src/roles.ts` BUILT_IN_ROLES). Ids equal the desktop
 /// `Perspective` raw values. Each `systemPrompt` is exactly the desktop role brief
 /// (`jargon-compose/src/roles.rs`, per-role const) and nothing else: the shared policy and role
 /// preamble are added by the composer (`RolePrompt.systemText(for:)` builds that exact desktop text).
@@ -15,7 +15,14 @@ public enum BuiltInRoles {
         make("lawyer", "Lawyer", DesktopPromptText.lawyer),
         make("researcher", "Researcher / academic", DesktopPromptText.researcher),
         make("product_manager", "Product manager", DesktopPromptText.productManager),
-        make("writer", "Writer", DesktopPromptText.writer)
+        make("writer", "Writer", DesktopPromptText.writer),
+        make("game_developer", "Game developer", DesktopPromptText.gameDeveloper),
+        make("agentic_engineer", "AI / agentic engineer", DesktopPromptText.agenticEngineer),
+        make("social_media_creator", "Social media & AI content creator", DesktopPromptText.socialMediaCreator),
+        make("data_analyst", "Data analyst / scientist", DesktopPromptText.dataAnalyst),
+        make("devops_engineer", "DevOps / SRE", DesktopPromptText.devopsEngineer),
+        make("ai_visual_creator", "AI image & video creator", DesktopPromptText.aiVisualCreator),
+        make("security_engineer", "Security engineer", DesktopPromptText.securityEngineer)
     ]
 
     public static let defaultID = "auto"

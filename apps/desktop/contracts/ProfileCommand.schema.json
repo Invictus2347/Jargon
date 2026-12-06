@@ -223,6 +223,13 @@
         "researcher",
         "product_manager",
         "writer",
+        "game_developer",
+        "agentic_engineer",
+        "social_media_creator",
+        "data_analyst",
+        "devops_engineer",
+        "ai_visual_creator",
+        "security_engineer",
         "custom"
       ]
     },

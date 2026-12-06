@@ -196,6 +196,13 @@ pub fn compose_perspective(perspective: jargon_vault::Perspective) -> Perspectiv
         jargon_vault::Perspective::Researcher => Perspective::Researcher,
         jargon_vault::Perspective::ProductManager => Perspective::ProductManager,
         jargon_vault::Perspective::Writer => Perspective::Writer,
+        jargon_vault::Perspective::GameDeveloper => Perspective::GameDeveloper,
+        jargon_vault::Perspective::AgenticEngineer => Perspective::AgenticEngineer,
+        jargon_vault::Perspective::SocialMediaCreator => Perspective::SocialMediaCreator,
+        jargon_vault::Perspective::DataAnalyst => Perspective::DataAnalyst,
+        jargon_vault::Perspective::DevopsEngineer => Perspective::DevopsEngineer,
+        jargon_vault::Perspective::AiVisualCreator => Perspective::AiVisualCreator,
+        jargon_vault::Perspective::SecurityEngineer => Perspective::SecurityEngineer,
         jargon_vault::Perspective::Custom => Perspective::Custom,
     }
 }
@@ -236,6 +243,13 @@ mod tests {
                 jargon_vault::Perspective::Researcher,
                 jargon_vault::Perspective::ProductManager,
                 jargon_vault::Perspective::Writer,
+                jargon_vault::Perspective::GameDeveloper,
+                jargon_vault::Perspective::AgenticEngineer,
+                jargon_vault::Perspective::SocialMediaCreator,
+                jargon_vault::Perspective::DataAnalyst,
+                jargon_vault::Perspective::DevopsEngineer,
+                jargon_vault::Perspective::AiVisualCreator,
+                jargon_vault::Perspective::SecurityEngineer,
             ] {
                 let preferences = Preferences {
                     enhancement_level: level,

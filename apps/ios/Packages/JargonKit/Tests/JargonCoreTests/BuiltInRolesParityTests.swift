@@ -36,17 +36,21 @@ private enum Desktop {
 struct BuiltInRolesParityTests {
     static let ids = [
         "auto", "software_engineer", "founder", "web_designer", "marketer",
-        "physician", "lawyer", "researcher", "product_manager", "writer"
+        "physician", "lawyer", "researcher", "product_manager", "writer",
+        "game_developer", "agentic_engineer", "social_media_creator",
+        "data_analyst", "devops_engineer", "ai_visual_creator", "security_engineer"
     ]
     static let consts = [
         "GENERAL", "SOFTWARE_ENGINEER", "FOUNDER", "DESIGNER", "MARKETER",
-        "PHYSICIAN", "LAWYER", "RESEARCHER", "PRODUCT_MANAGER", "WRITER"
+        "PHYSICIAN", "LAWYER", "RESEARCHER", "PRODUCT_MANAGER", "WRITER",
+        "GAME_DEVELOPER", "AGENTIC_ENGINEER", "SOCIAL_MEDIA_CREATOR",
+        "DATA_ANALYST", "DEVOPS_ENGINEER", "AI_VISUAL_CREATOR", "SECURITY_ENGINEER"
     ]
 
-    @Test func tenRolesWithDesktopPerspectiveIds() {
+    @Test func seventeenRolesWithDesktopPerspectiveIds() {
         #expect(BuiltInRoles.all.map(\.id) == Self.ids)
         #expect(BuiltInRoles.all.allSatisfy { $0.isBuiltIn })
-        #expect(Set(BuiltInRoles.all.map(\.systemPrompt)).count == 10)
+        #expect(Set(BuiltInRoles.all.map(\.systemPrompt)).count == Self.ids.count)
         #expect(BuiltInRoles.defaultID == "auto")
     }
 

@@ -24,7 +24,23 @@ test("built-in labels match the product wording", () => {
   assert.equal(roleLabel("web_designer", null, []), "Designer");
   assert.equal(roleLabel("physician", null, []), "Physician / doctor");
   assert.equal(roleLabel("researcher", null, []), "Researcher / academic");
-  assert.equal(BUILT_IN_ROLES.length, 10);
+  assert.equal(roleLabel("game_developer", null, []), "Game developer");
+  assert.equal(
+    roleLabel("agentic_engineer", null, []),
+    "AI / agentic engineer",
+  );
+  assert.equal(
+    roleLabel("social_media_creator", null, []),
+    "Social media & AI content creator",
+  );
+  assert.equal(roleLabel("data_analyst", null, []), "Data analyst / scientist");
+  assert.equal(roleLabel("devops_engineer", null, []), "DevOps / SRE");
+  assert.equal(
+    roleLabel("ai_visual_creator", null, []),
+    "AI image & video creator",
+  );
+  assert.equal(roleLabel("security_engineer", null, []), "Security engineer");
+  assert.equal(BUILT_IN_ROLES.length, 17);
 });
 
 test("custom roles show their saved name", () => {

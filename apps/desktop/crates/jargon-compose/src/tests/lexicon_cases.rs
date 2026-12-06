@@ -5,13 +5,21 @@ use crate::lexicon::NEVER_ADD;
 
 const EXAMPLE: &str =
     "make an animation for the dictation so a pill pops up with our logo and an audio wave";
-const ALL_PACKS: [Pack; 6] = [
+const ALL_PACKS: [Pack; 14] = [
     Pack::Interface,
     Pack::Motion,
     Pack::Software,
     Pack::Product,
     Pack::Marketing,
     Pack::Writing,
+    Pack::Game,
+    Pack::Systems,
+    Pack::Agents,
+    Pack::Social,
+    Pack::Data,
+    Pack::Ops,
+    Pack::Visual,
+    Pack::Security,
 ];
 
 fn compiled_system(text: &str, perspective: Perspective, intent: Intent, context: u32) -> String {
@@ -98,6 +106,13 @@ fn perspective_prior_selects_its_pack_and_other_fields_get_none() {
         (Perspective::ProductManager, Pack::Product),
         (Perspective::Marketer, Pack::Marketing),
         (Perspective::Writer, Pack::Writing),
+        (Perspective::GameDeveloper, Pack::Game),
+        (Perspective::AgenticEngineer, Pack::Agents),
+        (Perspective::SocialMediaCreator, Pack::Social),
+        (Perspective::DataAnalyst, Pack::Data),
+        (Perspective::DevopsEngineer, Pack::Ops),
+        (Perspective::AiVisualCreator, Pack::Visual),
+        (Perspective::SecurityEngineer, Pack::Security),
     ] {
         assert_eq!(
             select_packs("hello", perspective),
@@ -198,6 +213,14 @@ fn craft_entries_appear_only_at_high_under_their_own_header() {
         (Pack::Motion, "reduced-motion fallback"),
         (Pack::Software, "retry policy"),
         (Pack::Product, "guardrail metric"),
+        (Pack::Game, "16.7 ms at 60 fps"),
+        (Pack::Systems, "chaos engineering"),
+        (Pack::Agents, "require approval"),
+        (Pack::Social, "hook, payoff, CTA"),
+        (Pack::Data, "power analysis"),
+        (Pack::Ops, "burn rate"),
+        (Pack::Visual, "for artifacts"),
+        (Pack::Security, "fails before and passes after"),
     ] {
         let medium = lexicon_text(&[pack], false, Level::Medium).unwrap();
         let high = lexicon_text(&[pack], false, Level::High).unwrap();
@@ -475,5 +498,284 @@ fn worked_examples_are_not_drawn_from_the_eval_cases() {
                 );
             }
         }
+    }
+}
+
+#[test]
+fn described_game_feel_selects_the_game_pack() {
+    for text in [
+        "let the player still jump for a split second after running off a ledge",
+        "the hits in my platformer feel weak, add a tiny freeze when the sword connects",
+        "in our godot game the physics act different at 30 and 144 fps",
+        "make the boss fight telegraph its attacks so players can dodge",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Game),
+            "{text}"
+        );
+    }
+    let game = lexicon_text(&[Pack::Game], false, Level::Medium).unwrap();
+    for term in [
+        "coyote time",
+        "input buffering",
+        "hitstop",
+        "fixed timestep",
+    ] {
+        assert!(game.contains(term), "{term}");
+    }
+    // Feel numbers are suggestions, never naming entries.
+    assert!(!game.contains("0.1 s") && !game.contains("16.7"));
+}
+
+#[test]
+fn ordinary_interface_requests_do_not_pull_in_game_vocabulary() {
+    for text in [
+        "make the button jump a little when you tap it",
+        "add a camera icon to the toolbar that opens the photo picker",
+        "jump to the settings page when the camera button is pressed",
+        "the video player should show a play button and a progress bar",
+        "keep the score card visible in the header",
+    ] {
+        assert!(
+            !select_packs(text, Perspective::Auto).contains(&Pack::Game),
+            "{text}"
+        );
+    }
+    assert!(select_packs("a game plan for the quarter", Perspective::Auto).is_empty());
+}
+
+#[test]
+fn described_correctness_problems_select_the_systems_pack() {
+    let charge = "if the client retries the payment request the customer gets charged twice";
+    assert_eq!(select_packs(charge, Perspective::Auto)[0], Pack::Systems);
+    assert!(select_packs(
+        "the order service and the inventory service deadlock under load in our microservices",
+        Perspective::Auto
+    )
+    .contains(&Pack::Systems));
+    // A software engineer keeps the Software prior and gains Systems from the cues.
+    let engineer = select_packs(
+        "replicas disagree for a few seconds after a write, is eventual consistency ok here",
+        Perspective::SoftwareEngineer,
+    );
+    assert_eq!(engineer.len(), 2);
+    assert!(engineer.contains(&Pack::Software) && engineer.contains(&Pack::Systems));
+    assert_eq!(
+        select_packs("hello", Perspective::SoftwareEngineer),
+        vec![Pack::Software]
+    );
+    let systems = lexicon_text(&[Pack::Systems], false, Level::Medium).unwrap();
+    for term in ["idempotency key", "vacuously true", "backpressure", "authz"] {
+        assert!(systems.contains(term), "{term}");
+    }
+}
+
+#[test]
+fn agent_briefs_and_llm_features_select_the_agents_pack() {
+    for text in [
+        "write a system prompt for our support chatbot that only answers from the docs",
+        "tell the coding agent to fix the failing tests and not touch anything else",
+        "the llm keeps making up function names, add evals for that",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Agents),
+            "{text}"
+        );
+    }
+    // Saying "prompt" alone is not enough; nearly every Prompt request says it.
+    assert!(select_packs("make this a better prompt", Perspective::Auto).is_empty());
+    let agents = lexicon_text(&[Pack::Agents], false, Level::Medium).unwrap();
+    for phrase in [
+        "be explicit about done-when",
+        "state non-goals",
+        "verify before claiming",
+        "LLM-as-judge",
+    ] {
+        assert!(agents.contains(phrase), "{phrase}");
+    }
+}
+
+#[test]
+fn short_form_video_requests_select_the_social_pack() {
+    for text in [
+        "a tiktok about our coffee shop, grab attention in the first second",
+        "write captions and hashtags for this reel",
+        "plan a content calendar for my youtube shorts",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Social),
+            "{text}"
+        );
+    }
+    let social = lexicon_text(&[Pack::Social], false, Level::Medium).unwrap();
+    for term in ["hook", "9:16", "pattern interrupt", "content pillars"] {
+        assert!(social.contains(term), "{term}");
+    }
+    // Generation vocabulary lives in the Visual pack.
+    assert!(!social.contains("negative prompt") && !social.contains("golden hour"));
+}
+
+#[test]
+fn generation_prompts_select_the_visual_pack() {
+    for text in [
+        "ai video of a woman on a beach at golden hour, camera slowly moving toward her",
+        "image generation prompt, cinematic, blurry background, keep out text and watermarks",
+        "generate an image of a lighthouse from a low angle with rim light",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Visual),
+            "{text}"
+        );
+    }
+    // An image prompt does not drag in agent vocabulary.
+    assert!(!select_packs(
+        "write a prompt for an ai image of a lighthouse at golden hour",
+        Perspective::Auto
+    )
+    .contains(&Pack::Agents));
+    // Ordinary camera and photo interface requests stay out of Visual.
+    for text in [
+        "add a camera button that opens the photo picker",
+        "show the profile picture in a circle next to the name",
+        "let users take a photo with the camera and attach it to the message",
+    ] {
+        assert!(
+            !select_packs(text, Perspective::Auto).contains(&Pack::Visual),
+            "{text}"
+        );
+    }
+    let visual = lexicon_text(&[Pack::Visual], false, Level::Medium).unwrap();
+    for term in [
+        "dolly-in",
+        "Dutch angle",
+        "rule of thirds",
+        "negative prompt",
+        "character consistency",
+        "first frame / last frame",
+    ] {
+        assert!(visual.contains(term), "{term}");
+    }
+}
+
+#[test]
+fn analysis_requests_select_the_data_pack() {
+    for text in [
+        "the revenue doubled after I joined orders to customers, is it double counting",
+        "is this a b test result statistically significant with this sample size",
+        "build a retention curve for each signup cohort",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Data),
+            "{text}"
+        );
+    }
+    for text in [
+        "add a table with a row for each user and a chart above it",
+        "show the data in a dropdown",
+        "join the meeting at noon",
+    ] {
+        assert!(
+            !select_packs(text, Perspective::Auto).contains(&Pack::Data),
+            "{text}"
+        );
+    }
+    let data = lexicon_text(&[Pack::Data], false, Level::Medium).unwrap();
+    for term in ["Simpson's paradox", "join fan-out", "grain of the table"] {
+        assert!(data.contains(term), "{term}");
+    }
+}
+
+#[test]
+fn operations_requests_select_the_ops_pack() {
+    for text in [
+        "write a runbook for when the kubernetes pods keep restarting",
+        "set an slo for p99 latency and an error budget policy",
+        "roll the new version out as a canary and roll back if errors rise",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Ops),
+            "{text}"
+        );
+    }
+    for text in [
+        "show an alert dialog when the upload fails",
+        "the toast should drift up as it fades",
+    ] {
+        assert!(
+            !select_packs(text, Perspective::Auto).contains(&Pack::Ops),
+            "{text}"
+        );
+    }
+    let ops = lexicon_text(&[Pack::Ops], false, Level::Medium).unwrap();
+    for term in ["error budget", "blameless postmortem", "toil"] {
+        assert!(ops.contains(term), "{term}");
+    }
+}
+
+#[test]
+fn security_requests_select_the_security_pack() {
+    for text in [
+        "if I change the id in the url I can see other users invoices, threat model this",
+        "review this endpoint for sql injection and xss",
+    ] {
+        assert_eq!(
+            select_packs(text, Perspective::Auto).first(),
+            Some(&Pack::Security),
+            "{text}"
+        );
+    }
+    // Shared engineering cues may rank Software first; Security still comes along.
+    assert!(select_packs(
+        "our api keys are hardcoded in the repo, plan secret rotation and check for a breach",
+        Perspective::Auto
+    )
+    .contains(&Pack::Security));
+    for text in [
+        "make the login page look nicer and center the sign in button",
+        "add a show password toggle to the login form",
+    ] {
+        assert!(
+            !select_packs(text, Perspective::Auto).contains(&Pack::Security),
+            "{text}"
+        );
+    }
+    let security = lexicon_text(&[Pack::Security], false, Level::Medium).unwrap();
+    for term in ["IDOR", "SSRF", "least privilege", "responsible disclosure"] {
+        assert!(security.contains(term), "{term}");
+    }
+}
+
+#[test]
+fn a_medical_request_still_selects_no_pack() {
+    for text in [
+        "my patient has a fever and a cough for three days, what tests should I order",
+        "summarize the guidelines for managing type 2 diabetes in older adults",
+    ] {
+        assert!(select_packs(text, Perspective::Auto).is_empty(), "{text}");
+    }
+    for perspective in [
+        Perspective::GameDeveloper,
+        Perspective::AgenticEngineer,
+        Perspective::SocialMediaCreator,
+        Perspective::DataAnalyst,
+        Perspective::DevopsEngineer,
+        Perspective::AiVisualCreator,
+        Perspective::SecurityEngineer,
+    ] {
+        // The prior only adds the perspective's own pack.
+        assert_eq!(
+            select_packs(
+                "summarize the guidelines for managing diabetes",
+                perspective
+            )
+            .len(),
+            1
+        );
     }
 }

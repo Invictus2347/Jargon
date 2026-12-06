@@ -71,6 +71,13 @@ impl CompositionInput {
                 Perspective::Researcher => "researcher",
                 Perspective::ProductManager => "product manager",
                 Perspective::Writer => "writer",
+                Perspective::GameDeveloper => "game developer",
+                Perspective::AgenticEngineer => "AI / agentic engineer",
+                Perspective::SocialMediaCreator => "social media creator",
+                Perspective::DataAnalyst => "data analyst",
+                Perspective::DevopsEngineer => "DevOps / SRE",
+                Perspective::AiVisualCreator => "AI image and video creator",
+                Perspective::SecurityEngineer => "security engineer",
                 Perspective::Custom => request
                     .controls
                     .custom_role

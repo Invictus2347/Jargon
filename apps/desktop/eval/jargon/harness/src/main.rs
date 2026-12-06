@@ -17,7 +17,7 @@ struct Case {
     id: String,
     input: String,
     level: Level,
-    perspective: Perspective,
+    perspective: String,
 }
 fn hash(bytes: &[u8]) -> String {
     Sha256::digest(bytes).iter().map(|b| format!("{b:02x}")).collect()
@@ -114,11 +114,25 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             break;
         }
         let begin = Instant::now();
-        let req = request(service.connection()?, case.input.clone(), case.level, case.perspective);
+        // A perspective id this checkout does not know is recorded, not fatal: newer cases can be
+        // run against an older build and simply show up as unsupported.
+        let perspective: Perspective = match serde_json::from_value(serde_json::Value::String(case.perspective.clone())) {
+            Ok(p) => p,
+            Err(_) => {
+                eprintln!("{} perspective_unsupported ({})", case.id, case.perspective);
+                rows.push(serde_json::json!({
+                    "case_id": case.id, "input": case.input, "level": case.level, "perspective": case.perspective,
+                    "status": "perspective_unsupported",
+                    "error": format!("perspective `{}` is not known to this build", case.perspective),
+                }));
+                continue;
+            }
+        };
+        let req = request(service.connection()?, case.input.clone(), case.level, perspective);
         let identity = req.identity.clone();
         let policy = req.policy.clone();
         let mut row = serde_json::json!({
-            "case_id": case.id, "input": case.input, "level": case.level, "perspective": case.perspective,
+            "case_id": case.id, "input": case.input, "level": case.level, "perspective": perspective,
             "policy_version": policy.built_in_policy_version,
             "perspective_policy_version": policy.perspective_policy_version,
             "probe": probe,

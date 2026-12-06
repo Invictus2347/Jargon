@@ -1,5 +1,6 @@
 #!/bin/bash
-# Usage: run.sh CHECKOUT_APPS_DESKTOP LABEL [WORK_DIR]
+# Usage: [CASES=file.json] [OUT_DIR=dir] run.sh CHECKOUT_APPS_DESKTOP LABEL [WORK_DIR]
+# CASES defaults to cases.json beside this script; OUT_DIR defaults to runs/LABEL (phrasing.py sets both).
 # Builds the harness against CHECKOUT's production jargon-compose/jargon-local-endpoint (own target
 # dir per label), launches the installed bundled Qwen3 4B llama-server on 127.0.0.1 with the app
 # worker's flags, runs cases.json into runs/LABEL/, then stops the server.
@@ -30,7 +31,7 @@ for i in $(seq 1 120); do
 done
 curl -sf "http://127.0.0.1:$PORT/health" >/dev/null || { echo "llama-server not healthy" >&2; exit 1; }
 echo "server pid $SERVER port $PORT"
-OUT=$HERE/runs/$LABEL; mkdir -p "$OUT"
+OUT=${OUT_DIR:-$HERE/runs/$LABEL}; mkdir -p "$OUT"
 git -C "$CHECKOUT" rev-parse HEAD > "$OUT/checkout-head.txt" 2>/dev/null || true
-"$BIN" "http://127.0.0.1:$PORT" $ALIAS "$HERE/cases.json" "$OUT"
+"$BIN" "http://127.0.0.1:$PORT" $ALIAS "${CASES:-$HERE/cases.json}" "$OUT"
 echo "done: $OUT/results.json"

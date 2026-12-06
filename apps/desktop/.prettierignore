@@ -1,2 +1,5 @@
 src/generated/
 contracts/*.schema.json
+eval/jargon/runs/
+eval/jargon/report.md
+eval/jargon/machine-check.json

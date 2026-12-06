@@ -90,6 +90,13 @@ fn resolved(p: Perspective) -> ResolvedPerspective {
         Perspective::Researcher => ResolvedPerspective::Researcher,
         Perspective::ProductManager => ResolvedPerspective::ProductManager,
         Perspective::Writer => ResolvedPerspective::Writer,
+        Perspective::GameDeveloper => ResolvedPerspective::GameDeveloper,
+        Perspective::AgenticEngineer => ResolvedPerspective::AgenticEngineer,
+        Perspective::SocialMediaCreator => ResolvedPerspective::SocialMediaCreator,
+        Perspective::DataAnalyst => ResolvedPerspective::DataAnalyst,
+        Perspective::DevopsEngineer => ResolvedPerspective::DevopsEngineer,
+        Perspective::AiVisualCreator => ResolvedPerspective::AiVisualCreator,
+        Perspective::SecurityEngineer => ResolvedPerspective::SecurityEngineer,
         Perspective::Custom => ResolvedPerspective::Custom,
     }
 }
@@ -428,6 +435,13 @@ mod tests {
                 Perspective::Researcher,
                 Perspective::ProductManager,
                 Perspective::Writer,
+                Perspective::GameDeveloper,
+                Perspective::AgenticEngineer,
+                Perspective::SocialMediaCreator,
+                Perspective::DataAnalyst,
+                Perspective::DevopsEngineer,
+                Perspective::AiVisualCreator,
+                Perspective::SecurityEngineer,
                 Perspective::Custom,
             ] {
                 let mut i = input();

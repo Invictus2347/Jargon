@@ -25,6 +25,13 @@ enums!(Perspective {
     Researcher,
     ProductManager,
     Writer,
+    GameDeveloper,
+    AgenticEngineer,
+    SocialMediaCreator,
+    DataAnalyst,
+    DevopsEngineer,
+    AiVisualCreator,
+    SecurityEngineer,
     Custom
 });
 enums!(ResolvedPerspective {
@@ -38,6 +45,13 @@ enums!(ResolvedPerspective {
     Researcher,
     ProductManager,
     Writer,
+    GameDeveloper,
+    AgenticEngineer,
+    SocialMediaCreator,
+    DataAnalyst,
+    DevopsEngineer,
+    AiVisualCreator,
+    SecurityEngineer,
     Custom
 });
 enums!(Tone {

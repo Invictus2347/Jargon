@@ -23,6 +23,13 @@ export const BUILT_IN_ROLES: {
   { value: "researcher", label: "Researcher / academic" },
   { value: "product_manager", label: "Product manager" },
   { value: "writer", label: "Writer" },
+  { value: "game_developer", label: "Game developer" },
+  { value: "agentic_engineer", label: "AI / agentic engineer" },
+  { value: "social_media_creator", label: "Social media & AI content creator" },
+  { value: "data_analyst", label: "Data analyst / scientist" },
+  { value: "devops_engineer", label: "DevOps / SRE" },
+  { value: "ai_visual_creator", label: "AI image & video creator" },
+  { value: "security_engineer", label: "Security engineer" },
 ];
 const BUILT_IN_LABEL = new Map<string, string>(
   BUILT_IN_ROLES.map((role) => [role.value, role.label]),

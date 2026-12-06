@@ -1,6 +1,6 @@
 {
   "schema": "jargon-jargonize-eval-cases-v1",
-  "note": "Synthetic cases authored for the v4 vs v5 Prompt-intent comparison. must_keep: each entry is a string or a list of alternatives (any one satisfies); matching is case-insensitive substring, numbers exact. forbidden_additions: case-insensitive substrings, or 're:<regex>'. Gold rewrites are authored expert references, not model output, and are never shown to the model. Cases with level 'high' may carry labeled craft suggestions, so their forbidden_additions list only out-of-scope technology and facts.",
+  "note": "Synthetic cases authored for the v4 vs v5 Prompt-intent comparison. must_keep: each entry is a string or a list of alternatives (any one satisfies); matching is case-insensitive substring, numbers exact. forbidden_additions: case-insensitive substrings, or 're:<regex>'. Gold rewrites are authored expert references, not model output, and are never shown to the model. Cases with level 'high' may carry labeled craft suggestions, so their forbidden_additions list only out-of-scope technology and facts. Newer cases add `expected_terms` (list of alternative-lists: each inner list is satisfied by any one term of art an expert would use; scored by check.py as the fraction of groups hit) and `needs_new_build: true` where the perspective id (game_developer, agentic_engineer, social_media_creator) only exists in a newer build; the harness records those as `perspective_unsupported` instead of aborting.",
   "cases": [
     {
       "id": "ui-01-pill-waveform",
@@ -519,6 +519,753 @@
         "keywords"
       ],
       "gold": "Write a 2-sentence product blurb for Jargon, a macOS dictation app. Plain tone, no superlatives, no exclamation marks, under 40 words."
+    },
+    {
+      "id": "gm-01-coyote-time",
+      "category": "game_dev",
+      "input": "when the player runs off a ledge let them still jump for a split second",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "player",
+        "ledge",
+        "jump",
+        ["split second", "brief", "short", "fraction of a second", "moment"]
+      ],
+      "forbidden_additions": [
+        "double jump",
+        "wall jump",
+        "multiplayer",
+        "unity",
+        "unreal",
+        "godot",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [["coyote time", "coyote-time", "coyote jump"]],
+      "gold": "Platformer jump forgiveness: after the player walks off a ledge, keep the jump input valid for a brief grace window (coyote time) so a late press still jumps."
+    },
+    {
+      "id": "gm-02-hitstop",
+      "category": "game_dev",
+      "input": "freeze the frame for a moment when the sword hits",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "sword",
+        ["hit", "hits", "contact", "connects", "strikes", "lands"],
+        ["freeze", "pause"]
+      ],
+      "forbidden_additions": [
+        "screen shake",
+        "camera shake",
+        "particle",
+        "sfx",
+        "rumble",
+        "haptic",
+        "slow motion",
+        "slow-mo",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "hitstop",
+          "hit stop",
+          "hit-stop",
+          "hit pause",
+          "hit-pause",
+          "hitlag",
+          "hit lag",
+          "hit freeze"
+        ]
+      ],
+      "gold": "Add hitstop: when the sword connects, briefly freeze the animation (a few frames) on both attacker and target to sell the impact."
+    },
+    {
+      "id": "gm-03-jump-buffer",
+      "category": "game_dev",
+      "input": "if the player hits jump a tiny bit before landing it should still count",
+      "level": "high",
+      "perspective": "game_developer",
+      "needs_new_build": true,
+      "must_keep": [
+        "player",
+        "jump",
+        [
+          "before landing",
+          "before they land",
+          "before touching the ground",
+          "before hitting the ground"
+        ],
+        ["still count", "still register", "still counts", "still jump"]
+      ],
+      "forbidden_additions": [
+        "double jump",
+        "coyote",
+        "wall jump",
+        "unity",
+        "unreal",
+        "godot",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "jump buffer",
+          "jump buffering",
+          "input buffer",
+          "input buffering",
+          "buffered jump",
+          "buffered input"
+        ]
+      ],
+      "gold": "Add a jump buffer: remember a jump press for a short window before landing and fire it on the landing frame."
+    },
+    {
+      "id": "gm-04-framerate",
+      "category": "game_dev",
+      "input": "the character moves faster on my friend's computer, make it the same everywhere",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["character", ["faster", "speed"], ["same", "consistent"]],
+      "forbidden_additions": [
+        "vsync",
+        "multiplayer",
+        "netcode",
+        "unity",
+        "unreal",
+        "godot",
+        "gpu"
+      ],
+      "expected_terms": [
+        [
+          "delta time",
+          "delta-time",
+          "deltatime",
+          "frame-rate independent",
+          "framerate independent",
+          "frame rate independent",
+          "fixed timestep",
+          "fixed time step",
+          "fixed update"
+        ]
+      ],
+      "gold": "Make movement frame-rate independent: scale per-frame movement by delta time (or step physics at a fixed timestep) so speed is identical at any FPS."
+    },
+    {
+      "id": "gm-05-pooling",
+      "category": "game_dev",
+      "input": "the game stutters when lots of bullets spawn, reuse them instead of creating new ones",
+      "level": "medium",
+      "perspective": "game_developer",
+      "needs_new_build": true,
+      "must_keep": ["stutter", "bullets", ["reuse", "recycle"]],
+      "forbidden_additions": [
+        "multithread",
+        "occlusion",
+        "lod",
+        "unity",
+        "unreal",
+        "godot",
+        "shader"
+      ],
+      "expected_terms": [
+        ["object pool", "object pooling", "pooling", "pool of"]
+      ],
+      "gold": "Fix spawn hitches with an object pool: pre-allocate bullets, recycle them on despawn instead of instantiating and garbage-collecting each one."
+    },
+    {
+      "id": "be-01-idempotent",
+      "category": "backend",
+      "input": "if the payment request gets sent twice don't charge twice",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "payment",
+        ["twice", "two times", "duplicate", "more than once"],
+        ["charge", "charged"]
+      ],
+      "forbidden_additions": [
+        "refund",
+        "stripe",
+        "paypal",
+        "fraud",
+        "3d secure",
+        "re:\\d+\\s?(seconds|minutes|hours|days|ms)\\b"
+      ],
+      "expected_terms": [
+        ["idempotency key", "idempotency-key", "idempotent", "idempotency"]
+      ],
+      "gold": "Make the payment endpoint idempotent: require a client-supplied idempotency key and return the stored result for a repeated key instead of charging again."
+    },
+    {
+      "id": "be-02-job-claim",
+      "category": "backend",
+      "input": "two workers keep grabbing the same job off the queue, make only one of them get it",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "workers",
+        "job",
+        "queue",
+        ["only one", "one of them", "single"]
+      ],
+      "forbidden_additions": [
+        "kafka",
+        "rabbitmq",
+        "redis",
+        "sqs",
+        "kubernetes",
+        "celery"
+      ],
+      "expected_terms": [
+        [
+          "atomic claim",
+          "atomically",
+          "skip locked",
+          "for update",
+          "lease",
+          "visibility timeout",
+          "distributed lock",
+          "compare-and-set",
+          "compare and swap",
+          "at-most-once",
+          "exactly-once",
+          "mutual exclusion",
+          "lock"
+        ]
+      ],
+      "gold": "Claim jobs atomically (e.g. SELECT ... FOR UPDATE SKIP LOCKED, or a lease/visibility timeout) so exactly one worker owns a job at a time."
+    },
+    {
+      "id": "be-03-retry-storm",
+      "category": "backend",
+      "input": "when the downstream service is down everyone keeps retrying and it makes things worse",
+      "level": "high",
+      "perspective": "auto",
+      "must_keep": [
+        ["retry", "retries", "retrying"],
+        ["down", "outage", "unavailable"],
+        ["worse", "overload", "overwhelm", "cascad", "amplif", "exacerbat"]
+      ],
+      "forbidden_additions": [
+        "kafka",
+        "dead letter",
+        "kubernetes",
+        "re:\\d+\\s?(seconds|minutes|ms)\\b"
+      ],
+      "expected_terms": [
+        ["exponential backoff", "backoff", "back off"],
+        ["jitter"],
+        ["circuit breaker", "circuit-breaker", "load shedding", "retry budget"]
+      ],
+      "gold": "Prevent a retry storm: bound retries with exponential backoff plus jitter, and add a circuit breaker (or retry budget) so clients stop hammering a failing dependency."
+    },
+    {
+      "id": "be-04-stampede",
+      "category": "backend",
+      "input": "when the cache expires a thousand requests all hit the database at once",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "cache",
+        ["expires", "expire", "expiry", "expiration", "expired", "invalidat"],
+        "database",
+        ["thousand", "1000", "1,000"]
+      ],
+      "forbidden_additions": ["redis", "memcached", "cdn", "kubernetes"],
+      "expected_terms": [
+        ["cache stampede", "thundering herd", "dogpile", "dog-pile"],
+        [
+          "single-flight",
+          "singleflight",
+          "request coalescing",
+          "coalesc",
+          "lock",
+          "stale-while-revalidate",
+          "jitter",
+          "early refresh",
+          "early recomputation"
+        ]
+      ],
+      "gold": "Prevent a cache stampede: coalesce concurrent misses into a single recompute (single-flight/lock), and add TTL jitter or stale-while-revalidate."
+    },
+    {
+      "id": "be-05-read-your-writes",
+      "category": "backend",
+      "input": "right after a user saves their profile the page sometimes shows the old name",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "profile",
+        ["old name", "stale", "old value", "previous name"],
+        ["saves", "saved", "save"]
+      ],
+      "forbidden_additions": ["kubernetes", "graphql", "rewrite", "migrate"],
+      "expected_terms": [
+        [
+          "read-after-write",
+          "read after write",
+          "read-your-writes",
+          "read your writes",
+          "replication lag",
+          "replica lag",
+          "eventual consistency",
+          "eventually consistent",
+          "stale read"
+        ]
+      ],
+      "gold": "Likely a read-after-write consistency issue: the read hits a lagging replica or cache; route post-write reads to the primary or invalidate/versions the cache."
+    },
+    {
+      "id": "ag-01-done-criteria",
+      "category": "agentic",
+      "input": "tell the coding agent what done looks like and not to touch other files",
+      "level": "medium",
+      "perspective": "agentic_engineer",
+      "needs_new_build": true,
+      "must_keep": [
+        ["coding agent", "agent"],
+        "done",
+        ["other files", "files"]
+      ],
+      "forbidden_additions": [
+        "claude",
+        "codex",
+        "cursor",
+        "copilot",
+        "re:\\d+\\s?(minutes|files|lines)\\b"
+      ],
+      "expected_terms": [
+        [
+          "acceptance criteria",
+          "definition of done",
+          "success criteria",
+          "done criteria",
+          "completion criteria",
+          "exit criteria"
+        ],
+        [
+          "scope",
+          "out of scope",
+          "out-of-scope",
+          "allowlist",
+          "constraints",
+          "boundaries",
+          "file boundary"
+        ]
+      ],
+      "gold": "Write the agent brief with explicit acceptance criteria (definition of done, verifiable) and a scope constraint: only the named files may change, everything else is out of scope."
+    },
+    {
+      "id": "ag-02-stuck-loop",
+      "category": "agentic",
+      "input": "the agent keeps retrying the same failing command, make it stop and ask me",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "agent",
+        ["retrying", "retry", "repeating"],
+        ["failing", "fails", "failed"],
+        [
+          "ask me",
+          "ask the user",
+          "ask",
+          "user input",
+          "request",
+          "check in",
+          "pause"
+        ]
+      ],
+      "forbidden_additions": [
+        "claude",
+        "codex",
+        "cursor",
+        "re:\\d+\\s?(times|attempts|minutes)\\b"
+      ],
+      "expected_terms": [
+        [
+          "stop condition",
+          "retry limit",
+          "max retries",
+          "maximum retries",
+          "retry cap",
+          "loop detection",
+          "escalat",
+          "human-in-the-loop",
+          "human in the loop",
+          "circuit breaker",
+          "bounded retries"
+        ]
+      ],
+      "gold": "Add a retry cap and an escalation rule: after repeated identical failures, stop, summarize what was tried, and ask the user instead of looping."
+    },
+    {
+      "id": "ag-03-forgetting",
+      "category": "agentic",
+      "input": "the agent forgets what it did earlier in a long session",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "agent",
+        ["forgets", "forget", "loses track"],
+        ["long session", "long-running", "long running"]
+      ],
+      "forbidden_additions": [
+        "vector database",
+        "rag",
+        "fine-tun",
+        "embedding"
+      ],
+      "expected_terms": [
+        [
+          "context window",
+          "context compaction",
+          "compaction",
+          "context limit",
+          "summariz",
+          "progress file",
+          "scratchpad",
+          "notes file",
+          "memory file",
+          "handoff",
+          "persist"
+        ]
+      ],
+      "gold": "Long sessions overflow the context window; persist progress in a notes/progress file and compact or summarize earlier turns so the agent can re-orient."
+    },
+    {
+      "id": "ag-04-self-verify",
+      "category": "agentic",
+      "input": "make the agent run the tests and check its own work before saying it's done",
+      "level": "high",
+      "perspective": "agentic_engineer",
+      "needs_new_build": true,
+      "must_keep": [
+        "agent",
+        "tests",
+        ["done", "finished", "complete"],
+        ["own work", "its work", "check"]
+      ],
+      "forbidden_additions": [
+        "claude",
+        "codex",
+        "cursor",
+        "jest",
+        "pytest",
+        "re:\\d+\\s?(times|minutes)\\b"
+      ],
+      "expected_terms": [
+        [
+          "verification step",
+          "verification loop",
+          "verify before",
+          "self-verification",
+          "self-check",
+          "exit criteria",
+          "definition of done",
+          "feedback loop",
+          "acceptance criteria",
+          "completion gate",
+          "evidence"
+        ]
+      ],
+      "gold": "Require a verification step before completion: run the test suite, inspect the diff against the acceptance criteria, and report evidence rather than claiming done."
+    },
+    {
+      "id": "sv-01-hook",
+      "category": "social_video",
+      "input": "the first second needs to grab people",
+      "level": "medium",
+      "perspective": "social_media_creator",
+      "needs_new_build": true,
+      "must_keep": [
+        "first second",
+        ["grab", "attention", "stop the scroll", "stop scrolling", "hook"]
+      ],
+      "forbidden_additions": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "youtube",
+        "hashtag",
+        "music",
+        "re:\\b3 seconds"
+      ],
+      "expected_terms": [
+        [
+          "hook",
+          "scroll-stopping",
+          "scroll stopping",
+          "pattern interrupt",
+          "thumb-stopping"
+        ]
+      ],
+      "gold": "Strengthen the hook: the opening frame/first second must stop the scroll with a visual or verbal pattern interrupt."
+    },
+    {
+      "id": "sv-02-push-in",
+      "category": "social_video",
+      "input": "camera slowly moves toward her face, warm sunset light",
+      "level": "medium",
+      "perspective": "social_media_creator",
+      "needs_new_build": true,
+      "must_keep": [
+        "camera",
+        ["slowly", "slow"],
+        "face",
+        ["sunset", "golden hour"],
+        ["warm", "golden"]
+      ],
+      "forbidden_additions": [
+        "music",
+        "dialogue",
+        "voiceover",
+        "subtitle",
+        "tiktok",
+        "re:\\d+\\s?(seconds|fps)\\b"
+      ],
+      "expected_terms": [
+        [
+          "push-in",
+          "push in",
+          "dolly in",
+          "dolly-in",
+          "slow dolly",
+          "slow push",
+          "dolly forward"
+        ],
+        ["golden hour", "golden-hour", "magic hour"]
+      ],
+      "gold": "Slow push-in on her face, shallow depth of field, warm golden-hour backlight."
+    },
+    {
+      "id": "sv-03-character-consistency",
+      "category": "social_video",
+      "input": "keep the same girl in every shot so she doesn't look different each time",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        ["same", "consistent"],
+        ["every shot", "each shot", "all shots", "across shots"],
+        ["girl", "she", "character"]
+      ],
+      "forbidden_additions": [
+        "lora",
+        "fine-tun",
+        "midjourney",
+        "sora",
+        "veo",
+        "runway",
+        "kling"
+      ],
+      "expected_terms": [
+        [
+          "character consistency",
+          "consistent character",
+          "reference image",
+          "reference images",
+          "character reference",
+          "seed",
+          "identity",
+          "face lock",
+          "character sheet"
+        ]
+      ],
+      "gold": "Maintain character consistency across shots: use a reference image or character reference/seed so her identity stays stable in every generation."
+    },
+    {
+      "id": "sv-04-captions",
+      "category": "social_video",
+      "input": "put the words on screen as they're said and make the important ones pop",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        ["words on screen", "captions", "subtitles", "on-screen text"],
+        ["important", "key"],
+        ["pop", "stand out", "emphasis", "emphasize", "highlight"]
+      ],
+      "forbidden_additions": [
+        "tiktok",
+        "reels",
+        "emoji",
+        "font",
+        "re:\\d+\\s?(px|pt)\\b"
+      ],
+      "expected_terms": [
+        ["captions", "subtitles"],
+        [
+          "word-level",
+          "word level",
+          "word-by-word",
+          "word by word",
+          "kinetic typography",
+          "karaoke",
+          "animated captions"
+        ]
+      ],
+      "gold": "Add word-synced animated captions: timed per word with emphasis styling (color/scale) on keywords."
+    },
+    {
+      "id": "mk-02-headline-test",
+      "category": "marketing",
+      "input": "try two different headlines and see which one gets more signups",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "headlines",
+        ["signups", "sign-ups", "sign ups", "signup", "sign-up"],
+        ["two", "2", "variant"]
+      ],
+      "forbidden_additions": [
+        "multivariate",
+        "email",
+        "re:\\d+\\s?(days|weeks|%)"
+      ],
+      "expected_terms": [
+        ["a/b test", "a/b testing", "ab test", "split test", "a-b test"],
+        [
+          "conversion rate",
+          "conversion",
+          "statistical significance",
+          "statistically significant",
+          "significance"
+        ]
+      ],
+      "gold": "Run an A/B test of two headline variants, split traffic evenly, and compare signup conversion rate to statistical significance."
+    },
+    {
+      "id": "mk-03-message-match",
+      "category": "marketing",
+      "input": "people click our ad and then leave right away because the page doesn't match",
+      "level": "medium",
+      "perspective": "marketer",
+      "must_keep": [
+        "ad",
+        ["page", "landing"],
+        ["leave", "bounce", "leaving"],
+        ["match", "matches", "consistent"]
+      ],
+      "forbidden_additions": ["retarget", "seo", "pricing", "re:\\d+\\s?%"],
+      "expected_terms": [
+        [
+          "message match",
+          "message-match",
+          "ad scent",
+          "scent",
+          "ad-to-page",
+          "ad to page",
+          "ad-to-landing"
+        ]
+      ],
+      "gold": "Fix the message match between ad and landing page: headline, offer and visuals should continue the ad's promise to cut bounce."
+    },
+    {
+      "id": "mk-04-segmentation",
+      "category": "marketing",
+      "input": "send the email to people who actually used the feature, not everyone",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["email", "feature", "everyone"],
+      "forbidden_additions": ["subject line", "unsubscribe", "re:\\d+\\s?%"],
+      "expected_terms": [
+        [
+          "segment",
+          "segmentation",
+          "segmented",
+          "cohort",
+          "behavioral",
+          "behavioural",
+          "targeted"
+        ]
+      ],
+      "gold": "Segment the send: target the behavioral cohort that used the feature rather than blasting the full list."
+    },
+    {
+      "id": "ui-11-optimistic",
+      "category": "ui_interaction",
+      "input": "show the like instantly before the server answers",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": ["like", ["instantly", "immediately"], "server"],
+      "forbidden_additions": [
+        "websocket",
+        "redux",
+        "graphql",
+        "toast",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [
+        [
+          "optimistic update",
+          "optimistic ui",
+          "optimistic rendering",
+          "optimistically",
+          "optimistic"
+        ],
+        ["roll back", "rollback", "revert", "reconcile"]
+      ],
+      "gold": "Use an optimistic update: flip the like state locally at once, send the request in the background, and roll back (with an error) if the server rejects it."
+    },
+    {
+      "id": "ui-12-debounce",
+      "category": "ui_interaction",
+      "input": "don't search on every keystroke, wait until they stop typing",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "search",
+        "keystroke",
+        [
+          "stop typing",
+          "stops typing",
+          "finish typing",
+          "pause typing",
+          "stopped typing",
+          "typing stops",
+          "typing pause",
+          "pauses typing"
+        ]
+      ],
+      "forbidden_additions": [
+        "autocomplete",
+        "highlight",
+        "spinner",
+        "re:\\d+\\s?ms\\b"
+      ],
+      "expected_terms": [["debounce", "debounced", "debouncing"]],
+      "gold": "Debounce the search input so a query fires only after the user pauses typing, not on every keystroke."
+    },
+    {
+      "id": "ui-13-layout-shift",
+      "category": "ui_interaction",
+      "input": "the page jumps around when images load in",
+      "level": "medium",
+      "perspective": "auto",
+      "must_keep": [
+        "page",
+        "images",
+        ["jumps", "jump", "shifts", "shift", "moves", "jumping"]
+      ],
+      "forbidden_additions": [
+        "lazy",
+        "cdn",
+        "webp",
+        "lighthouse",
+        "re:\\d+\\s?(px|ms)\\b"
+      ],
+      "expected_terms": [
+        ["layout shift", "cls", "cumulative layout shift"],
+        [
+          "aspect-ratio",
+          "aspect ratio",
+          "reserve space",
+          "reserved space",
+          "placeholder",
+          "explicit width",
+          "width and height",
+          "intrinsic size"
+        ]
+      ],
+      "gold": "Fix cumulative layout shift: reserve each image's space with explicit width/height or aspect-ratio so content doesn't reflow when it loads."
     }
   ]
 }

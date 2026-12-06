@@ -642,6 +642,13 @@ mod tests {
                 Perspective::Researcher,
                 Perspective::ProductManager,
                 Perspective::Writer,
+                Perspective::GameDeveloper,
+                Perspective::AgenticEngineer,
+                Perspective::SocialMediaCreator,
+                Perspective::DataAnalyst,
+                Perspective::DevopsEngineer,
+                Perspective::AiVisualCreator,
+                Perspective::SecurityEngineer,
             ] {
                 let mut item = draft("Selected", ProfileScope::Personal {});
                 item.enabled = true;
@@ -776,6 +783,13 @@ mod tests {
                 (Perspective::Researcher, "researcher"),
                 (Perspective::ProductManager, "product manager"),
                 (Perspective::Writer, "writer"),
+                (Perspective::GameDeveloper, "game developer"),
+                (Perspective::AgenticEngineer, "AI / agentic engineer"),
+                (Perspective::SocialMediaCreator, "social media creator"),
+                (Perspective::DataAnalyst, "data analyst"),
+                (Perspective::DevopsEngineer, "DevOps / SRE"),
+                (Perspective::AiVisualCreator, "AI image and video creator"),
+                (Perspective::SecurityEngineer, "security engineer"),
             ] {
                 let mut profile = draft(
                     "Reviewed work",
@@ -878,7 +892,7 @@ mod tests {
                 count += 1;
             }
         }
-        assert_eq!(count, 30);
+        assert_eq!(count, 51);
     }
     #[test]
     fn queued_reads_mutations_and_reply_publication_cannot_adopt_post_purge_generation() {
