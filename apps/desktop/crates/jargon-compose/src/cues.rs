@@ -15,8 +15,12 @@ pub const MAX_CUES: usize = 6;
 /// Most cues named in the compact system text.
 pub const MAX_CUES_COMPACT: usize = 4;
 
-const HEADER_FULL: &str = "Terms for this request: the user described these. Name each by its term in the rewrite, keep their details, and add nothing the term implies beyond what they said:";
-const HEADER_COMPACT: &str = "Terms to use (name each, add nothing):";
+// The user's own words stay and the term goes beside them: told only to "name"
+// each term, the bundled model swapped the user's description for the term and
+// dropped details the user gave.
+const HEADER_FULL: &str = "Terms for this request: the user described these. Keep the user's own words for each and add its term beside them in parentheses; never replace their words or drop their details, and add nothing the term implies beyond what they said:";
+const HEADER_COMPACT: &str =
+    "Terms to use (keep the user's words, add each term beside them in parentheses, add nothing):";
 
 /// One cue: plain-word triggers for a term of art.
 #[derive(Debug, Clone, Deserialize)]
