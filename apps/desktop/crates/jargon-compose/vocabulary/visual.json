@@ -1,1 +1,719 @@
-[]
+[
+  {
+    "term": "establishing shot",
+    "means": "a wide opening shot that shows where the scene takes place",
+    "when": [
+      "establishing~shot",
+      "wide~shot show* where",
+      "open* wide~shot location*",
+      "show* the~whole~location first"
+    ],
+    "unless": [],
+    "examples": [
+      "open with a wide shot that shows where the scene takes place",
+      "start with an establishing shot of the city"
+    ],
+    "non_examples": [
+      "establish a shot clock for the basketball app"
+    ]
+  },
+  {
+    "term": "extreme close-up",
+    "means": "a very tight frame on a detail such as an eye or a hand",
+    "when": [
+      "extreme~close~up",
+      "super~close~up",
+      "macro~shot",
+      "tight~on~the~eyes",
+      "tight~shot~of~the~eyes"
+    ],
+    "unless": [],
+    "examples": [
+      "do a super close up on her eyes",
+      "give me an extreme close up of the hands"
+    ],
+    "non_examples": [
+      "close the pop up after the user submits"
+    ]
+  },
+  {
+    "term": "close-up",
+    "means": "a tight frame on the face or object that shows emotion or detail",
+    "when": [
+      "close~up face*",
+      "close~up portrait*",
+      "close~up~shot",
+      "face* fill* the~frame"
+    ],
+    "unless": [
+      "pop~up*"
+    ],
+    "examples": [
+      "close up shot of his face as he realizes",
+      "the face should fill the frame with the eyes in focus"
+    ],
+    "non_examples": [
+      "close the app and reopen the face id settings"
+    ]
+  },
+  {
+    "term": "low-angle shot",
+    "means": "camera below the subject looking up, making it look powerful or imposing",
+    "when": [
+      "low~angle",
+      "camera* below looking~up",
+      "shot* from~below",
+      "look* up at~the~hero",
+      "look* up at~him",
+      "look* up at~her"
+    ],
+    "unless": [],
+    "examples": [
+      "put the camera low, a low angle, so the hero looks powerful",
+      "a low angle looking up at the warrior"
+    ],
+    "non_examples": [
+      "set the low battery angle alert on the dashboard"
+    ]
+  },
+  {
+    "term": "high-angle shot",
+    "means": "camera above the subject looking down, making it look small or vulnerable",
+    "when": [
+      "high~angle",
+      "camera* above looking~down",
+      "shot* from~above",
+      "look* down on~him",
+      "look* down on~her",
+      "birds~eye~view"
+    ],
+    "unless": [
+      "architect*",
+      "code*"
+    ],
+    "examples": [
+      "film her from above, a high angle, so she looks small and vulnerable",
+      "a high angle looking down on the character"
+    ],
+    "non_examples": [
+      "show the high score angle of the team in the report"
+    ]
+  },
+  {
+    "term": "Dutch angle",
+    "means": "a tilted horizon that makes a frame feel uneasy or off-balance",
+    "when": [
+      "dutch~angle",
+      "dutch~tilt",
+      "tilted~horizon",
+      "tilt* camera* sideways",
+      "canted~angle",
+      "slanted~frame"
+    ],
+    "unless": [],
+    "examples": [
+      "tilt the camera sideways so the frame feels uneasy",
+      "use a dutch angle for the tense scene"
+    ],
+    "non_examples": [
+      "tilt the monitor sideways in the setup guide"
+    ]
+  },
+  {
+    "term": "dolly-in (push-in)",
+    "means": "the camera physically moves toward the subject to build intensity",
+    "when": [
+      "dolly~in",
+      "dolly~out",
+      "push~in",
+      "slow~push~in",
+      "camera* slowly~move* toward~the~subject",
+      "camera* creep* toward"
+    ],
+    "unless": [],
+    "examples": [
+      "slowly dolly in toward her face as the tension builds",
+      "a slow push in on the character"
+    ],
+    "non_examples": [
+      "push the new code changes to the branch"
+    ]
+  },
+  {
+    "term": "pan and tilt",
+    "means": "the camera pivots in place: pan turns side to side, tilt moves up and down",
+    "when": [
+      "camera* pan*",
+      "pan~left",
+      "pan~right",
+      "tilt~up",
+      "tilt~down",
+      "pan* across",
+      "sweep* across~the~scene"
+    ],
+    "unless": [
+      "frying*",
+      "cookware*",
+      "cook*",
+      "pan~fried*",
+      "monitor*",
+      "screen*"
+    ],
+    "examples": [
+      "pan across the skyline from left to right",
+      "start on his boots and tilt up to his face"
+    ],
+    "non_examples": [
+      "cook the onions in a pan on low heat"
+    ]
+  },
+  {
+    "term": "tracking shot",
+    "means": "the camera moves alongside or behind a moving subject",
+    "when": [
+      "tracking~shot",
+      "follow~shot",
+      "camera* follow* walking",
+      "camera* follow* behind~the~character",
+      "follow* behind~her",
+      "follow* behind~him",
+      "steadicam"
+    ],
+    "unless": [],
+    "examples": [
+      "camera follows behind her as she walks through the market",
+      "do a tracking shot alongside the runner"
+    ],
+    "non_examples": [
+      "add a tracking number to the shipment email"
+    ]
+  },
+  {
+    "term": "crane shot",
+    "means": "the camera rises or descends on a boom, often revealing the scene",
+    "when": [
+      "crane~shot",
+      "jib~shot",
+      "camera* rise* up reveal*",
+      "camera* lift* up reveal*",
+      "rise* above~the~crowd",
+      "pull~up~to~reveal"
+    ],
+    "unless": [],
+    "examples": [
+      "start close on the door then lift the camera up to reveal the whole street",
+      "do a crane shot rising above the crowd"
+    ],
+    "non_examples": [
+      "rise above the competition with a bolder slogan"
+    ]
+  },
+  {
+    "term": "handheld camera",
+    "means": "deliberately shaky, in-the-moment camera movement for realism or urgency",
+    "when": [
+      "handheld",
+      "hand~held",
+      "shaky~cam",
+      "shaky~camera",
+      "documentary~style~camera",
+      "found~footage"
+    ],
+    "unless": [
+      "phone*",
+      "stabiliz*"
+    ],
+    "examples": [
+      "make it look handheld and urgent like a documentary",
+      "use a shaky camera for the chase"
+    ],
+    "non_examples": [
+      "the game console needs a better battery"
+    ]
+  },
+  {
+    "term": "orbit shot",
+    "means": "the camera circles around the subject",
+    "when": [
+      "orbit~shot",
+      "camera* orbit*",
+      "orbit* around~the~subject",
+      "circle* around~the~subject",
+      "camera* circle*",
+      "arc~shot",
+      "360~shot",
+      "360~degree~shot"
+    ],
+    "unless": [
+      "moon*",
+      "planet*",
+      "satellite*"
+    ],
+    "examples": [
+      "the camera should orbit around the product",
+      "do an orbit shot around the product"
+    ],
+    "non_examples": [
+      "the satellite orbit around the planet in the diagram"
+    ]
+  },
+  {
+    "term": "long lens (85mm portrait)",
+    "means": "a longer focal length that compresses space and flatters faces",
+    "when": [
+      "85mm",
+      "85~mm",
+      "telephoto~lens",
+      "long~lens",
+      "portrait~lens"
+    ],
+    "unless": [],
+    "examples": [
+      "shoot it like a portrait on an 85mm lens",
+      "use a long telephoto lens to compress the background"
+    ],
+    "non_examples": [
+      "use a wide lens for the group photo"
+    ]
+  },
+  {
+    "term": "wide angle lens",
+    "means": "a short focal length (about 16-28mm) that widens the view and exaggerates depth",
+    "when": [
+      "wide~angle",
+      "wide~lens",
+      "fisheye*",
+      "ultra~wide"
+    ],
+    "unless": [],
+    "examples": [
+      "a 24mm wide angle lens so the room feels big",
+      "use an ultra wide lens with a fisheye distortion"
+    ],
+    "non_examples": [
+      "make the screen angle wider in the settings"
+    ]
+  },
+  {
+    "term": "shallow depth of field",
+    "means": "a narrow in-focus zone that blurs the background; bokeh is the blur's quality",
+    "when": [
+      "shallow~depth~of~field",
+      "shallow~depth",
+      "depth~of~field",
+      "bokeh",
+      "blurr* background*",
+      "background* blurr*",
+      "blurry~background",
+      "soft~background~blur"
+    ],
+    "unless": [
+      "gaussian*",
+      "css*",
+      "button*",
+      "modal*",
+      "overlay*",
+      "dialog*"
+    ],
+    "examples": [
+      "blur the background so the subject pops with soft bokeh",
+      "a portrait with a blurry background"
+    ],
+    "non_examples": [
+      "blur the background of the modal behind the dialog"
+    ]
+  },
+  {
+    "term": "golden hour",
+    "means": "warm, low-angle sunlight shortly after sunrise or before sunset",
+    "when": [
+      "golden~hour",
+      "magic~hour",
+      "warm~sunset~light",
+      "warm~low~sun*",
+      "low~sun~glow",
+      "sunset~glow*"
+    ],
+    "unless": [],
+    "examples": [
+      "bathe it in warm low sun like just before sunset",
+      "shoot during golden hour with long shadows"
+    ],
+    "non_examples": [
+      "the hour of the golden retriever feeding"
+    ]
+  },
+  {
+    "term": "rim light",
+    "means": "a backlight that outlines the subject's edge to separate it from the background",
+    "when": [
+      "rim~light",
+      "rim~lighting",
+      "edge~light",
+      "backlit~edge",
+      "light* outlin* subject*",
+      "glow* around~the~edge",
+      "glowing~outline~subject*",
+      "kicker~light",
+      "hair~light"
+    ],
+    "unless": [],
+    "examples": [
+      "a thin bright light outlining the edges of the subject from behind",
+      "use rim lighting to separate her from the dark background"
+    ],
+    "non_examples": [
+      "outline the table in light grey"
+    ]
+  },
+  {
+    "term": "key and fill light",
+    "means": "the key is the main light; the fill softens its shadows",
+    "when": [
+      "key~light",
+      "fill~light",
+      "three~point~light*",
+      "three~point~lighting",
+      "soft~fill",
+      "main~light fill*"
+    ],
+    "unless": [],
+    "examples": [
+      "one strong main light and a softer light to fill the shadows",
+      "set up three point lighting with a key light and a fill light"
+    ],
+    "non_examples": [
+      "the smart home light in the kitchen is flashing"
+    ]
+  },
+  {
+    "term": "volumetric lighting",
+    "means": "visible light beams in haze, fog, or dust",
+    "when": [
+      "volumetric",
+      "god~rays",
+      "light~rays fog*",
+      "light~beams haze",
+      "beams~of~light haze*",
+      "light* through~the~fog",
+      "visible~light~beams",
+      "light~shafts",
+      "light~shaft"
+    ],
+    "unless": [
+      "volume~control*",
+      "volume~slider*"
+    ],
+    "examples": [
+      "visible beams of light cutting through the haze",
+      "add god rays through the dusty window"
+    ],
+    "non_examples": [
+      "turn the volume slider up in the player"
+    ]
+  },
+  {
+    "term": "color grade",
+    "means": "the overall color treatment applied in post, such as teal and orange or a muted look",
+    "when": [
+      "color~grade",
+      "color~grading",
+      "colour~grade",
+      "teal~and~orange",
+      "teal~orange",
+      "cinematic~color*",
+      "muted~color* look",
+      "desaturated~look",
+      "moody~color*",
+      "film~look"
+    ],
+    "unless": [],
+    "examples": [
+      "give it a moody look with a muted color grade",
+      "give it a desaturated look for a moody feel"
+    ],
+    "non_examples": [
+      "change the color scheme of the app to dark blue"
+    ]
+  },
+  {
+    "term": "film grain and stock",
+    "means": "emulating a specific film's texture, color, and halation",
+    "when": [
+      "film~grain",
+      "portra",
+      "vision3",
+      "16mm~film",
+      "35mm~film",
+      "analog~film",
+      "halation",
+      "film~stock",
+      "super~8",
+      "old~film~look",
+      "vintage~film~look"
+    ],
+    "unless": [],
+    "examples": [
+      "make it look like old analog film with grain and soft glow",
+      "shoot it on kodak portra with halation"
+    ],
+    "non_examples": [
+      "use a 35 mm socket wrench for the bolts"
+    ]
+  },
+  {
+    "term": "rule of thirds",
+    "means": "placing the subject along a 3x3 grid's lines or intersections",
+    "when": [
+      "rule~of~thirds",
+      "thirds~grid",
+      "off~center~subject*",
+      "subject* off~center",
+      "subject* on~the~left~third",
+      "subject* on~the~right~third"
+    ],
+    "unless": [
+      "text*",
+      "button*",
+      "layout*"
+    ],
+    "examples": [
+      "put the subject off to one side on the thirds grid",
+      "follow the rule of thirds for the framing"
+    ],
+    "non_examples": [
+      "off center the button in the pricing layout"
+    ]
+  },
+  {
+    "term": "leading lines",
+    "means": "lines in the frame that draw the eye toward the subject",
+    "when": [
+      "leading~lines",
+      "lines* lead* the~eye",
+      "road* lead* the~eye",
+      "lines* draw* the~eye",
+      "converging~lines",
+      "vanishing~point"
+    ],
+    "unless": [
+      "chart*",
+      "graph*",
+      "table*"
+    ],
+    "examples": [
+      "use leading lines so the road pulls the eye toward the subject",
+      "frame it with leading lines and a vanishing point"
+    ],
+    "non_examples": [
+      "the lines on the chart should lead the reader's attention to the total"
+    ]
+  },
+  {
+    "term": "negative prompt",
+    "means": "a list of things the generator should avoid, where supported",
+    "when": [
+      "negative~prompt",
+      "negative~prompts",
+      "avoid~in~the~image",
+      "no~extra~fingers",
+      "without~extra~fingers",
+      "exclude* from~the~image",
+      "things~to~avoid~in~the~image",
+      "extra~fingers",
+      "extra~limbs"
+    ],
+    "unless": [],
+    "examples": [
+      "add a negative prompt for extra fingers and blurry text",
+      "things i don't want in the image are watermarks and extra limbs"
+    ],
+    "non_examples": [
+      "avoid fingers in the mouse cursor design"
+    ]
+  },
+  {
+    "term": "seed",
+    "means": "a number that makes the generator reproduce the same result; fix it to compare changes",
+    "when": [
+      "seed~number",
+      "fixed~seed",
+      "same~seed",
+      "lock~the~seed",
+      "random~seed",
+      "reproduc* image*",
+      "same~image* again",
+      "same~result* again"
+    ],
+    "unless": [
+      "database*",
+      "seed~data",
+      "seeding*",
+      "fixture*",
+      "migration*",
+      "sql"
+    ],
+    "examples": [
+      "lock the seed so i can change only one word and compare",
+      "i want the same image again with a small change"
+    ],
+    "non_examples": [
+      "add seed data to the database for testing"
+    ]
+  },
+  {
+    "term": "style reference / image reference",
+    "means": "an input image the generator uses to match look, composition, or subject",
+    "when": [
+      "style~reference",
+      "image~reference",
+      "reference~image",
+      "ref~image",
+      "match* the~style~of~this~image",
+      "same~style~as~this~image",
+      "like~this~picture",
+      "use~this~image~as~reference"
+    ],
+    "unless": [
+      "citation*",
+      "paper*",
+      "bibliograph*",
+      "resume*"
+    ],
+    "examples": [
+      "use this picture as a style reference and match its look",
+      "generate something with the same style as this image"
+    ],
+    "non_examples": [
+      "add a reference list to the end of the paper"
+    ]
+  },
+  {
+    "term": "character consistency",
+    "means": "keeping one character's look stable across multiple images or shots",
+    "when": [
+      "character~consistency",
+      "consistent~character",
+      "same~person~across",
+      "keep* face* consistent",
+      "face* consistent",
+      "same~face",
+      "identity~consisten*",
+      "character~sheet",
+      "character~reference",
+      "same~look~across"
+    ],
+    "unless": [
+      "unit*",
+      "code*"
+    ],
+    "examples": [
+      "i need character consistency so she looks identical across all the shots",
+      "i need the same character in every frame with a consistent face"
+    ],
+    "non_examples": [
+      "keep the character count consistent across the whole page"
+    ]
+  },
+  {
+    "term": "first frame / last frame",
+    "means": "start and end images that anchor a generated video's motion",
+    "when": [
+      "first~frame",
+      "last~frame",
+      "start~frame",
+      "end~frame",
+      "start~image end~image",
+      "start~and~end~image*",
+      "begin~and~end~image*"
+    ],
+    "unless": [
+      "index*",
+      "array*",
+      "loop*"
+    ],
+    "examples": [
+      "use this image as the start frame and that one as the end frame",
+      "anchor the video to a first frame and a last frame"
+    ],
+    "non_examples": [
+      "return the last frame of the array in the loop"
+    ]
+  },
+  {
+    "term": "motion strength",
+    "means": "how much movement the video model adds; low for subtle, high for dynamic",
+    "when": [
+      "motion~strength",
+      "motion~amount",
+      "motion~intensity",
+      "motion~bucket",
+      "amount~of~movement",
+      "how~much~movement",
+      "subtle~motion",
+      "subtle~movement",
+      "little~movement"
+    ],
+    "unless": [
+      "animation* ui*",
+      "button*"
+    ],
+    "examples": [
+      "keep the motion subtle, only a little movement",
+      "turn up the motion strength for a more dynamic clip"
+    ],
+    "non_examples": [
+      "more movement on the hover button"
+    ]
+  },
+  {
+    "term": "aspect ratio",
+    "means": "the shape of the frame, such as 16:9, 9:16, or 1:1",
+    "when": [
+      "aspect~ratio",
+      "16~9",
+      "9~16",
+      "21~9",
+      "2~39",
+      "vertical~video",
+      "portrait~orientation video*",
+      "square~format",
+      "landscape~format"
+    ],
+    "unless": [
+      "screen*",
+      "css*",
+      "width*",
+      "height*"
+    ],
+    "examples": [
+      "make it vertical, 9:16 for phones",
+      "render this in 16:9 widescreen"
+    ],
+    "non_examples": [
+      "set the aspect ratio of the css box to a square"
+    ]
+  },
+  {
+    "term": "match cut",
+    "means": "a cut that links two shots through similar shape, motion, or composition",
+    "when": [
+      "match~cut",
+      "graphic~match",
+      "cut* between~similar~shape*",
+      "transition* similar~shape*",
+      "morph* into~the~next~scene",
+      "seamless~transition* between~scene*",
+      "smash~cut",
+      "whip~pan~transition"
+    ],
+    "unless": [],
+    "examples": [
+      "do a match cut from the spinning wheel to a clock with the same shape and motion",
+      "use a match cut between the two scenes"
+    ],
+    "non_examples": [
+      "cut the fabric to match the pattern shape in the dress design"
+    ]
+  }
+]
