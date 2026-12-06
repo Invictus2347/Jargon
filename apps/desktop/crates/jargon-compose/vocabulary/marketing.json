@@ -1,1 +1,666 @@
-[]
+[
+  {
+    "term": "value proposition",
+    "means": "the specific reason a customer should choose this product over the alternatives",
+    "when": [
+      "why should* choose us",
+      "why should* choose our*",
+      "why should* buy from us",
+      "why should* pick us",
+      "reason* to choose us"
+    ],
+    "examples": [
+      "write the top of the page so people get why they should choose us over the old spreadsheet way",
+      "explain why customers should buy from us in one sentence"
+    ],
+    "non_examples": [
+      "why should I choose a standing desk over a regular one"
+    ]
+  },
+  {
+    "term": "unique selling point (USP)",
+    "means": "the one thing this offer does that competitors do not, or do clearly better",
+    "when": [
+      "what sets us apart",
+      "what makes us different",
+      "us different competitor*",
+      "only we offer*"
+    ],
+    "examples": [
+      "spell out what makes us different from the other scheduling apps",
+      "the page needs to say what sets us apart in plain words"
+    ],
+    "non_examples": [
+      "what makes a good scheduling app different from a calendar"
+    ]
+  },
+  {
+    "term": "call to action (CTA)",
+    "means": "the one clear next step a reader is asked to take, usually a button or link",
+    "when": [
+      "cta",
+      "button~should~say",
+      "tell* them what to do next",
+      "button* say* start*"
+    ],
+    "examples": [
+      "the button should say start free trial and nothing fancy",
+      "end the email by telling them what to do next",
+      "make the CTA more obvious"
+    ],
+    "non_examples": [
+      "the button should be blue and rounded"
+    ]
+  },
+  {
+    "term": "above the fold",
+    "means": "the part of a page visible without scrolling, where the key message must land",
+    "when": [
+      "above~the~fold",
+      "before they scroll",
+      "before scroll*",
+      "visible without scroll* page*"
+    ],
+    "examples": [
+      "put the signup box where it is visible before they scroll",
+      "make sure the offer is visible without scrolling on the landing page"
+    ],
+    "non_examples": [
+      "add smooth scrolling to the table"
+    ]
+  },
+  {
+    "term": "hero section",
+    "means": "the large opening block at the top of a page that carries the main message and call to action",
+    "when": [
+      "hero section",
+      "hero banner",
+      "hero image",
+      "big banner* top homepage",
+      "main banner top landing*"
+    ],
+    "unless": [
+      "character*",
+      "game",
+      "sprite*",
+      "player*"
+    ],
+    "examples": [
+      "redo the hero section so it shows the product right away",
+      "the big banner at the top of the homepage needs a clearer message"
+    ],
+    "non_examples": [
+      "the hero character should walk faster"
+    ]
+  },
+  {
+    "term": "headline and subhead",
+    "means": "the main attention-getting line plus a smaller supporting line beneath it",
+    "when": [
+      "big line top",
+      "subhead*",
+      "line under headline",
+      "line under the headline"
+    ],
+    "unless": [
+      "log",
+      "file",
+      "terminal",
+      "code",
+      "function",
+      "console"
+    ],
+    "examples": [
+      "the big line at the top should say we save you an hour a day",
+      "put a smaller line under the headline explaining how it works"
+    ],
+    "non_examples": [
+      "the big line at the top of the log file is a warning"
+    ]
+  },
+  {
+    "term": "social proof",
+    "means": "evidence that others use and trust it: customer logos, counts, ratings, testimonials",
+    "when": [
+      "customer logos",
+      "logos companies using",
+      "how many teams trust*",
+      "how many customers trust*",
+      "what customers say about us",
+      "quote* happy customer*",
+      "customer quote*"
+    ],
+    "examples": [
+      "add a strip of customer logos under the signup box",
+      "show how many teams already trust us near the button",
+      "drop in a quote from a happy customer next to the pricing"
+    ],
+    "non_examples": [
+      "show how many users are online right now",
+      "quote the price in euros on the invoice"
+    ]
+  },
+  {
+    "term": "message match",
+    "means": "the ad and the page it leads to repeat the same promise, wording and look",
+    "when": [
+      "ad match* page*",
+      "match* what the ad says",
+      "ad page say* same",
+      "same promise ad page*"
+    ],
+    "examples": [
+      "the ad should match what the landing page says",
+      "make sure the page says the same thing as the ad"
+    ],
+    "non_examples": [
+      "add a match history page to the profile"
+    ]
+  },
+  {
+    "term": "A/B test",
+    "means": "show two versions to comparable audiences and keep the one that performs better",
+    "when": [
+      "two headline* see which",
+      "two headline* wins",
+      "two subject line* see which",
+      "two subject line* wins",
+      "two version* see which",
+      "split~test",
+      "which version* wins",
+      "which one wins",
+      "which* headline* wins"
+    ],
+    "unless": [
+      "function",
+      "query",
+      "algorithm",
+      "benchmark",
+      "sort",
+      "code",
+      "game",
+      "fight",
+      "player*"
+    ],
+    "examples": [
+      "try two headlines and see which one wins",
+      "send two subject lines to half the list each and see which gets more opens",
+      "test two versions of the pricing page to see which one converts better"
+    ],
+    "non_examples": [
+      "write two headlines for the article about the flood"
+    ]
+  },
+  {
+    "term": "conversion rate",
+    "means": "the share of visitors who complete the goal action, such as signing up or buying",
+    "when": [
+      "more visitors sign* up",
+      "visitors turn* into customers",
+      "visitors become* customers",
+      "how many visitors buy*",
+      "more visitors buy*",
+      "percent* visitors buy*"
+    ],
+    "examples": [
+      "I want more visitors to sign up without changing the traffic",
+      "turn more of our visitors into customers"
+    ],
+    "non_examples": [
+      "how many visitors does the site get per day"
+    ]
+  },
+  {
+    "term": "landing page",
+    "means": "a standalone page built for one campaign, with one goal and one call to action",
+    "when": [
+      "page* people land*",
+      "page for this ad",
+      "page for this campaign",
+      "ads send* people page*"
+    ],
+    "examples": [
+      "build the page people land on after clicking the ad",
+      "I need a page for this campaign with just one signup form"
+    ],
+    "non_examples": [
+      "the page people see after they log in"
+    ]
+  },
+  {
+    "term": "lead magnet",
+    "means": "a free resource offered in exchange for contact details",
+    "when": [
+      "free guide email*",
+      "free ebook email*",
+      "free download email*",
+      "free checklist email*",
+      "free template email*",
+      "free report email*"
+    ],
+    "examples": [
+      "offer a free checklist in exchange for their email address",
+      "give away a free guide so people hand over their email"
+    ],
+    "non_examples": [
+      "send a free guide to our existing customers"
+    ]
+  },
+  {
+    "term": "nurture sequence (drip campaign)",
+    "means": "automated emails sent on a schedule after a trigger to move a lead toward buying",
+    "when": [
+      "drip campaign",
+      "email* first week after sign*",
+      "email* over few days",
+      "automated email* sequence",
+      "welcome series"
+    ],
+    "examples": [
+      "a few emails that go out over the first week after someone signs up",
+      "automated email sequence that warms up new leads"
+    ],
+    "non_examples": [
+      "send one email when someone signs up"
+    ]
+  },
+  {
+    "term": "segmentation",
+    "means": "splitting an audience into groups by behavior or traits so each gets a fitting message",
+    "when": [
+      "split* list by",
+      "different message* different groups",
+      "different message* different customers",
+      "group* customers by",
+      "group* subscribers by"
+    ],
+    "examples": [
+      "send different messages to different customers depending on what they bought",
+      "split the email list by how long they have been subscribed"
+    ],
+    "non_examples": [
+      "split the list into two columns"
+    ]
+  },
+  {
+    "term": "ideal customer profile (ICP) and persona",
+    "means": "a description of the best-fit buyer: who they are, what they need, what they care about",
+    "when": [
+      "ideal customer*",
+      "perfect customer*",
+      "who we sell* to",
+      "typical customer* profile"
+    ],
+    "examples": [
+      "write down who our ideal customer is before we write any copy",
+      "figure out who we sell to and what they care about",
+      "profile of our perfect customer"
+    ],
+    "non_examples": [
+      "who is the customer in this invoice record"
+    ]
+  },
+  {
+    "term": "positioning",
+    "means": "the place a product claims in buyers' minds relative to the alternatives",
+    "when": [
+      "position* ourselves",
+      "place ourselves market",
+      "where we sit competitor*",
+      "stand out* from competitor*",
+      "stand out in the market"
+    ],
+    "examples": [
+      "we need to position ourselves as the simple alternative",
+      "decide how to stand out from competitors in a crowded market"
+    ],
+    "non_examples": [
+      "position the logo in the corner"
+    ]
+  },
+  {
+    "term": "positioning statement",
+    "means": "one sentence: for whom it is, what it is, and why it is better than the alternative",
+    "when": [
+      "positioning statement",
+      "one sentence who for different*",
+      "sentence who it is for what it does"
+    ],
+    "examples": [
+      "one sentence that says who it is for and why it is different",
+      "write a sentence covering who it is for, what it does and why it is better than the rest"
+    ],
+    "non_examples": [
+      "one sentence about what the update does"
+    ]
+  },
+  {
+    "term": "objection handling",
+    "means": "answering the reasons a buyer hesitates before they ask",
+    "when": [
+      "hesitat* buy*",
+      "hesitat* purchase*",
+      "reasons not to buy",
+      "doubts customer*",
+      "customers doubt*",
+      "answer* concern* before buy*"
+    ],
+    "examples": [
+      "list the reasons people hesitate to buy and answer each one on the page",
+      "deal with the doubts customers have before they pay"
+    ],
+    "non_examples": [
+      "customers asked about the refund policy"
+    ]
+  },
+  {
+    "term": "scarcity and urgency",
+    "means": "a real limit on stock or time that prompts action; keep it true, fake urgency erodes trust",
+    "when": [
+      "only few left",
+      "limited time offer*",
+      "countdown timer offer*",
+      "countdown timer sale*",
+      "feel urgent",
+      "offer ends"
+    ],
+    "examples": [
+      "say there are only a few spots left in the cohort",
+      "add a countdown timer to the offer banner",
+      "make the offer feel urgent"
+    ],
+    "non_examples": [
+      "there are a few items left in the cart"
+    ]
+  },
+  {
+    "term": "FOMO (fear of missing out)",
+    "means": "pressure to act now because others are benefiting and the chance will pass; use honestly",
+    "when": [
+      "fomo",
+      "afraid* missing out",
+      "fear* missing out"
+    ],
+    "examples": [
+      "make people afraid of missing out on the early price",
+      "play on the fear of missing out in the last email"
+    ],
+    "non_examples": [
+      "I missed out on the meeting notes"
+    ]
+  },
+  {
+    "term": "retargeting",
+    "means": "showing ads to people who already visited the site or app and did not convert",
+    "when": [
+      "ads people visited",
+      "ads people left",
+      "ads follow* visitors",
+      "follow* around ads",
+      "ads visitors left"
+    ],
+    "examples": [
+      "show ads to people who already visited the pricing page",
+      "run ads that follow visitors who left without buying"
+    ],
+    "non_examples": [
+      "show ads to people in Canada only"
+    ]
+  },
+  {
+    "term": "attribution",
+    "means": "assigning credit for a sale or signup to the ad, channel or touchpoint that drove it",
+    "when": [
+      "which ad brought*",
+      "which ads brought*",
+      "which channel* credit*",
+      "where customers came from",
+      "where customers come from",
+      "which campaign drove*",
+      "which campaign brought*"
+    ],
+    "examples": [
+      "work out which ad brought in each sale",
+      "figure out where customers came from before they bought"
+    ],
+    "non_examples": [
+      "which ad format is cheapest to produce"
+    ]
+  },
+  {
+    "term": "CAC and LTV",
+    "means": "cost to acquire a customer versus the revenue that customer brings over their lifetime",
+    "when": [
+      "cost* get* customer*",
+      "cost acquire* customer*",
+      "customer* worth over time",
+      "lifetime value"
+    ],
+    "examples": [
+      "calculate how much it costs us to get a customer compared with what they are worth over time",
+      "work out the cost to acquire a customer versus their lifetime value"
+    ],
+    "non_examples": [
+      "how much does it cost to get a license for the software"
+    ]
+  },
+  {
+    "term": "funnel stage (TOFU / MOFU / BOFU)",
+    "means": "top, middle or bottom of the funnel: unaware, comparing options, or ready to buy",
+    "when": [
+      "tofu",
+      "mofu",
+      "bofu",
+      "top of funnel",
+      "never heard of us",
+      "people comparing us",
+      "people ready to buy",
+      "almost ready to buy"
+    ],
+    "examples": [
+      "write for people who have never heard of us",
+      "this email is for people who are almost ready to buy",
+      "content for people comparing us with two other tools"
+    ],
+    "non_examples": [
+      "I have never heard of this library"
+    ]
+  },
+  {
+    "term": "subject line and open rate",
+    "means": "the inbox line that decides whether an email is opened, and the share who open it",
+    "when": [
+      "more people open* email*",
+      "get* email* opened",
+      "email* get opened",
+      "line* inbox*",
+      "open rate"
+    ],
+    "examples": [
+      "I want more people to open the email I am sending",
+      "write the line people see in their inbox before they open it"
+    ],
+    "non_examples": [
+      "open the email attachment in the viewer"
+    ]
+  },
+  {
+    "term": "preheader",
+    "means": "the preview text shown after the subject line in the inbox",
+    "when": [
+      "preview text inbox",
+      "preview text email*",
+      "text* after subject line*",
+      "snippet* next to subject*",
+      "preheader"
+    ],
+    "examples": [
+      "write the little preview text that shows next to the subject in the inbox",
+      "add preview text for the newsletter email"
+    ],
+    "non_examples": [
+      "add preview text under each video thumbnail"
+    ]
+  },
+  {
+    "term": "cold outreach",
+    "means": "a first message to someone who does not know you, so it needs a reason to reply",
+    "when": [
+      "email* strangers",
+      "message* strangers",
+      "first message* prospect*",
+      "email* never met",
+      "cold~email",
+      "cold~emails",
+      "cold~outreach"
+    ],
+    "examples": [
+      "draft a first message to a prospect who has never heard of us",
+      "email people I have never met asking for a quick call"
+    ],
+    "non_examples": [
+      "send a follow up to the lead who replied yesterday"
+    ]
+  },
+  {
+    "term": "brand voice",
+    "means": "the consistent personality of a brand's writing, kept the same across channels",
+    "when": [
+      "sound* like our brand",
+      "sound* like us",
+      "brand* personality",
+      "our brand* sound*"
+    ],
+    "examples": [
+      "make the copy sound like us, friendly but not silly",
+      "keep our brand's personality the same across the site"
+    ],
+    "non_examples": [
+      "make the logo look like our competitor's"
+    ]
+  },
+  {
+    "term": "benefit vs feature",
+    "means": "a feature is what it has; a benefit is what it does for the customer; lead with benefits",
+    "when": [
+      "benefit* feature*",
+      "what it does for them",
+      "what it does for the customer*",
+      "not just* features"
+    ],
+    "examples": [
+      "talk about what it does for them rather than listing what it has",
+      "benefits not features in the product blurb"
+    ],
+    "non_examples": [
+      "list the features in the changelog"
+    ]
+  },
+  {
+    "term": "problem-agitate-solve (PAS)",
+    "means": "name the problem, make its cost felt, then present the solution",
+    "when": [
+      "problem feel* bigger",
+      "problem feel* worse",
+      "twist* knife",
+      "start* with the pain",
+      "start* with their pain",
+      "problem agitate*"
+    ],
+    "examples": [
+      "open by making the problem feel bigger and then show our fix",
+      "start with their pain, then offer the fix"
+    ],
+    "non_examples": [
+      "start with the login screen"
+    ]
+  },
+  {
+    "term": "AIDA",
+    "means": "copy flow: capture Attention, build Interest, create Desire, ask for Action",
+    "when": [
+      "attention interest desire",
+      "attention then interest",
+      "aida formula",
+      "aida framework",
+      "aida structure"
+    ],
+    "examples": [
+      "structure it as grab attention, build interest, create desire, then ask for the action",
+      "go attention, interest, desire, action on the landing page"
+    ],
+    "non_examples": [
+      "pay attention to what the user is interested in"
+    ]
+  },
+  {
+    "term": "before-after-bridge (BAB)",
+    "means": "show life before, life after, then the product as the bridge between them",
+    "when": [
+      "life before after",
+      "before and after life*",
+      "where they are now where they want to be"
+    ],
+    "examples": [
+      "show their life before and after using it, then how we get them there",
+      "paint where they are now and where they want to be"
+    ],
+    "non_examples": [
+      "show the image before and after compression"
+    ]
+  },
+  {
+    "term": "pricing anchor",
+    "means": "a higher reference price shown first so the real price feels smaller",
+    "when": [
+      "price* look* cheap*",
+      "crossed out price*",
+      "strike* through price*",
+      "higher price* next to",
+      "expensive* plan* first",
+      "anchor* price*"
+    ],
+    "examples": [
+      "show the big plan first so the other prices look cheap by comparison",
+      "put a crossed out price next to the real one"
+    ],
+    "non_examples": [
+      "strike through the completed todo items"
+    ]
+  },
+  {
+    "term": "churn win-back",
+    "means": "outreach that brings lapsed or cancelled customers back",
+    "when": [
+      "bring back cancel*",
+      "customers cancel* come back",
+      "customers cancel* return*",
+      "win~back",
+      "lapsed customer*"
+    ],
+    "examples": [
+      "write an email to bring back people who cancelled last month",
+      "win back customers who stopped paying"
+    ],
+    "non_examples": [
+      "cancel the subscription when the user clicks the button"
+    ]
+  },
+  {
+    "term": "bounce rate",
+    "means": "the share of visitors who leave after viewing a single page",
+    "when": [
+      "leave after one page",
+      "visitors leave immediately",
+      "leave straight away",
+      "leave without clicking"
+    ],
+    "examples": [
+      "too many people leave after one page, what should change",
+      "visitors leave straight away on mobile"
+    ],
+    "non_examples": [
+      "let users leave a comment after one day"
+    ]
+  }
+]

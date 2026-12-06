@@ -1,1 +1,1294 @@
-[]
+[
+  {
+    "term": "proofread",
+    "means": "a last pass that fixes only typos, spelling and punctuation slips, with no rewording",
+    "when": [
+      "typos only",
+      "only typos",
+      "just* typos",
+      "just fix* typos",
+      "just* spelling*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "just fix the typos in this and leave everything else",
+      "only typos please, don't touch my wording"
+    ],
+    "non_examples": [
+      "explain why typos happen in handwriting"
+    ]
+  },
+  {
+    "term": "copyedit",
+    "means": "a pass for grammar, punctuation, spelling and consistency that keeps the author's wording",
+    "when": [
+      "fix grammar* punctuation*",
+      "grammar punctuation",
+      "consistent spelling*",
+      "grammar spelling",
+      "grammar* but not chang* meaning*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "fix the grammar and punctuation but keep my wording",
+      "clean up the grammar and spelling without changing what it says"
+    ],
+    "non_examples": [
+      "teach me the rules of punctuation in French"
+    ]
+  },
+  {
+    "term": "line edit",
+    "means": "a sentence-by-sentence pass for flow, clarity and word choice that keeps the ideas",
+    "when": [
+      "sentences flow* better",
+      "polish* wording",
+      "smooth* out* sentences",
+      "improve* flow* wording",
+      "reword* sentence* clearer"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make the sentences flow better but keep my ideas",
+      "polish the wording of this paragraph"
+    ],
+    "non_examples": [
+      "the sentences table has a flow column"
+    ]
+  },
+  {
+    "term": "developmental edit",
+    "means": "big-picture feedback on structure, argument and what is missing, before any line work",
+    "when": [
+      "big picture feedback",
+      "restructur* draft*",
+      "reorganiz* my draft*",
+      "does my argument hold",
+      "restructur* essay*",
+      "whole draft structure"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "give me big picture feedback on this draft before I polish it",
+      "does my argument hold up, and is anything missing from the draft"
+    ],
+    "non_examples": [
+      "reorganize the shelf of drafts in the studio"
+    ]
+  },
+  {
+    "term": "lede",
+    "means": "the opening sentence or paragraph of a news or feature piece, built to pull the reader in",
+    "when": [
+      "lede",
+      "first paragraph* pull* reader*",
+      "opening paragraph* story*",
+      "opening paragraph* article*",
+      "first paragraph* readers in"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "rewrite the first paragraph so it pulls readers into the story",
+      "the opening paragraph of the article is flat, fix it"
+    ],
+    "non_examples": [
+      "the first paragraph of the contract lists the parties"
+    ]
+  },
+  {
+    "term": "nut graf",
+    "means": "the paragraph that says what the story is about and why it matters now",
+    "when": [
+      "nut~graf",
+      "nut~graph",
+      "paragraph why story matters",
+      "paragraph why article matters",
+      "paragraph what piece about why now"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "add a paragraph that says why the story matters now",
+      "I need the paragraph that explains what the piece is about and why now"
+    ],
+    "non_examples": [
+      "write a paragraph about almonds and their uses"
+    ]
+  },
+  {
+    "term": "thesis statement",
+    "means": "one sentence stating the central claim the whole piece argues for",
+    "when": [
+      "what my essay* argues",
+      "what my paper argues",
+      "one sentence main argument*",
+      "main point* essay* sentence*",
+      "sentence says what essay argues"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "boil down what my essay argues into one sentence",
+      "give me one sentence for the main argument of my paper"
+    ],
+    "non_examples": [
+      "what my father argues about at dinner"
+    ]
+  },
+  {
+    "term": "topic sentence",
+    "means": "a paragraph's first sentence, stating the one point the paragraph will develop",
+    "when": [
+      "first sentence each paragraph*",
+      "sentence* start* each paragraph*",
+      "each paragraph* start* point*",
+      "each paragraph* open* with"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make the first sentence of each paragraph say what the paragraph is about",
+      "each paragraph should start with its main point"
+    ],
+    "non_examples": [
+      "indent the first sentence of the introduction"
+    ]
+  },
+  {
+    "term": "transition",
+    "means": "connective wording that links one paragraph or section to the next so the piece flows",
+    "when": [
+      "link* paragraph*",
+      "jump* between paragraph*",
+      "connect* paragraph*",
+      "between paragraph* abrupt*",
+      "paragraphs disconnected",
+      "between sections abrupt*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "link the paragraphs together so it reads smoothly",
+      "the jump between paragraphs feels abrupt, smooth it out"
+    ],
+    "non_examples": [
+      "number the paragraphs in the appendix"
+    ]
+  },
+  {
+    "term": "show, don't tell",
+    "means": "convey feeling or fact through concrete detail and action instead of stating it outright",
+    "when": [
+      "show don t tell",
+      "show not tell",
+      "show* instead of tell*",
+      "instead of saying show",
+      "describe* instead of stat*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "instead of saying she was nervous, show it through what she does",
+      "use show don't tell in this scene"
+    ],
+    "non_examples": [
+      "show the total instead of the average on the report"
+    ]
+  },
+  {
+    "term": "active voice",
+    "means": "a sentence where the subject does the action, instead of the subject receiving it (passive voice)",
+    "when": [
+      "too passive",
+      "sound* passive",
+      "passive voice",
+      "sentences passive",
+      "make it active"
+    ],
+    "unless": [
+      "aggressive",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "this reads too passive, make it more direct",
+      "change the passive voice sentences so someone is doing the action"
+    ],
+    "non_examples": [
+      "the tone is too passive aggressive"
+    ]
+  },
+  {
+    "term": "parallel structure",
+    "means": "list items or clauses built in the same grammatical form so they read evenly",
+    "when": [
+      "bullet* same grammatical",
+      "bullets start* same",
+      "list item* same form*",
+      "list item* start* same kind",
+      "items* same pattern*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make the bullets all start the same kind of word",
+      "the list items need the same grammatical form"
+    ],
+    "non_examples": [
+      "put the bullets in a numbered list"
+    ]
+  },
+  {
+    "term": "concision (cut filler)",
+    "means": "say the same thing in fewer words by cutting filler, repetition and padding",
+    "when": [
+      "cut* fluff",
+      "too wordy",
+      "cut* filler",
+      "trim* waffle",
+      "wordiness"
+    ],
+    "unless": [
+      "file",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "cut the fluff from this paragraph",
+      "it is too wordy, trim it down but keep the point"
+    ],
+    "non_examples": [
+      "the file has too many lines of fluff text in the placeholder"
+    ]
+  },
+  {
+    "term": "hedging",
+    "means": "qualifiers like maybe, perhaps, might that weaken a claim; keep only the honest ones",
+    "when": [
+      "too many maybe*",
+      "sound* unsure",
+      "wishy washy",
+      "too tentative",
+      "sound* uncertain"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "this sounds unsure, take out the maybes and perhaps",
+      "too many maybes, make the claims stronger"
+    ],
+    "non_examples": [
+      "the survey says people are unsure about prices"
+    ]
+  },
+  {
+    "term": "voice vs tone",
+    "means": "voice is the writer's constant personality; tone is the mood adjusted to the moment",
+    "when": [
+      "keep my voice",
+      "sound* like me",
+      "keep* my personality*"
+    ],
+    "unless": [
+      "audio",
+      "recording",
+      "speech",
+      "assistant",
+      "transcri*",
+      "microphone",
+      "dictat*"
+    ],
+    "examples": [
+      "keep my voice but make it more serious for this one",
+      "make it sound like me, not like a press release"
+    ],
+    "non_examples": [
+      "keep my voice recording under a minute"
+    ]
+  },
+  {
+    "term": "natural, human tone",
+    "means": "wording with plain rhythm and contractions that reads as a person wrote it, not a template",
+    "when": [
+      "less like robot*",
+      "sound* more human",
+      "sound* robotic",
+      "sounds* stiff"
+    ],
+    "unless": [
+      "tts",
+      "speech",
+      "audio",
+      "synthes*",
+      "voice",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make it sound less like a robot",
+      "this reads robotic, make it sound more human"
+    ],
+    "non_examples": [
+      "make the text to speech voice sound more human"
+    ]
+  },
+  {
+    "term": "point of view",
+    "means": "who is telling it: first person (I), second person (you) or third person (he, she, they)",
+    "when": [
+      "first~person scene*",
+      "first~person story*",
+      "first~person narrat*",
+      "third~person scene*",
+      "third~person story*",
+      "third~person narrat*",
+      "from her perspective",
+      "from his perspective",
+      "told from her side",
+      "told from his side"
+    ],
+    "unless": [
+      "camera",
+      "game",
+      "shooter",
+      "view",
+      "player*",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "rewrite this scene in first person",
+      "tell it from her perspective instead of his"
+    ],
+    "non_examples": [
+      "the third person on the list is Dana"
+    ]
+  },
+  {
+    "term": "tense consistency",
+    "means": "keeping all narration in one tense, past or present, unless a shift is deliberate",
+    "when": [
+      "tense* past present",
+      "tense* consistent*",
+      "tense* switch*",
+      "mix* tense*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "it keeps jumping between past and present tense, fix it",
+      "make the tenses consistent across the whole chapter"
+    ],
+    "non_examples": [
+      "tense muscles after a workout"
+    ]
+  },
+  {
+    "term": "inverted pyramid",
+    "means": "news structure that puts the most important facts first and details after in descending order",
+    "when": [
+      "important first details later",
+      "most important first news*",
+      "key facts first news*",
+      "important facts first article*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "write it news style with the most important facts first and the details later",
+      "put the key facts first in this news article"
+    ],
+    "non_examples": [
+      "list the pyramid in order of height"
+    ]
+  },
+  {
+    "term": "TL;DR / executive summary",
+    "means": "a short summary placed first so a busy reader gets the gist in seconds",
+    "when": [
+      "tl~dr",
+      "tldr",
+      "executive summary",
+      "summary at the top",
+      "short summary top"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "add a tldr at the top for people who will not read all of it",
+      "put a short summary at the top of the report"
+    ],
+    "non_examples": [
+      "summarize the meeting in the footer"
+    ]
+  },
+  {
+    "term": "BLUF (bottom line up front)",
+    "means": "lead with the conclusion or ask, then give the supporting detail",
+    "when": [
+      "bluf",
+      "conclusion first",
+      "bottom~line first",
+      "bottom~line up front",
+      "lead* with the answer",
+      "lead* with the ask"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "lead with the answer, then give the reasons",
+      "put the conclusion first and the details after"
+    ],
+    "non_examples": [
+      "the bottom line of the table has the totals"
+    ]
+  },
+  {
+    "term": "hook (opening)",
+    "means": "an opening line that makes the reader want to keep going",
+    "when": [
+      "grab* reader*",
+      "first line* keep* reading",
+      "pull* reader* in",
+      "opening* grab*"
+    ],
+    "unless": [
+      "device",
+      "card",
+      "scanner",
+      "hardware",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "start with a line that grabs the reader right away",
+      "the first line should make people keep reading"
+    ],
+    "non_examples": [
+      "the reader device grabs the card on insertion"
+    ]
+  },
+  {
+    "term": "kicker (closing line)",
+    "means": "a final line or paragraph that lands the point and stays with the reader",
+    "when": [
+      "strong last line",
+      "strong ending",
+      "ending that sticks",
+      "last line* land*",
+      "last sentence* stick*",
+      "ending* land*"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "give it a strong last line",
+      "I want an ending that sticks with people"
+    ],
+    "non_examples": [
+      "the ending credits should scroll slowly"
+    ]
+  },
+  {
+    "term": "narrative arc",
+    "means": "the shape of a story: setup, rising tension, climax, resolution",
+    "when": [
+      "build* climax",
+      "beginning middle end",
+      "story shape",
+      "build* tension* resolution*",
+      "rising action"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "give the story a beginning, middle and end that builds to a climax",
+      "the story has no shape, it needs rising action"
+    ],
+    "non_examples": [
+      "the bridge has a long arc over the river"
+    ]
+  },
+  {
+    "term": "pacing",
+    "means": "how fast the story moves: when scenes speed up, slow down or linger",
+    "when": [
+      "scene* drag*",
+      "story* drag*",
+      "middle* drag*",
+      "rushed ending",
+      "too slow* story*",
+      "chapter* too slow*",
+      "speed up the story"
+    ],
+    "unless": [
+      "list",
+      "handle",
+      "ui",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "the middle of the story drags, speed it up",
+      "the ending feels rushed compared with the rest"
+    ],
+    "non_examples": [
+      "the chapter list drag handle is too slow"
+    ]
+  },
+  {
+    "term": "dialogue tags",
+    "means": "the he said, she said attributions that show who speaks in dialogue",
+    "when": [
+      "dialogue* said",
+      "conversation* he said she said",
+      "dialogue* attribution*",
+      "dialogue* who is speaking"
+    ],
+    "unless": [
+      "box",
+      "modal",
+      "button",
+      "ui",
+      "popup*",
+      "window",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "I overuse said in the dialogue, vary it",
+      "make clear who is speaking in the dialogue without he said she said everywhere"
+    ],
+    "non_examples": [
+      "the dialogue said window should close on escape"
+    ]
+  },
+  {
+    "term": "readability (reading level)",
+    "means": "how easily the intended reader can read the text, often measured as a grade level",
+    "when": [
+      "reading level",
+      "readability",
+      "flesch",
+      "reading ease",
+      "reading grade"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "check the reading level of this page",
+      "improve the readability so more people can follow it"
+    ],
+    "non_examples": [
+      "what grade level is this student in"
+    ]
+  },
+  {
+    "term": "plain language",
+    "means": "clear everyday wording with no jargon, short sentences and the point up front",
+    "when": [
+      "no jargon",
+      "without jargon",
+      "simple words",
+      "plain english",
+      "plain language",
+      "avoid~jargon",
+      "legalese"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "rewrite this in plain language, no jargon",
+      "use simple words, nothing a normal person would need to look up"
+    ],
+    "non_examples": [
+      "the jargon file lists the hacker slang"
+    ]
+  },
+  {
+    "term": "style guide",
+    "means": "a set of writing rules such as AP, Chicago or a company's own, applied consistently",
+    "when": [
+      "ap style",
+      "chicago manual",
+      "apa style",
+      "follow* style guide",
+      "writing rules"
+    ],
+    "unless": [
+      "css",
+      "react",
+      "tailwind",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "follow AP style for numbers and titles",
+      "apply our writing rules to this draft"
+    ],
+    "non_examples": [
+      "apply the dark style to the sidebar"
+    ]
+  },
+  {
+    "term": "house style",
+    "means": "one organization's standing choices on spelling, capitalization, numbers and punctuation",
+    "when": [
+      "capitaliz* consistent*",
+      "consistent* capitaliz*",
+      "how we write* numbers",
+      "british american spelling",
+      "spelling* consistent*"
+    ],
+    "unless": [
+      "string",
+      "column",
+      "field",
+      "username",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make the capitalization consistent across the document",
+      "keep our usual spelling and how we write numbers"
+    ],
+    "non_examples": [
+      "capitalize the first letter of the string"
+    ]
+  },
+  {
+    "term": "Oxford comma",
+    "means": "the comma before the final and in a list of three or more",
+    "when": [
+      "comma before and",
+      "comma before the and",
+      "last comma* in* list*",
+      "serial comma",
+      "oxford~comma"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "put the comma before the and in lists",
+      "stop leaving out the last comma in a list"
+    ],
+    "non_examples": [
+      "split the csv on every comma"
+    ]
+  },
+  {
+    "term": "em dash",
+    "means": "the long dash used for an aside or break in a sentence; overuse reads as a tic",
+    "when": [
+      "long dash",
+      "long dashes",
+      "too many dashes",
+      "dashes everywhere"
+    ],
+    "unless": [
+      "flag",
+      "cli",
+      "argument",
+      "command",
+      "shell",
+      "terminal",
+      "kebab",
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "there are too many long dashes in this, cut most of them",
+      "take out the dashes everywhere"
+    ],
+    "non_examples": [
+      "use a long dash in the command flag"
+    ]
+  },
+  {
+    "term": "outline",
+    "means": "a skeleton of headings and key points planned before the full text is written",
+    "when": [
+      "outline essay*",
+      "outline article*",
+      "outline blog*",
+      "outline* before writing",
+      "skeleton* article*",
+      "sections before writing"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "make an outline for my essay before we write it",
+      "list the sections before writing the article"
+    ],
+    "non_examples": [
+      "draw an outline around the button"
+    ]
+  },
+  {
+    "term": "through-line",
+    "means": "the single idea that connects every part of a piece",
+    "when": [
+      "through~line",
+      "throughline",
+      "thread running through",
+      "one idea runs through",
+      "one idea tie* everything together"
+    ],
+    "unless": [
+      "code",
+      "function",
+      "api",
+      "sql",
+      "regex",
+      "json",
+      "variable",
+      "class",
+      "method",
+      "script",
+      "commit",
+      "repo",
+      "bug",
+      "endpoint",
+      "database",
+      "compile*",
+      "component"
+    ],
+    "examples": [
+      "find the through-line that ties the whole speech together",
+      "the piece needs one idea that runs through every section"
+    ],
+    "non_examples": [
+      "thread the needle through the fabric"
+    ]
+  }
+]
