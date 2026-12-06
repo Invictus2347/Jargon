@@ -1,1 +1,646 @@
-[]
+[
+  {
+    "term": "enter/exit transition",
+    "means": "animate an element as it mounts and as it is removed, so it does not just pop in or vanish",
+    "when": [
+      "fade* in appear*",
+      "animate* in~and~out",
+      "animate* appear* disappear*",
+      "fade~in fade~out",
+      "animate* when~it~appears",
+      "smooth* appear* disappear*"
+    ],
+    "examples": [
+      "make the banner fade in when it appears and animate out when dismissed",
+      "animate it appearing and disappearing instead of popping"
+    ],
+    "non_examples": [
+      "fade the song out at the end of the track"
+    ]
+  },
+  {
+    "term": "spring",
+    "means": "physics-based motion with stiffness, damping and mass, which settles naturally and can bounce",
+    "when": [
+      "bouncy",
+      "springy",
+      "bounc* settle*",
+      "slight~bounce",
+      "little~bounce",
+      "natural~bounce"
+    ],
+    "examples": [
+      "make the settings panel slide in with a little bounce at the end",
+      "the drawer should feel springy and settle naturally"
+    ],
+    "non_examples": [
+      "the bounce rate on the landing page is high"
+    ]
+  },
+  {
+    "term": "easing",
+    "means": "the speed curve of an animation over time, such as ease-in, ease-out or linear",
+    "when": [
+      "ease~in",
+      "easing",
+      "speed~curve",
+      "start* fast slow* down",
+      "linear~motion"
+    ],
+    "examples": [
+      "it should start fast and slow down at the end",
+      "change the easing so it is not so robotic"
+    ],
+    "non_examples": [
+      "ease the transition for new staff into the team"
+    ]
+  },
+  {
+    "term": "ease-out for enters",
+    "means": "decelerating curve for things arriving on screen: fast start, gentle stop",
+    "when": [
+      "ease~out",
+      "slow* arriv*",
+      "decelerat*",
+      "settle* into~place",
+      "glide* into~place"
+    ],
+    "examples": [
+      "use ease out for things coming onto the screen",
+      "the card should slow down as it arrives and settle into place"
+    ],
+    "non_examples": [
+      "slow cook the beef until tender"
+    ]
+  },
+  {
+    "term": "stagger",
+    "means": "offset each item's start so a group animates one after another with a small delay",
+    "when": [
+      "stagger*",
+      "one~after~another animat*",
+      "one~after~another fade*",
+      "one~after~another appear*",
+      "one~after~another slide*",
+      "one~by~one appear*",
+      "one~by~one fade*",
+      "delay* each item*"
+    ],
+    "examples": [
+      "the list items should fade in one after another",
+      "stagger the cards so they do not all arrive at once"
+    ],
+    "non_examples": [
+      "do these tasks one after another"
+    ]
+  },
+  {
+    "term": "layout animation",
+    "means": "animate size and position changes smoothly when elements are added, removed or reordered",
+    "when": [
+      "rest slide* smooth*",
+      "smooth* reorder*",
+      "animat* reorder*",
+      "animat* rearrang*",
+      "animat* layout*",
+      "glide* new~spot",
+      "glide* new~position"
+    ],
+    "examples": [
+      "when I delete a row the rest should slide up smoothly instead of jumping",
+      "animate the cards reordering when the sort changes"
+    ],
+    "non_examples": [
+      "reorder the chapters of the report"
+    ]
+  },
+  {
+    "term": "shared-element transition",
+    "means": "one element appears to travel and morph between two views or states",
+    "when": [
+      "thumbnail* grow*",
+      "thumbnail* expand*",
+      "image* expand* detail*",
+      "card* expand* detail*",
+      "morph* into",
+      "grow* into~the~full"
+    ],
+    "examples": [
+      "tap the thumbnail and it grows into the full photo view",
+      "the card should expand into the detail page rather than cutting to it"
+    ],
+    "non_examples": [
+      "resize the thumbnail to 200 pixels"
+    ]
+  },
+  {
+    "term": "interruptible animation",
+    "means": "an animation that can be reversed or redirected midway without waiting to finish",
+    "when": [
+      "mid~animation",
+      "interrupt* animat*",
+      "animat* interrupt*",
+      "tap* again animat*",
+      "click* again animat*",
+      "cancel* animat*",
+      "animat* cancel*"
+    ],
+    "examples": [
+      "if they tap again while it is still animating it should reverse from where it is",
+      "the animation should not lock up if you interrupt it halfway"
+    ],
+    "non_examples": [
+      "cancel my gym membership"
+    ]
+  },
+  {
+    "term": "scale from transform-origin",
+    "means": "grow or shrink an element from its anchor point, such as the control that opened it",
+    "when": [
+      "grow* out~of~the~button",
+      "grow* from~the~button",
+      "grow* from~where",
+      "pop* out~from~where",
+      "transform~origin",
+      "scale* from~the~corner",
+      "come* out~of~the~button"
+    ],
+    "examples": [
+      "the menu should grow out of the button that opened it",
+      "the popover should scale up from the corner that is attached to the trigger"
+    ],
+    "non_examples": [
+      "scale the recipe up for twelve guests"
+    ]
+  },
+  {
+    "term": "overshoot",
+    "means": "motion that passes its target slightly and then settles back",
+    "when": [
+      "overshoot*",
+      "go* past settle* back",
+      "go* past come* back",
+      "slightly~past~and~back"
+    ],
+    "examples": [
+      "it should go slightly past its final position and then settle back",
+      "let the button overshoot a bit then ease back"
+    ],
+    "non_examples": [
+      "we went past the budget and came back to approve it"
+    ]
+  },
+  {
+    "term": "anticipation",
+    "means": "a small opposite movement before the main action, which signals what is about to happen",
+    "when": [
+      "pull* back~slightly before*",
+      "pull* back~a~bit before*",
+      "pull* back~a~little before*",
+      "wind~up before*",
+      "dip* before jump*",
+      "back~up~slightly before",
+      "anticipation animat*"
+    ],
+    "examples": [
+      "the button should pull back slightly before it launches forward",
+      "add a little wind up before the card flies off"
+    ],
+    "non_examples": [
+      "pull the report back before the deadline"
+    ]
+  },
+  {
+    "term": "follow-through",
+    "means": "parts of a moving thing keep going or lag after the main body stops",
+    "when": [
+      "follow~through",
+      "keep* after stop* mov*",
+      "keep* after stop* swing*",
+      "keep* after stop* wobbl*",
+      "keep* after stop* sway*",
+      "lag* behind wobbl*",
+      "secondary~motion"
+    ],
+    "unless": [
+      "plan",
+      "team",
+      "client*",
+      "project*"
+    ],
+    "examples": [
+      "the tail should keep swinging a bit after the body stops moving",
+      "the antenna should lag behind the head and wobble when it stops"
+    ],
+    "non_examples": [
+      "follow through on the plan with the team"
+    ]
+  },
+  {
+    "term": "squash and stretch",
+    "means": "deform an object to show weight and speed: flatten on impact, elongate in fast motion",
+    "when": [
+      "squash~and~stretch",
+      "squish* land*",
+      "stretch* fall*",
+      "squish* stretch*"
+    ],
+    "examples": [
+      "the ball should squish a bit when it lands and stretch as it falls",
+      "give the logo some squash and stretch"
+    ],
+    "non_examples": [
+      "stretch before squash practice"
+    ]
+  },
+  {
+    "term": "micro-interaction",
+    "means": "a small, single-purpose animated response to one user action, like a like button popping",
+    "when": [
+      "micro~interaction",
+      "micro~interactions",
+      "little animation* click*",
+      "little animation* toggl*",
+      "little animation* tap*",
+      "tiny animation* click*",
+      "tiny animation* toggl*",
+      "tiny animation* tap*",
+      "small animation* toggl*",
+      "small animation* tap*"
+    ],
+    "examples": [
+      "add a tiny animation when you toggle the switch",
+      "a little animation when they tap the heart"
+    ],
+    "non_examples": [
+      "write a small animation script for the intro"
+    ]
+  },
+  {
+    "term": "press feedback (tap state)",
+    "means": "a brief visual response, such as a slight scale-down, while a control is pressed",
+    "when": [
+      "shrink* when~you~press",
+      "shrink* when~pressed",
+      "shrink* on~tap",
+      "shrink* on~press",
+      "scale* down on~tap",
+      "scale* down on~press",
+      "scale* down when~pressed",
+      "squish* when~pressed",
+      "press~feedback",
+      "tap~state"
+    ],
+    "examples": [
+      "the button should shrink slightly when you press it",
+      "scale down a touch on tap so it feels pressed"
+    ],
+    "non_examples": [
+      "press the shrink button on the printer"
+    ]
+  },
+  {
+    "term": "hover lift",
+    "means": "an element rises, often with a larger shadow, when the pointer is over it",
+    "when": [
+      "lift* on~hover",
+      "rise* on~hover",
+      "raise* on~hover",
+      "float* on~hover",
+      "when~you~hover lift*",
+      "when~you~hover rise*",
+      "when~you~hover raise*",
+      "when~hovered lift*",
+      "when~hovered rise*"
+    ],
+    "examples": [
+      "when you hover a card it should lift up a bit with a bigger shadow",
+      "make the tile rise slightly on hover"
+    ],
+    "non_examples": [
+      "hover over the file and lift it into the folder"
+    ]
+  },
+  {
+    "term": "parallax",
+    "means": "layers move at different speeds, usually while scrolling, to suggest depth",
+    "when": [
+      "parallax",
+      "background* slower scroll*",
+      "background* move* slower",
+      "layer* move* different~speeds"
+    ],
+    "examples": [
+      "the background should scroll slower than the foreground",
+      "layers move at different speeds as you scroll for depth"
+    ],
+    "non_examples": [
+      "scroll the background color picker to the left"
+    ]
+  },
+  {
+    "term": "scroll-linked animation",
+    "means": "animation progress driven directly by scroll position, not triggered once",
+    "when": [
+      "shrink* as~you~scroll",
+      "fade* as~you~scroll",
+      "grow* as~you~scroll",
+      "fill* as~you~scroll",
+      "tied~to~the~scroll",
+      "tied~to~scrolling",
+      "scrub* scroll*"
+    ],
+    "examples": [
+      "the header shrinks gradually as you scroll down",
+      "a reading progress bar that fills as you scroll the article"
+    ],
+    "non_examples": [
+      "scroll down to the pricing section"
+    ]
+  },
+  {
+    "term": "scroll-triggered animation",
+    "means": "an animation that plays once when an element scrolls into view",
+    "when": [
+      "scroll* into~view animat*",
+      "scroll* into~view fade*",
+      "scroll* into~view slide*",
+      "come* into~view animat*",
+      "come* into~view fade*",
+      "come* into~view slide*",
+      "reveal* on~scroll",
+      "animat* on~scroll"
+    ],
+    "examples": [
+      "sections should fade in when they scroll into view",
+      "reveal the cards on scroll with a slide"
+    ],
+    "non_examples": [
+      "scroll into view the form with an error"
+    ]
+  },
+  {
+    "term": "reduced motion",
+    "means": "an accessibility preference to cut motion; replace big movement with fades or no animation",
+    "when": [
+      "motion~sick",
+      "motion~sickness",
+      "reduce* motion",
+      "reduced~motion",
+      "sensitive~to~motion",
+      "vestibular"
+    ],
+    "examples": [
+      "for people sensitive to motion turn the big animations into simple fades",
+      "honor the reduce motion setting"
+    ],
+    "non_examples": [
+      "motion sensor lights for the garage"
+    ]
+  },
+  {
+    "term": "duration tokens",
+    "means": "a small shared set of named animation durations used everywhere for consistent timing",
+    "when": [
+      "animation* same speed*",
+      "animation* same timing*",
+      "animation* same duration*",
+      "animation* consistent* timing*",
+      "duration~tokens",
+      "duration~scale",
+      "timing~scale"
+    ],
+    "examples": [
+      "all the animations should use the same few speeds so it feels consistent",
+      "keep animation timing consistent across the app"
+    ],
+    "non_examples": [
+      "same timing for both meetings"
+    ]
+  },
+  {
+    "term": "choreography",
+    "means": "plan how several animated elements move in relation to each other, in order and in concert",
+    "when": [
+      "choreograph*",
+      "orchestrat* animat*",
+      "coordinate* animat*",
+      "pieces move* together"
+    ],
+    "examples": [
+      "choreograph the intro so the logo then title then buttons come in",
+      "coordinate the animations so everything moves together as one piece"
+    ],
+    "non_examples": [
+      "coordinate the schedule with the caterer"
+    ]
+  },
+  {
+    "term": "crossfade",
+    "means": "fade one element out while another fades in over it, to swap content smoothly",
+    "when": [
+      "crossfade*",
+      "cross~fade",
+      "fade* out fade* in",
+      "fade* between",
+      "dissolv* between",
+      "swap* fade*"
+    ],
+    "examples": [
+      "when the image changes fade between the old one and new one",
+      "swap the icon with a quick fade rather than a hard cut"
+    ],
+    "non_examples": [
+      "fade out the music at the end"
+    ]
+  },
+  {
+    "term": "number count-up (tween)",
+    "means": "animate a number from its old value to the new one instead of switching instantly",
+    "when": [
+      "count* up number*",
+      "tick* up animat*",
+      "number* animat*",
+      "animat* number*",
+      "animat* counter*",
+      "counter* animat*"
+    ],
+    "examples": [
+      "the total should count up from zero to the final number",
+      "animate the score ticking up instead of just changing"
+    ],
+    "non_examples": [
+      "count the number of rows in the table"
+    ]
+  },
+  {
+    "term": "skeleton shimmer",
+    "means": "a moving highlight sweeping across grey placeholders to show something is loading",
+    "when": [
+      "shimmer*",
+      "gradient* sweep* placeholder*",
+      "light* sweep* placeholder*",
+      "pulsing grey*",
+      "pulsing gray*",
+      "pulsing placeholder*",
+      "placeholder* pulse*"
+    ],
+    "examples": [
+      "grey placeholder boxes with a shimmer sweeping across",
+      "pulsing grey bars while loading"
+    ],
+    "non_examples": [
+      "add a gradient to the hero background"
+    ]
+  },
+  {
+    "term": "determinate vs indeterminate progress",
+    "means": "a progress bar shows known completion; a spinner only says something is in progress",
+    "when": [
+      "progress* spinner*",
+      "how~far~along",
+      "percent* loading*",
+      "percent* upload*",
+      "percent* download*",
+      "determinate",
+      "indeterminate"
+    ],
+    "examples": [
+      "use a progress bar instead of a spinner when we know how much is left",
+      "show how far along the upload is"
+    ],
+    "non_examples": [
+      "report the progress of the project to the team"
+    ]
+  },
+  {
+    "term": "haptic feedback",
+    "means": "a tactile vibration from the device that confirms a tap, toggle or result",
+    "when": [
+      "haptic*",
+      "vibrat* tap*",
+      "vibrat* press*",
+      "vibrat* toggl*",
+      "vibrat* success*",
+      "little~buzz",
+      "tiny~buzz",
+      "taptic"
+    ],
+    "examples": [
+      "give a little buzz when they toggle it",
+      "make the phone vibrate slightly on success"
+    ],
+    "non_examples": [
+      "the fridge vibrates and makes noise"
+    ]
+  },
+  {
+    "term": "keyframes",
+    "means": "an animation defined by values at specific points in time, with the system filling between them",
+    "when": [
+      "keyframe*",
+      "animat* then~back~to",
+      "animat* up~then~down"
+    ],
+    "examples": [
+      "animate the icon scaling up then back to normal in a loop",
+      "set keyframes for each step"
+    ],
+    "non_examples": [
+      "go back to the first frame of the video"
+    ]
+  },
+  {
+    "term": "gesture-driven animation",
+    "means": "motion that tracks the finger or pointer directly during a drag, then settles on release",
+    "when": [
+      "follow* finger*",
+      "track* finger*",
+      "move* with~my~finger",
+      "gesture~driven",
+      "direct~manipulation",
+      "follow* cursor* smooth*"
+    ],
+    "examples": [
+      "the sheet should follow my finger as I drag it",
+      "the card tracks the finger exactly while dragging and snaps back on release"
+    ],
+    "non_examples": [
+      "follow up with the client by Friday"
+    ]
+  },
+  {
+    "term": "animation jank",
+    "means": "dropped frames that make motion stutter; keep animations to transform and opacity",
+    "when": [
+      "animat* janky",
+      "animat* jank*",
+      "animat* stutter*",
+      "animat* laggy",
+      "animat* choppy",
+      "jank*"
+    ],
+    "examples": [
+      "the animation is janky on older laptops",
+      "make the animation less choppy"
+    ],
+    "non_examples": [
+      "the chat feels laggy when the server is down"
+    ]
+  },
+  {
+    "term": "momentum (inertia)",
+    "means": "motion that keeps going after release and decays gradually, like a flicked list",
+    "when": [
+      "flick* keep* glid*",
+      "inertia",
+      "keeps~gliding",
+      "keeps~sliding",
+      "momentum scroll*"
+    ],
+    "examples": [
+      "when I flick the list it should keep gliding and slow down gradually",
+      "add inertia to the drag"
+    ],
+    "non_examples": [
+      "the team has momentum after the launch"
+    ]
+  },
+  {
+    "term": "page transition",
+    "means": "animate the change between pages or screens instead of cutting hard",
+    "when": [
+      "page~transition",
+      "page~transitions",
+      "transition* between~pages",
+      "animat* between~screens",
+      "animat* between~pages",
+      "transition* between~screens"
+    ],
+    "examples": [
+      "add a smooth transition when navigating between pages",
+      "animate between screens instead of cutting"
+    ],
+    "non_examples": [
+      "write a transition sentence between the two paragraphs"
+    ]
+  },
+  {
+    "term": "ripple effect",
+    "means": "a circle that spreads from the touch point on a press, as in Material buttons",
+    "when": [
+      "ripple* tap*",
+      "ripple* click*",
+      "circle* spread* tap*",
+      "circle* spread* click*",
+      "ripple~effect button*"
+    ],
+    "examples": [
+      "add a ripple when you tap the button",
+      "a circle should spread out from where I clicked"
+    ],
+    "non_examples": [
+      "the ripple effect of the price change on the market"
+    ]
+  }
+]
