@@ -20,9 +20,11 @@
     "contracts:generate": "cargo run --locked -p jargon-desktop --example export-contracts",
     "contracts:check": "cargo run --locked -p jargon-desktop --example export-contracts -- --check",
     "contracts:test-drift": "node scripts/check-contract-drift.mjs",
+    "vocabulary:doc": "node scripts/vocabulary-doc.mjs",
+    "vocabulary:check": "node scripts/vocabulary-doc.mjs --check",
     "test": "node --test scripts/*.test.mjs",
     "test:py": "python3 -m unittest discover -s eval -p 'test_*.py' && python3 -m unittest discover -s eval/vision -p 'test_*.py' && python3 scripts/test_source_release.py && python3 scripts/test_release_candidate.py",
-    "check": "bun run format:check && bun run lint && bun run lint:py && bun run typecheck && bun run assets:check && bun run test && bun run test:py && cargo test --locked --workspace && cargo clippy --locked --workspace --all-targets -- -D warnings && bun run contracts:check && bun run contracts:test-drift && bun run build",
+    "check": "bun run format:check && bun run lint && bun run lint:py && bun run typecheck && bun run assets:check && bun run vocabulary:check && bun run test && bun run test:py && cargo test --locked --workspace && cargo clippy --locked --workspace --all-targets -- -D warnings && bun run contracts:check && bun run contracts:test-drift && bun run build",
     "bundle": "bun scripts/bundle-native.mjs"
   },
   "dependencies": {
