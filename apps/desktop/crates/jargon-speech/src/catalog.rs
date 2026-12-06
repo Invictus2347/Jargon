@@ -55,8 +55,8 @@ pub struct SpeechModelArtifact {
     pub supports_language_selection: bool,
     pub supports_language_detection: bool,
     pub qualification: &'static str,
-    /// 0-100 relative meters shown on the Models page. Copied from Handy's
-    /// catalog for the same artifacts so the two apps rank models alike.
+    /// 0-100 relative meters shown on the Models page. The values follow Handy's
+    /// MIT-licensed catalog for the same artifacts; see THIRD-PARTY-NOTICES.md.
     pub speed_score: u8,
     pub accuracy_score: u8,
     pub recommended: bool,
@@ -79,10 +79,10 @@ pub static CATALOG: [SpeechModelArtifact; 5] = [SpeechModelArtifact {
     engine:SpeechEngine::ParakeetOnnx, format:ArtifactFormat::TarGzip,
     native_capabilities:NativeCapabilities{language_selection:false,translation_to_english:false,initial_prompt:false},
     supports_initial_prompt:false,
-    version: "nvidia/parakeet-tdt-0.6b-v3 / Handy ONNX INT8 artifact 43d37191",
+    version: "nvidia/parakeet-tdt-0.6b-v3 / ONNX INT8 archive 43d37191",
     runtime: "transcribe-rs 0.3.8 / ONNX Runtime",
     quantization: "INT8",
-    download_url: "https://blob.handy.computer/parakeet-v3-int8.tar.gz",
+    download_url: "https://github.com/Invictus2347/Jargon/releases/download/models-v1/parakeet-v3-int8.tar.gz",
     sha256: "43d37191602727524a7d8c6da0eef11c4ba24320f5b4730f1a2497befc2efa77",
     download_bytes: 478_517_071,
     installed_bytes: 670_619_803,
@@ -111,7 +111,7 @@ pub static CATALOG: [SpeechModelArtifact; 5] = [SpeechModelArtifact {
     supports_initial_prompt:true,
     version:"OpenAI Whisper Small multilingual / GGML F16 1be3a9b2",
     runtime:"transcribe-rs 0.3.8 / whisper-rs 0.16.0 / whisper.cpp 1.8.3 / CPU",
-    quantization:"F16",download_url:"https://blob.handy.computer/ggml-small.bin",
+    quantization:"F16",download_url:"https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-small.bin",
     sha256:"1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
     download_bytes:487_601_967,installed_bytes:487_601_967,required_free_bytes:1_109_421_662,
     license:"MIT (OpenAI Whisper, whisper.cpp, transcribe-rs); Unlicense (whisper-rs)",
@@ -127,7 +127,7 @@ whisper_variant(WhisperVariant {
     name: "Whisper Medium",
     quantization: "Q4_1",
     version: "GGML Q4_1 79283fc1",
-    download_url: "https://blob.handy.computer/whisper-medium-q4_1.bin",
+    download_url: "https://github.com/Invictus2347/Jargon/releases/download/models-v1/whisper-medium-q4_1.bin",
     files: WHISPER_MEDIUM_FILES,
     speed_score: 60,
     accuracy_score: 75,
@@ -138,7 +138,7 @@ whisper_variant(WhisperVariant {
     name: "Whisper Large Turbo",
     quantization: "F16",
     version: "GGML F16 1fc70f77",
-    download_url: "https://blob.handy.computer/ggml-large-v3-turbo.bin",
+    download_url: "https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-large-v3-turbo.bin",
     files: WHISPER_TURBO_FILES,
     speed_score: 40,
     accuracy_score: 80,
@@ -149,7 +149,7 @@ whisper_variant(WhisperVariant {
     name: "Whisper Large",
     quantization: "Q5_0",
     version: "GGML Q5_0 d75795ec",
-    download_url: "https://blob.handy.computer/ggml-large-v3-q5_0.bin",
+    download_url: "https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-large-v3-q5_0.bin",
     files: WHISPER_LARGE_FILES,
     speed_score: 30,
     accuracy_score: 85,
@@ -197,7 +197,7 @@ const fn whisper_variant(v: WhisperVariant) -> SpeechModelArtifact {
         model_card_url:"https://huggingface.co/ggerganov/whisper.cpp",
         languages:WHISPER_LANGUAGES,
         sample_rate:16000,supports_streaming:false,supports_translation:false,supports_language_selection:false,supports_language_detection:true,
-        qualification:"Pinned artifact (hash and size match Handy's catalog); not tested locally. Language and translation controls remain unavailable.",
+        qualification:"Pinned artifact; not tested locally. Language and translation controls remain unavailable.",
         speed_score,accuracy_score,recommended:false,summary,
     }
 }
@@ -289,10 +289,10 @@ mod tests {
             assert!(ids.insert(model.id), "duplicate id {}", model.id);
             assert!(urls.insert(model.download_url), "duplicate url");
             assert!(
-                model
-                    .download_url
-                    .starts_with("https://blob.handy.computer/"),
-                "{} must download from the pinned mirror over https",
+                model.download_url.starts_with(
+                    "https://github.com/Invictus2347/Jargon/releases/download/models-v1/"
+                ),
+                "{} must download from this project's model release over https",
                 model.id
             );
             assert_eq!(model.sha256.len(), 64, "{}", model.id);

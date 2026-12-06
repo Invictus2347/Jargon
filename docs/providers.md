@@ -330,8 +330,9 @@ it is limited to 120 seconds. Copy and Insert never run a skill.
 Speech recognition is local and uses no provider. Models are listed in
 `crates/jargon-speech/src/catalog.rs`: Parakeet V3 INT8 (recommended), Whisper
 Small, Whisper Medium, Whisper Large Turbo and Whisper Large. They are
-downloaded from `https://blob.handy.computer`, the host the Handy project uses
-for the same artifacts, and redirects are followed only to that host. Each is
+downloaded from this repository's `models-v1` GitHub release
+(`https://github.com/Invictus2347/Jargon/releases/download/models-v1/`), and
+redirects are followed only to GitHub's release download hosts. Each is
 pinned by URL, size and SHA-256. Downloads resume the same way as rewrite
 models (`staging/<sha256>.part`, HTTP `Range`), the hash is checked over the
 complete file, and a failing file is deleted. A model the user downloads or

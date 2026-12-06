@@ -230,14 +230,19 @@ The app itself contacts only these hosts, each for the feature listed.
 
 | Host                                                 | When                                                                |
 | ---------------------------------------------------- | ------------------------------------------------------------------- |
-| `blob.handy.computer`                                | Downloading a speech model                                          |
 | `huggingface.co`, `cdn-lfs.huggingface.co`, `cdn-lfs.hf.co`, `cdn-lfs-us-1.hf.co`, `us.aws.cdn.hf.co`, `cas-bridge.xethub.hf.co` | Downloading an on-device rewrite model |
-| `github.com`, `release-assets.githubusercontent.com` | Downloading the pinned llama.cpp runtime for on-device rewriting    |
+| `github.com`, `release-assets.githubusercontent.com` | Downloading a speech model from this repository's `models-v1` release; downloading the pinned llama.cpp runtime for on-device rewriting |
 | `api.openai.com`                                     | OpenAI API key route; ChatGPT model list and requests               |
 | `auth.openai.com`                                    | Signing in with ChatGPT and refreshing that sign-in                 |
 | `api.anthropic.com`                                  | Anthropic API key route and its model list                          |
 | `openrouter.ai`                                      | Connecting OpenRouter, its model information, and requests          |
 | `127.0.0.1` / `localhost`                            | Ollama, LM Studio, and the ChatGPT and OpenRouter sign-in callbacks |
+
+Speech-model downloads start at this repository's release downloads on
+`github.com` and follow redirects only to the hosts named in `allowed` in
+`apps/desktop/crates/jargon-speech/src/install.rs`. The request carries no
+account, identifier or dictation content; GitHub sees the IP address and which
+file was asked for, as with any download.
 
 Rewrite-model downloads follow redirects only to the Hugging Face and GitHub
 download hosts named in `allowed` in

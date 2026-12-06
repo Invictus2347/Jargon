@@ -4,7 +4,7 @@ export function AboutPage() {
       <img src="/brand/app-icon.svg" alt="Jargon" width="88" height="88" />
       <h2>jargon</h2>
       <p>Make yourself clear.</p>
-      <span className="badge quiet">Version 0.1.0</span>
+      <span className="badge quiet">Version 0.1.1</span>
       <details className="about-credits">
         <summary>Acknowledgements</summary>
         <p className="about-note">

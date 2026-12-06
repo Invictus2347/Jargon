@@ -2246,7 +2246,7 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "jargon-bundled-rewrite"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "flate2",
  "fs2",
@@ -2265,7 +2265,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-capabilities"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "jargon-vault",
  "libc",
@@ -2280,7 +2280,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-capture"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cpal",
  "rtrb",
@@ -2288,7 +2288,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-compose"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "schemars 0.8.22",
  "serde",
@@ -2299,7 +2299,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-desktop"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "cc",
@@ -2344,7 +2344,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-direct-api"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "bytes",
@@ -2363,7 +2363,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-insertion"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cc",
  "schemars 0.8.22",
@@ -2376,11 +2376,11 @@ dependencies = [
 
 [[package]]
 name = "jargon-latency"
-version = "0.1.0"
+version = "0.1.1"
 
 [[package]]
 name = "jargon-local-endpoint"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "jargon-compose",
  "jargon-sync",
@@ -2395,7 +2395,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-mappings"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "caseless",
  "jargon-vault",
@@ -2410,7 +2410,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-openrouter"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "getrandom 0.3.4",
  "jargon-compose",
@@ -2426,7 +2426,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-semantic-eval"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "jargon-compose",
  "jargon-local-endpoint",
@@ -2440,7 +2440,7 @@ dependencies = [
 
 [[package]]
 name = "jargon-speech"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "flate2",
  "fs2",
@@ -2461,14 +2461,14 @@ dependencies = [
 
 [[package]]
 name = "jargon-sync"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tokio",
 ]
 
 [[package]]
 name = "jargon-vault"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "getrandom 0.3.4",
  "jargon-compose",

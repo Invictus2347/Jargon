@@ -169,7 +169,7 @@ writeFileSync(
       specVersion: "1.6",
       version: 1,
       metadata: {
-        component: { type: "application", name: "Jargon", version: "0.1.0" },
+        component: { type: "application", name: "Jargon", version: "0.1.1" },
         properties: [
           {
             name: "jargon:scope",

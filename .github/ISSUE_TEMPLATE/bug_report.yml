@@ -20,7 +20,7 @@ body:
     attributes:
       label: Jargon version and OS version
       description: The release you installed, or the commit you built (`git rev-parse --short HEAD`), and your macOS or iOS version.
-      placeholder: "0.1.0, macOS 15.5"
+      placeholder: "0.1.1, macOS 15.5"
     validations:
       required: true
   - type: input

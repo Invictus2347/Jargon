@@ -2,11 +2,13 @@
 
 Jargon downloads no speech weights with its source tree. Installation is an explicit user action. Inference uses local files only.
 
+The model files are downloaded from this repository's own GitHub release, <https://github.com/Invictus2347/Jargon/releases/tag/models-v1>, which repeats the notices below. They are unmodified copies of the files named here.
+
 ## NVIDIA Parakeet model
 
 Parakeet TDT 0.6B V3 is by NVIDIA, released under Creative Commons Attribution 4.0 International (CC-BY-4.0). Model card: <https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3>. License: <https://creativecommons.org/licenses/by/4.0/legalcode.en>. NVIDIA's model card declares `license: cc-by-4.0`.
 
-The catalog uses the ONNX INT8 conversion distributed by Handy at <https://blob.handy.computer/parakeet-v3-int8.tar.gz>. It is a converted/quantized derivative, not the original training checkpoint; neither NVIDIA nor Handy endorses Jargon. Exact archive SHA-256: `43d37191602727524a7d8c6da0eef11c4ba24320f5b4730f1a2497befc2efa77`. Exact model-file hashes are pinned in `src/catalog.rs`. AppleDouble resource metadata in the archive is discarded. Jargon does not alter the recognizer's returned text.
+The catalog uses the ONNX INT8 conversion by Ilya Stupakov, <https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx> (CC-BY-4.0), downloaded as <https://github.com/Invictus2347/Jargon/releases/download/models-v1/parakeet-v3-int8.tar.gz>. Each model file in the archive matches the SHA-256 that repository publishes; the archive itself is the packaging the Handy project (<https://github.com/cjpais/Handy>) distributes, mirrored byte for byte. It is a converted/quantized derivative, not the original training checkpoint; none of NVIDIA, the conversion's author or Handy endorses Jargon. Exact archive SHA-256: `43d37191602727524a7d8c6da0eef11c4ba24320f5b4730f1a2497befc2efa77`. Exact model-file hashes are pinned in `src/catalog.rs`. AppleDouble resource metadata in the archive is discarded. Jargon does not alter the recognizer's returned text.
 
 ## transcribe-rs
 
@@ -30,15 +32,15 @@ ort: <https://github.com/pykeio/ort>, MIT OR Apache-2.0. Copyright (c) 2023-2026
 
 The optional Whisper Small multilingual model is by OpenAI, under the MIT License, Copyright (c) 2022 OpenAI. Its original model/code license is <https://github.com/openai/whisper/blob/main/LICENSE>. OpenAI's README and license state that both code and model weights are MIT licensed.
 
-The catalog uses the GGML F16 conversion from <https://huggingface.co/ggerganov/whisper.cpp>, mirrored byte-for-byte at <https://blob.handy.computer/ggml-small.bin>. Upstream Hugging Face LFS metadata reports exactly 487,601,967 bytes and SHA-256 `1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b`; Jargon's actual downloaded file matches. This is a format conversion of OpenAI's model; neither OpenAI nor the conversion/mirror authors endorse Jargon.
+The catalog uses the GGML F16 conversion from <https://huggingface.co/ggerganov/whisper.cpp>, mirrored byte-for-byte at <https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-small.bin>. Upstream Hugging Face LFS metadata reports exactly 487,601,967 bytes and SHA-256 `1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b`; Jargon's actual downloaded file matches. This is a format conversion of OpenAI's model; neither OpenAI nor the conversion/mirror authors endorse Jargon.
 
 ## Whisper Medium, Large Turbo and Large
 
-These optional models are also OpenAI Whisper models, downloaded as GGML files from Handy's host. OpenAI's Whisper repository license (<https://github.com/openai/whisper/blob/main/LICENSE>) is MIT; the Hugging Face model cards state the licenses below.
+These optional models are also OpenAI Whisper models, downloaded as GGML files from the same release. OpenAI's Whisper repository license (<https://github.com/openai/whisper/blob/main/LICENSE>) is MIT; the Hugging Face model cards state the licenses below.
 
-- Whisper Large Turbo, <https://blob.handy.computer/ggml-large-v3-turbo.bin>. GGML file `ggml-large-v3-turbo.bin` from <https://huggingface.co/ggerganov/whisper.cpp> (MIT). Model card: <https://huggingface.co/openai/whisper-large-v3-turbo>, license: MIT.
-- Whisper Large (Q5_0), <https://blob.handy.computer/ggml-large-v3-q5_0.bin>. GGML file `ggml-large-v3-q5_0.bin` from <https://huggingface.co/ggerganov/whisper.cpp> (MIT). Model card: <https://huggingface.co/openai/whisper-large-v3>, license: Apache-2.0.
-- Whisper Medium (Q4_1), <https://blob.handy.computer/whisper-medium-q4_1.bin>. Model card: <https://huggingface.co/openai/whisper-medium>, license: Apache-2.0. The Q4_1 GGML conversion is not among the files published at <https://huggingface.co/ggerganov/whisper.cpp>; for the conversion's terms, see the upstream model card.
+- Whisper Large Turbo, <https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-large-v3-turbo.bin>. GGML file `ggml-large-v3-turbo.bin`, copied byte for byte from <https://huggingface.co/ggerganov/whisper.cpp> (MIT). Model card: <https://huggingface.co/openai/whisper-large-v3-turbo>, license: MIT.
+- Whisper Large (Q5_0), <https://github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-large-v3-q5_0.bin>. GGML file `ggml-large-v3-q5_0.bin`, copied byte for byte from <https://huggingface.co/ggerganov/whisper.cpp> (MIT). Model card: <https://huggingface.co/openai/whisper-large-v3>, license: Apache-2.0.
+- Whisper Medium (Q4_1), <https://github.com/Invictus2347/Jargon/releases/download/models-v1/whisper-medium-q4_1.bin>. Model card: <https://huggingface.co/openai/whisper-medium>, license: Apache-2.0. The Q4_1 GGML conversion is not among the files published at <https://huggingface.co/ggerganov/whisper.cpp>; this file is byte-identical to the one the Handy project distributes. For the conversion's terms, see the upstream model card.
 
 Exact sizes and SHA-256 hashes are pinned in `src/catalog.rs`. Neither OpenAI nor the conversion or mirror authors endorse Jargon.
 

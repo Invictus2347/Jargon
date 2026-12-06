@@ -26,7 +26,7 @@ The catalog pins Parakeet V3 (ONNX INT8) and Whisper Small, Medium, Large Turbo 
 - Load: 60 seconds, including file verification.
 - Recognition: `clamp(2 * audio_seconds + 5, 10, 60)` seconds, including resampling and IPC.
 - Worker pipe frames: 7,680,000 PCM bytes, 4,096 path bytes, 65,536 output bytes. Audio is never written to disk.
-- Download: 15-second connect timeout, 15-minute request limit, redirects only to the https hosts allowlisted in `install.rs` (`blob.handy.computer`).
+- Download: 15-second connect timeout, 15-minute request limit, from this repository's `models-v1` GitHub release, with redirects only to the https hosts allowlisted in `install.rs` (`github.com` release downloads for this repository, and `release-assets.githubusercontent.com`).
 
 Cancellation kills the worker within 10 ms. A crash or an expired deadline returns `worker_crashed` or `timeout`, and the next load starts a fresh worker. The worker exits if its parent goes away.
 

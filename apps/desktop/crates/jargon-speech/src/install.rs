@@ -528,13 +528,20 @@ impl SpeechService {
     }
 }
 
-/// Hosts a pinned download may be served from, directly or by redirect.
+/// Where a pinned download may be served from, directly or by redirect: this project's
+/// release downloads on GitHub, and the host GitHub redirects a release asset to.
 fn allowed(url: &reqwest::Url) -> bool {
     url.scheme() == "https"
         && url.port_or_known_default() == Some(443)
         && url.username().is_empty()
         && url.password().is_none()
-        && matches!(url.host_str(), Some("blob.handy.computer"))
+        && match url.host_str() {
+            Some("github.com") => url
+                .path()
+                .starts_with("/Invictus2347/Jargon/releases/download/"),
+            Some("release-assets.githubusercontent.com") => true,
+            _ => false,
+        }
 }
 
 /// The client for pinned downloads: https only, no proxy and no automatic redirects,
@@ -1115,8 +1122,12 @@ mod tests {
     #[test]
     fn the_allowlist_requires_https_on_port_443() {
         let url = |u: &str| reqwest::Url::parse(u).unwrap();
-        assert!(allowed(&url("https://blob.handy.computer:443/a")));
-        assert!(!allowed(&url("https://blob.handy.computer:8443/a")));
+        assert!(allowed(&url(
+            "https://release-assets.githubusercontent.com:443/a"
+        )));
+        assert!(!allowed(&url(
+            "https://release-assets.githubusercontent.com:8443/a"
+        )));
     }
     fn set_age(path: &Path, age: Duration) {
         File::options()
@@ -1170,10 +1181,18 @@ mod tests {
     #[test]
     fn download_hosts_are_https_and_on_the_allowlist() {
         let url = |u: &str| reqwest::Url::parse(u).unwrap();
-        assert!(allowed(&url("https://blob.handy.computer/ggml-small.bin")));
-        assert!(!allowed(&url("http://blob.handy.computer/ggml-small.bin")));
+        let ours = "github.com/Invictus2347/Jargon/releases/download/models-v1/ggml-small.bin";
+        assert!(allowed(&url(&format!("https://{ours}"))));
+        assert!(!allowed(&url(&format!("http://{ours}"))));
+        assert!(!allowed(&url(&format!("https://user@{ours}"))));
+        // Only this project's release downloads on github.com, not any repository's.
+        assert!(!allowed(&url(
+            "https://github.com/someone/else/releases/download/v1/ggml-small.bin"
+        )));
+        assert!(allowed(&url(
+            "https://release-assets.githubusercontent.com/github-production-release-asset/1/2"
+        )));
         assert!(!allowed(&url("https://example.com/ggml-small.bin")));
-        assert!(!allowed(&url("https://user@blob.handy.computer/x")));
         for artifact in crate::CATALOG.iter() {
             assert!(allowed(&url(artifact.download_url)), "{}", artifact.id);
         }

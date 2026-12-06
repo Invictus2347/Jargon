@@ -207,11 +207,13 @@ governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
 - [Handy](https://github.com/cjpais/Handy) (MIT): the desktop app was bootstrapped from Handy, and
   its microphone capture and layout-aware paste key lookup are adapted from Handy's code. What was
   taken is listed in [apps/desktop/provenance.json](apps/desktop/provenance.json), with the notice in
-  [apps/desktop/licenses/Handy-MIT.txt](apps/desktop/licenses/Handy-MIT.txt). Speech models are
-  downloaded from `blob.handy.computer`, the host the Handy project uses for the same files.
+  [apps/desktop/licenses/Handy-MIT.txt](apps/desktop/licenses/Handy-MIT.txt). Handy's model catalog
+  was also the reference for which speech model files to pin.
 - Speech recognition uses [transcribe-rs](https://crates.io/crates/transcribe-rs),
   [whisper.cpp](https://github.com/ggml-org/whisper.cpp) through whisper-rs, and ONNX Runtime, with
-  NVIDIA's Parakeet TDT 0.6B V3 and OpenAI's Whisper models.
+  NVIDIA's Parakeet TDT 0.6B V3 and OpenAI's Whisper models. Jargon downloads the model files from
+  this repository's own [speech model release](https://github.com/Invictus2347/Jargon/releases/tag/models-v1), which lists
+  each file's source, licence and SHA-256.
 - On-device rewriting runs [llama.cpp](https://github.com/ggml-org/llama.cpp) with models
   downloaded from [Hugging Face](https://huggingface.co).
 - Built with [Tauri](https://tauri.app) and [React](https://react.dev).

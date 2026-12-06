@@ -132,7 +132,8 @@ pinned by size and SHA-256:
 | Whisper Large Turbo | whisper.cpp, F16     | 1.62 GB  | "High accuracy"                  |
 | Whisper Large       | whisper.cpp, Q5_0    | 1.08 GB  | "Most accurate"                  |
 
-- Downloads come from `blob.handy.computer`; redirects are followed only to hosts on an allowlist.
+- Downloads come from this repository's `models-v1` GitHub release; redirects are followed only to
+  hosts on an allowlist.
 - An interrupted download resumes with an HTTP Range request from the partial file kept in the
   model folder's staging area. A server that answers with the whole file restarts it. The finished
   file must match its pinned SHA-256 or it is deleted. Partial files older than seven days, or for a

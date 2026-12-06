@@ -8,7 +8,7 @@
 # ~/Applications when /Applications is not writable) and opens it. It installs
 # nothing else, changes no settings and never asks for sudo.
 #
-#   JARGON_VERSION=jargon-v0.1.0   install that release instead of the latest
+#   JARGON_VERSION=jargon-v0.1.1   install that release instead of the latest
 #   JARGON_INSTALL_DIR=/some/dir   install into that folder
 #   JARGON_NO_OPEN=1               do not open Jargon afterwards
 
