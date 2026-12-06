@@ -1,1 +1,502 @@
-[]
+[
+  {
+    "term": "SLO / SLI / error budget",
+    "means": "SLI measures, SLO targets reliability; the error budget is the allowed shortfall",
+    "when": [
+      "slo",
+      "sli",
+      "error~budget*",
+      "uptime* target*",
+      "99~9",
+      "reliability* target*",
+      "how reliable* promise*"
+    ],
+    "unless": [
+      "friends*"
+    ],
+    "examples": [
+      "set a reliability target and track how much failure we're allowed before we stop shipping",
+      "define the uptime target and the budget for errors"
+    ],
+    "non_examples": [
+      "our reliability at keeping promises to friends"
+    ]
+  },
+  {
+    "term": "p99 latency",
+    "means": "the response time that 99 percent of requests beat; tail latency",
+    "when": [
+      "p99",
+      "p95",
+      "slowest* requests*",
+      "tail* latency*",
+      "slow* for some* users*",
+      "worst* case* response* time*",
+      "percentile*",
+      "average* few users* slow*",
+      "users* slow~responses*",
+      "average~is~fine slow*"
+    ],
+    "unless": [
+      "race*",
+      "runner*"
+    ],
+    "examples": [
+      "look at how slow the slowest one percent of requests are, not just the average",
+      "the average is fine but a few users get really slow responses"
+    ],
+    "non_examples": [
+      "the slowest runner in the race"
+    ]
+  },
+  {
+    "term": "canary deploy",
+    "means": "release to a small share of traffic first and watch before rolling out fully",
+    "when": [
+      "canary*",
+      "roll* out small* share*",
+      "small* percent* of users* first*",
+      "gradual* rollout*",
+      "try on few servers* first*",
+      "staged* rollout*",
+      "few~servers first*",
+      "five~percent* users*",
+      "percent* of~users* expand*",
+      "new~version* few~servers*"
+    ],
+    "unless": [
+      "bird*",
+      "cage*"
+    ],
+    "examples": [
+      "put the new version on a few servers first and watch before everyone gets it",
+      "roll it out to five percent of users and expand if it looks good"
+    ],
+    "non_examples": [
+      "a canary bird sings in the cage"
+    ]
+  },
+  {
+    "term": "blue-green deploy",
+    "means": "run old and new full environments side by side and switch traffic between them",
+    "when": [
+      "blue~green*",
+      "two identical* environments*",
+      "switch* traffic* new copy*",
+      "swap* environments*",
+      "zero* downtime* deploy*",
+      "no downtime* deploy*",
+      "second~full~copy*",
+      "flip* traffic*",
+      "copy* flip*"
+    ],
+    "unless": [
+      "paint*"
+    ],
+    "examples": [
+      "stand up a second full copy and flip traffic over so there's no downtime",
+      "keep two identical environments and swap between them for releases"
+    ],
+    "non_examples": [
+      "paint it blue and green"
+    ]
+  },
+  {
+    "term": "rollback",
+    "means": "revert to the last known good version quickly when a release goes wrong",
+    "when": [
+      "roll* back",
+      "rollback*",
+      "go back to last* good*",
+      "revert* bad deploy*",
+      "undo* the release*",
+      "previous* version* quickly*",
+      "undo* bad~deploy*",
+      "undo* deploy*",
+      "easy undo*"
+    ],
+    "unless": [
+      "story*",
+      "clock*"
+    ],
+    "examples": [
+      "if the release breaks things we need a way to go back to the last good version fast",
+      "make it easy to undo a bad deploy"
+    ],
+    "non_examples": [
+      "roll back the clock by an hour in the story"
+    ]
+  },
+  {
+    "term": "infrastructure as code",
+    "means": "define servers and networks in versioned, reviewable code instead of clicking",
+    "when": [
+      "infrastructure~as~code",
+      "iac",
+      "terraform*",
+      "servers* defined* in code*",
+      "stop* clicking* in console*",
+      "reproducible* infrastructure*",
+      "servers* in~code",
+      "define* servers* code*",
+      "environment* reproducible* files*",
+      "reproducible* from~files*"
+    ],
+    "unless": [
+      "budget*"
+    ],
+    "examples": [
+      "define all the servers in code instead of clicking around the console",
+      "I want the whole environment reproducible from files in the repo"
+    ],
+    "non_examples": [
+      "infrastructure spending in the budget code"
+    ]
+  },
+  {
+    "term": "configuration drift",
+    "means": "the live system gradually diverges from its declared or intended configuration",
+    "when": [
+      "config* drift*",
+      "drift* from code*",
+      "live* setup* doesn't* match*",
+      "production* differs* from staging*",
+      "servers* diverge*",
+      "manual* changes* production*",
+      "no~longer~match*",
+      "live* servers* match*",
+      "servers* repo* match*"
+    ],
+    "unless": [
+      "boat*",
+      "dock*"
+    ],
+    "examples": [
+      "the live servers no longer match what's in the repo, detect that",
+      "someone made manual changes in production and now it differs from staging"
+    ],
+    "non_examples": [
+      "the boat started to drift from the dock"
+    ]
+  },
+  {
+    "term": "runbook",
+    "means": "step-by-step instructions for handling a specific alert or operation",
+    "when": [
+      "runbook*",
+      "playbook* for alert*",
+      "steps* when alert* fires*",
+      "what to do when paged*",
+      "incident* instructions* checklist*",
+      "exact~steps* alert*",
+      "steps* alert* goes~off",
+      "alert* goes~off"
+    ],
+    "unless": [
+      "baking*",
+      "cook*"
+    ],
+    "examples": [
+      "write up the exact steps someone follows when this alert goes off",
+      "a checklist for what to do when we get paged at night"
+    ],
+    "non_examples": [
+      "a cookbook of steps for baking"
+    ]
+  },
+  {
+    "term": "blameless postmortem",
+    "means": "a write-up of an incident focused on causes and fixes, not on blame",
+    "when": [
+      "post~mortem*",
+      "postmortem*",
+      "incident* write~up",
+      "what went* wrong* outage*",
+      "write* up the outage*",
+      "lessons* learned* incident*",
+      "incident~report*",
+      "incident* follow~up",
+      "report* causes* follow~up"
+    ],
+    "unless": [
+      "wedding*"
+    ],
+    "examples": [
+      "write up what happened in the outage, the timeline and what we change, without blaming anyone",
+      "an incident report with causes and follow up actions"
+    ],
+    "non_examples": [
+      "write up what happened at the wedding"
+    ]
+  },
+  {
+    "term": "alert fatigue",
+    "means": "so many low-value alerts that responders ignore them; fix by tuning and paging on impact",
+    "when": [
+      "alert* fatigue*",
+      "too many alerts*",
+      "too many pages*",
+      "noisy* alerts*",
+      "ignore* alerts*",
+      "paged* for nothing*"
+    ],
+    "unless": [
+      "games*",
+      "phone*"
+    ],
+    "examples": [
+      "we get paged for nothing all the time and ignore alerts, cut the noise",
+      "too many alerts so the important ones get lost"
+    ],
+    "non_examples": [
+      "too many alerts on my phone from games"
+    ]
+  },
+  {
+    "term": "autoscaling",
+    "means": "automatically add or remove capacity as load changes",
+    "when": [
+      "auto~scal*",
+      "scale* up when busy*",
+      "add servers* when busy*",
+      "scale* with load*",
+      "scale* down* when quiet*",
+      "handle* spikes* automatically*",
+      "add~servers~automatically*",
+      "servers* automatically* traffic* spikes*",
+      "remove* when quiet*"
+    ],
+    "unless": [
+      "image*"
+    ],
+    "examples": [
+      "add servers automatically when traffic spikes and remove them when it's quiet",
+      "scale with load without anyone touching it"
+    ],
+    "non_examples": [
+      "scale the image up when it's busy"
+    ]
+  },
+  {
+    "term": "health check / readiness probe",
+    "means": "an endpoint that reports whether an instance is alive and ready for traffic",
+    "when": [
+      "health* check*",
+      "readiness* probe*",
+      "liveness* probe*",
+      "ping* endpoint* alive*",
+      "not ready* for traffic*",
+      "only send* traffic* when ready*",
+      "says* ready* restart*",
+      "instance* ready* traffic*",
+      "endpoint* service* alive*",
+      "endpoint* reports* alive*"
+    ],
+    "unless": [
+      "doctor*"
+    ],
+    "examples": [
+      "only send traffic to an instance once it says it's ready and restart it if it's stuck",
+      "add an endpoint that reports whether the service is alive"
+    ],
+    "non_examples": [
+      "do a health check with my doctor"
+    ]
+  },
+  {
+    "term": "observability",
+    "means": "logs, metrics and traces that let you understand the system from outside",
+    "when": [
+      "observabilit*",
+      "logs* metrics* traces*",
+      "see what's* happening* production*",
+      "debug* in production*",
+      "distributed* tracing*",
+      "tracing* requests*",
+      "follow* one~request* services*",
+      "request* through* services*"
+    ],
+    "unless": [
+      "birds*",
+      "garden*"
+    ],
+    "examples": [
+      "add logs, metrics and traces so we can see what's happening in production",
+      "I need to follow one request through all the services"
+    ],
+    "non_examples": [
+      "observe the birds in the garden"
+    ]
+  },
+  {
+    "term": "MTTR",
+    "means": "mean time to recovery: how quickly service is restored after a failure",
+    "when": [
+      "mttr*",
+      "time* to recover*",
+      "recover* faster*",
+      "how fast* we recover*",
+      "mean* time* to recover*",
+      "time* to restore*"
+    ],
+    "unless": [
+      "flu",
+      "cold*"
+    ],
+    "examples": [
+      "measure how fast we recover when something breaks and bring it down",
+      "cut the time it takes to restore service after an outage"
+    ],
+    "non_examples": [
+      "time to recover from the flu"
+    ]
+  },
+  {
+    "term": "toil",
+    "means": "repetitive manual operational work that could be automated away",
+    "when": [
+      "toil",
+      "repetitive* manual* work* ops",
+      "automate* away* manual*",
+      "manual* chores* servers*",
+      "same manual* steps* every deploy*"
+    ],
+    "unless": [
+      "field*",
+      "sun"
+    ],
+    "examples": [
+      "we do the same manual steps every deploy, automate that away",
+      "too much repetitive manual ops work, cut it down"
+    ],
+    "non_examples": [
+      "the field work was toil in the sun"
+    ]
+  },
+  {
+    "term": "chaos engineering",
+    "means": "deliberately injecting failures to verify the system survives them",
+    "when": [
+      "chaos* engineering*",
+      "break* things* on purpose*",
+      "kill* servers* randomly*",
+      "inject* failures*",
+      "test* what happens* when it fails*",
+      "fault* injection*",
+      "kill* servers* purpose*",
+      "servers* on~purpose*",
+      "survives* kill*"
+    ],
+    "unless": [
+      "plate*",
+      "party*"
+    ],
+    "examples": [
+      "kill servers on purpose to check the system survives it",
+      "inject failures in a test environment to see what happens when parts die"
+    ],
+    "non_examples": [
+      "break the plates on purpose at the party"
+    ]
+  },
+  {
+    "term": "anomaly detection",
+    "means": "automatically flagging metrics or behavior that deviate from normal patterns",
+    "when": [
+      "anomal*",
+      "unusual* spike*",
+      "flag* unusual* traffic*",
+      "detect* weird* behavior*",
+      "alert* when looks* abnormal*",
+      "deviat* from normal*",
+      "traffic* unusual*",
+      "weird* spikes*",
+      "spikes* error~rate*",
+      "unusual* normal~week*"
+    ],
+    "unless": [
+      "volleyball*"
+    ],
+    "examples": [
+      "alert me when traffic looks unusual compared to a normal week",
+      "flag weird spikes in the error rate automatically"
+    ],
+    "non_examples": [
+      "a spike in the volleyball scene"
+    ]
+  },
+  {
+    "term": "kill switch",
+    "means": "an emergency control that instantly disables a feature or component",
+    "when": [
+      "kill~switch*",
+      "emergency* off switch*",
+      "turn* it off instantly*",
+      "shut* off feature* quickly*",
+      "disable* feature* without* deploy*",
+      "turn* feature* off misbehaves*",
+      "feature* off right~now",
+      "off right~now misbehaves*"
+    ],
+    "unless": [
+      "light*",
+      "hallway*"
+    ],
+    "examples": [
+      "add an emergency off switch so we can shut it down instantly without a deploy",
+      "a way to turn that feature off right now if it misbehaves"
+    ],
+    "non_examples": [
+      "the light switch is in the hallway"
+    ]
+  },
+  {
+    "term": "cold start",
+    "means": "extra latency when an instance must boot or load before serving its first request",
+    "when": [
+      "cold~start*",
+      "first* request* slow*",
+      "slow* first* load* after* idle*",
+      "slow* after* sitting* idle*",
+      "spin* up delay*",
+      "wake* up delay*"
+    ],
+    "unless": [
+      "car",
+      "outside*"
+    ],
+    "examples": [
+      "the first request after it's been idle is really slow because it has to boot",
+      "reduce the delay when an instance spins up from nothing"
+    ],
+    "non_examples": [
+      "it's cold outside and the car won't start"
+    ]
+  },
+  {
+    "term": "warm pool",
+    "means": "pre-initialized spare instances kept ready to absorb demand without startup delay",
+    "when": [
+      "warm~pool*",
+      "keep* spare* instances* ready*",
+      "pre~warm*",
+      "spare* servers* ready*",
+      "standby* instances*",
+      "keep* a few running*",
+      "spare~instances* booted*",
+      "spare* instances* starts~instantly*",
+      "few~spare* instances*"
+    ],
+    "unless": [
+      "blanket*",
+      "guest*"
+    ],
+    "examples": [
+      "keep a few spare instances already booted so new work starts instantly",
+      "pre warm some workers so users never wait for startup"
+    ],
+    "non_examples": [
+      "keep a few warm blankets ready for guests"
+    ]
+  }
+]

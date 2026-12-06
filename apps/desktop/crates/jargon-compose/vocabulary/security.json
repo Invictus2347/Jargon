@@ -1,1 +1,533 @@
-[]
+[
+  {
+    "term": "threat model",
+    "means": "a structured account of what you protect, from whom, and how attackers could get in",
+    "when": [
+      "threat~model*",
+      "who might* attack*",
+      "what could* go wrong* security*",
+      "assets* attackers*",
+      "how could* someone* break~in",
+      "attacker* protecting*",
+      "attacker* go~after*"
+    ],
+    "unless": [
+      "party*"
+    ],
+    "examples": [
+      "before we build it, work out who might attack this and how they would get in",
+      "what could an attacker go after here and what are we protecting"
+    ],
+    "non_examples": [
+      "who might want to attend the party"
+    ]
+  },
+  {
+    "term": "attack surface",
+    "means": "the sum of all points where an attacker could reach or feed input to the system",
+    "when": [
+      "attack~surface",
+      "everything* attacker* reach*",
+      "exposed* endpoints*",
+      "reduce* what is exposed*",
+      "public* facing* entry* points*",
+      "reduce exposed* internet*",
+      "exposed internet bare~minimum"
+    ],
+    "unless": [
+      "scene*",
+      "game*"
+    ],
+    "examples": [
+      "list everything an attacker could reach from the outside and shrink it",
+      "reduce what's exposed to the internet to the bare minimum"
+    ],
+    "non_examples": [
+      "the attack scene needs a bigger surface in the game"
+    ]
+  },
+  {
+    "term": "trust boundary",
+    "means": "the line where data moves between zones of different trust and must be checked",
+    "when": [
+      "trust~boundar*",
+      "untrusted* input* crosses*",
+      "where* user* data* enters*",
+      "don't* trust* client*",
+      "never* trust* the client*",
+      "trust browser* check*",
+      "untrusted~input* enters*",
+      "crosses~into~the~server"
+    ],
+    "unless": [
+      "fence*"
+    ],
+    "examples": [
+      "never trust what comes from the browser, check it where it crosses into the server",
+      "mark where untrusted input enters the system and validate there"
+    ],
+    "non_examples": [
+      "trust me, the boundary is next to the fence"
+    ]
+  },
+  {
+    "term": "least privilege",
+    "means": "give each user or process only the minimum access its job needs",
+    "when": [
+      "least~privilege",
+      "minimum* access* needed*",
+      "only the access* it needs*",
+      "only needs* read* access*",
+      "too many permissions*",
+      "over~privileged*"
+    ],
+    "unless": [
+      "room*",
+      "guest*"
+    ],
+    "examples": [
+      "give the service only the access it needs and nothing more",
+      "this account has way too many permissions, narrow it down"
+    ],
+    "non_examples": [
+      "give the guests the least expensive room"
+    ]
+  },
+  {
+    "term": "authentication vs authorization",
+    "means": "authn checks who you are; authz checks what you are allowed to do",
+    "when": [
+      "logged~in but allowed*",
+      "who you are vs what",
+      "logged~in can see others*",
+      "authn*",
+      "authz*",
+      "check* permissions* after* login*",
+      "logged~in not~enough*",
+      "who~you~are allowed*",
+      "allowed~to~touch",
+      "user* actually~allowed*"
+    ],
+    "unless": [
+      "phone*"
+    ],
+    "examples": [
+      "being logged in is not enough, check what each user is actually allowed to do",
+      "separate who you are from what you're allowed to touch"
+    ],
+    "non_examples": [
+      "I'm logged in to the app on my phone"
+    ]
+  },
+  {
+    "term": "IDOR",
+    "means": "insecure direct object reference: changing an ID exposes another user's data",
+    "when": [
+      "change* the id see other*",
+      "see someone* else's* data*",
+      "other* users'* records* url",
+      "idor*",
+      "guess* the id",
+      "swap* the id",
+      "change~the~id url",
+      "guess~an~id",
+      "another~customer* invoice*",
+      "somebody~else's record*"
+    ],
+    "unless": [
+      "invoice~page*"
+    ],
+    "examples": [
+      "someone could change the id in the url and see another customer's invoice",
+      "make sure users can't guess an id and open somebody else's record"
+    ],
+    "non_examples": [
+      "show a new id on the invoice page"
+    ]
+  },
+  {
+    "term": "injection (SQL / command)",
+    "means": "untrusted input interpreted as code; fix with parameterized queries or escaping",
+    "when": [
+      "sql injection*",
+      "command* injection*",
+      "build* query* from user* input*",
+      "user* input* shell* command*",
+      "string* concatenat* query*",
+      "parameteriz*",
+      "pasting* user~typed",
+      "typed* query*",
+      "user~text shell~command*",
+      "straight~into~a~shell"
+    ],
+    "unless": [
+      "humor*",
+      "intro*"
+    ],
+    "examples": [
+      "don't build the query by pasting in what the user typed",
+      "user text goes straight into a shell command and that scares me"
+    ],
+    "non_examples": [
+      "inject some humor into the intro"
+    ]
+  },
+  {
+    "term": "prompt injection",
+    "means": "untrusted text steering a model by smuggling in instructions",
+    "when": [
+      "prompt~injection",
+      "hidden* instructions* in page*",
+      "document* tells* the model* to",
+      "untrusted* text* instructions* model*",
+      "ignore* previous* instructions*",
+      "web page* can hijack*",
+      "hidden~instructions hijack*",
+      "hijack* model*",
+      "data not~as~instructions"
+    ],
+    "unless": [
+      "manual*",
+      "toaster*"
+    ],
+    "examples": [
+      "a web page could contain hidden instructions that hijack the model, guard against that",
+      "treat the document text as data, not as instructions the model should follow"
+    ],
+    "non_examples": [
+      "write an instruction manual for the toaster"
+    ]
+  },
+  {
+    "term": "XSS",
+    "means": "untrusted input rendered as script in the page; fix by escaping output",
+    "when": [
+      "xss",
+      "cross~site* script*",
+      "user* comments* run script*",
+      "script* tags* in user* input*",
+      "escape* html* output*",
+      "untrusted* html*",
+      "script~tag browsers*",
+      "comment* script~tag",
+      "escape* users~type*"
+    ],
+    "unless": [
+      "video*"
+    ],
+    "examples": [
+      "if someone posts a comment with a script tag it shouldn't run in other people's browsers",
+      "escape whatever users type before showing it on the page"
+    ],
+    "non_examples": [
+      "write a script for my video comments section"
+    ]
+  },
+  {
+    "term": "CSRF",
+    "means": "a malicious site makes the logged-in user's browser send unwanted requests",
+    "when": [
+      "csrf",
+      "cross~site* request* forg*",
+      "another* site* act as user*",
+      "forged* request*",
+      "malicious* site* submit* form*",
+      "csrf* token*",
+      "another~website submit* form*",
+      "logged~in browser* submit*"
+    ],
+    "examples": [
+      "another website shouldn't be able to make my logged-in browser submit this form",
+      "add a token so forged requests from other sites are rejected"
+    ],
+    "non_examples": [
+      "make a request form for the site"
+    ]
+  },
+  {
+    "term": "SSRF",
+    "means": "tricking the server into fetching internal or attacker-chosen URLs",
+    "when": [
+      "ssrf",
+      "server* fetch* url user* gives*",
+      "fetch* internal* urls*",
+      "user* supplied* url server* request*",
+      "server* side* request* forg*",
+      "fetch* url from user*",
+      "server request* internal~addresses",
+      "users making~the~server request*"
+    ],
+    "unless": [
+      "card*",
+      "profile*"
+    ],
+    "examples": [
+      "the server fetches any url the user gives it, which could hit internal services",
+      "block users from making the server request internal addresses"
+    ],
+    "non_examples": [
+      "fetch the url from the user's profile card"
+    ]
+  },
+  {
+    "term": "secrets rotation",
+    "means": "periodically replacing keys and passwords, and keeping them out of source code",
+    "when": [
+      "rotate* keys*",
+      "rotate* secrets*",
+      "api key in code*",
+      "keys* committed* repo*",
+      "change* passwords* regularly*",
+      "leaked* key",
+      "secret* rotation*",
+      "hardcoded* repo*",
+      "api~key hardcoded*",
+      "api~key replace*"
+    ],
+    "unless": [
+      "chart*"
+    ],
+    "examples": [
+      "the api key is hardcoded in the repo, move it out and make it easy to replace regularly",
+      "a key leaked so we need to swap them all out"
+    ],
+    "non_examples": [
+      "rotate the chart ninety degrees"
+    ]
+  },
+  {
+    "term": "rate limiting",
+    "means": "cap how often a client can call something within a time window",
+    "when": [
+      "rate~limit*",
+      "limit* how often* someone* can",
+      "too many attempts*",
+      "cap requests* per minute*",
+      "throttle* abusive*",
+      "stop* hammering* endpoint*"
+    ],
+    "unless": [
+      "animation*"
+    ],
+    "examples": [
+      "limit how often someone can hit the login endpoint in a minute",
+      "too many attempts from one address should be blocked for a while"
+    ],
+    "non_examples": [
+      "limit the rate of the spinner animation"
+    ]
+  },
+  {
+    "term": "input validation vs output encoding",
+    "means": "validate what comes in; escape what goes out for its context",
+    "when": [
+      "validate* input* escape* output*",
+      "check* what comes* in escape* what goes* out",
+      "sanitiz* input*",
+      "input~validation",
+      "output~encoding",
+      "whitelist* allowed* input*",
+      "coming~in going~out",
+      "escape* everything* going~out",
+      "encode* output*"
+    ],
+    "unless": [
+      "customers*"
+    ],
+    "examples": [
+      "check everything coming in and escape everything going out",
+      "validate inputs and encode the output for wherever it ends up"
+    ],
+    "non_examples": [
+      "validate the idea with customers"
+    ]
+  },
+  {
+    "term": "CVE",
+    "means": "a publicly catalogued known vulnerability with an ID and severity score",
+    "when": [
+      "cve",
+      "known* vulnerabilit*",
+      "published* vulnerabilit*",
+      "security* advisor*",
+      "cvss*",
+      "vulnerable* version*"
+    ],
+    "unless": [
+      "battery*"
+    ],
+    "examples": [
+      "scan for known vulnerabilities in our packages and rank them by severity",
+      "check whether this version has a published security advisory"
+    ],
+    "non_examples": [
+      "my phone has a known battery problem"
+    ]
+  },
+  {
+    "term": "supply-chain risk / SBOM",
+    "means": "risk from third-party packages; an SBOM lists every component and version",
+    "when": [
+      "sbom*",
+      "supply~chain*",
+      "third* party* packages* risk*",
+      "what packages* are we using*",
+      "bill* of materials*",
+      "untrusted* dependenc*",
+      "every~package* version* risky*",
+      "list* package* dependencies* risk*",
+      "risky~dependencies"
+    ],
+    "unless": [
+      "coffee*"
+    ],
+    "examples": [
+      "list every package and version we ship so we can check for risky dependencies",
+      "assess the risk from all the third party packages we pull in"
+    ],
+    "non_examples": [
+      "our supply of coffee beans is low"
+    ]
+  },
+  {
+    "term": "encryption at rest / in transit",
+    "means": "scramble data when stored and when sent over a network",
+    "when": [
+      "encrypt* at rest*",
+      "encrypt* in transit*",
+      "encrypt* stored* data*",
+      "scrambled* stored* sent*",
+      "https* everywhere*",
+      "tls",
+      "stored* network* scrambled*",
+      "files* traffic* scrambled*",
+      "scrambled* both"
+    ],
+    "unless": [
+      "fun"
+    ],
+    "examples": [
+      "make sure the data is encrypted both when it's stored and when it travels over the network",
+      "stored files and network traffic should both be scrambled"
+    ],
+    "non_examples": [
+      "encrypt my notes for fun"
+    ]
+  },
+  {
+    "term": "key management",
+    "means": "generating, storing, rotating and revoking cryptographic keys safely",
+    "when": [
+      "where* keys* live*",
+      "key management*",
+      "store* encryption* keys*",
+      "who can access* keys*",
+      "key rotation*",
+      "key storage*"
+    ],
+    "unless": [
+      "house*"
+    ],
+    "examples": [
+      "decide where the encryption keys live, who can use them, and how they get replaced",
+      "handle key storage and revocation properly"
+    ],
+    "non_examples": [
+      "where my keys live in the house"
+    ]
+  },
+  {
+    "term": "PII minimization",
+    "means": "collect, keep and share only the personal data that is strictly needed",
+    "when": [
+      "collect* only needed* personal*",
+      "minimi* personal* data*",
+      "don't* store* more data* than needed*",
+      "less* personal* data*",
+      "pii",
+      "personal~data truly~need*",
+      "as~little~personal*",
+      "only~collect* personal*"
+    ],
+    "unless": [
+      "marbles*"
+    ],
+    "examples": [
+      "only collect the personal data we truly need and delete the rest",
+      "store as little personal information as possible"
+    ],
+    "non_examples": [
+      "collect only the red marbles"
+    ]
+  },
+  {
+    "term": "session fixation",
+    "means": "an attacker plants a known session ID before login; fix by issuing a new one on login",
+    "when": [
+      "session* fixation*",
+      "new session* id after* login*",
+      "session* id login* change*",
+      "reuse* session* after* login*",
+      "fresh~session~id",
+      "session~id planted*",
+      "session~id same~before*"
+    ],
+    "unless": [
+      "schedule*"
+    ],
+    "examples": [
+      "issue a fresh session id after login so a planted one is useless",
+      "the session id shouldn't stay the same before and after someone logs in"
+    ],
+    "non_examples": [
+      "fix the session times on the schedule"
+    ]
+  },
+  {
+    "term": "brute force / credential stuffing",
+    "means": "guessing passwords at scale, or replaying leaked username-password pairs",
+    "when": [
+      "brute~force*",
+      "credential* stuffing*",
+      "guess* passwords*",
+      "lock* out after* failed* logins*",
+      "failed* login* attempts*",
+      "leaked* passwords* other* sites*"
+    ],
+    "unless": [
+      "game*",
+      "door*"
+    ],
+    "examples": [
+      "lock the account after too many failed logins so nobody can guess passwords",
+      "people reuse leaked passwords from other sites, defend against that"
+    ],
+    "non_examples": [
+      "brute force the door open in the game scene"
+    ]
+  },
+  {
+    "term": "multi-factor authentication",
+    "means": "require a second proof (code, key, device) in addition to the password",
+    "when": [
+      "mfa",
+      "2fa",
+      "multi~factor*",
+      "two~factor*",
+      "second* code* login*",
+      "text* me a code* login*",
+      "one~time~code* password*",
+      "code* after* password*"
+    ],
+    "unless": [
+      "button*"
+    ],
+    "examples": [
+      "also ask for a one time code after the password",
+      "turn on two factor sign in for admins"
+    ],
+    "non_examples": [
+      "add a second button to the login page"
+    ]
+  }
+]

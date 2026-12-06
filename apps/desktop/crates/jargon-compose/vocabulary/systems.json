@@ -1,1 +1,755 @@
-[]
+[
+  {
+    "term": "idempotency key",
+    "means": "a client-sent ID so a retried request is recognised and applied only once",
+    "when": [
+      "charge* twice",
+      "double~charged",
+      "double~billed",
+      "double~charge",
+      "retr* twice",
+      "dupl* payment*",
+      "dupl* order*",
+      "resend* order*",
+      "second~order",
+      "create* duplicate*"
+    ],
+    "unless": [
+      "refund*"
+    ],
+    "examples": [
+      "so it doesn't charge them twice if the request gets retried",
+      "if the phone resends the order after a timeout don't create a second order",
+      "a retry shouldn't make a duplicate payment"
+    ],
+    "non_examples": [
+      "charge a flat five dollars for the premium plan"
+    ]
+  },
+  {
+    "term": "race condition",
+    "means": "the outcome depends on the timing or order of concurrent operations",
+    "when": [
+      "two grab* same",
+      "two update* same~time",
+      "same~time two save*",
+      "both write* same~time",
+      "simultaneous* edit*",
+      "concurrent* edit*"
+    ],
+    "examples": [
+      "two workers grab the same job and both run it",
+      "if two people save at the same time one overwrites the other",
+      "two requests update the same row at the same time"
+    ],
+    "non_examples": [
+      "two people can edit the document in turn"
+    ]
+  },
+  {
+    "term": "deadlock",
+    "means": "two or more tasks each wait on the other forever, so none can proceed",
+    "when": [
+      "wait* on each~other",
+      "each waiting* for~the~other",
+      "stuck* waiting* on each~other",
+      "freez* both waiting",
+      "circular~wait",
+      "waits~on~the~other",
+      "hangs waits*"
+    ],
+    "examples": [
+      "each job waits on the other to release and the whole thing just hangs",
+      "both processes are waiting on each other and nothing moves",
+      "the two threads freeze, both waiting for the lock the other holds"
+    ],
+    "non_examples": [
+      "wait for the user to click the button"
+    ]
+  },
+  {
+    "term": "livelock",
+    "means": "tasks stay busy reacting to each other but never make progress",
+    "when": [
+      "busy* no~progress",
+      "keep* retr* collid*",
+      "keep* yielding* each~other",
+      "spinning* no~progress",
+      "busy* but~nothing~gets~done"
+    ],
+    "examples": [
+      "both sides keep retrying and backing off but nothing ever gets done, it's busy with no progress",
+      "the workers keep yielding to each other and just spin"
+    ],
+    "non_examples": [
+      "keep the progress bar visible while it is busy"
+    ]
+  },
+  {
+    "term": "starvation",
+    "means": "a task never gets a turn because others keep taking the resource",
+    "when": [
+      "never* gets* turn",
+      "never* get turn",
+      "low~priority* never* run",
+      "starvation",
+      "hog the~queue",
+      "never run busy",
+      "never~get turn"
+    ],
+    "examples": [
+      "the low priority jobs never get a turn because the big ones keep hogging the queue",
+      "some tasks never run if the busy ones keep coming"
+    ],
+    "non_examples": [
+      "take turns reading the chapters aloud"
+    ]
+  },
+  {
+    "term": "safety vs liveness",
+    "means": "safety: nothing bad ever happens; liveness: something good eventually happens",
+    "when": [
+      "liveness",
+      "nothing~bad eventually~happen*",
+      "nothing~bad something~good*",
+      "never~wrong* eventually~finish*",
+      "never wrong eventually*",
+      "never wrong* complete*"
+    ],
+    "examples": [
+      "prove nothing bad ever happens and that it eventually finishes, a safety and liveness check",
+      "the guarantee is that it never does the wrong thing and eventually completes"
+    ],
+    "non_examples": [
+      "nothing bad happens when you click the link"
+    ]
+  },
+  {
+    "term": "linearizability",
+    "means": "every operation appears to take effect instantly, so reads always see the latest write",
+    "when": [
+      "read* latest write*",
+      "always~see latest write*",
+      "linearizab*",
+      "once~written* everyone~sees*",
+      "reads* never* stale"
+    ],
+    "examples": [
+      "once a write succeeds everyone should see it right away, reads never stale",
+      "every read has to return the latest write across replicas"
+    ],
+    "non_examples": [
+      "write the latest news in the newsletter"
+    ]
+  },
+  {
+    "term": "serializability",
+    "means": "concurrent transactions give the same result as running them one after another",
+    "when": [
+      "serializab*",
+      "as~if one~at~a~time",
+      "same~result* one~after~another",
+      "as~if ran one~after~another"
+    ],
+    "examples": [
+      "concurrent transactions should give the same result as if they ran one at a time",
+      "make sure the outcome is as if they ran one after another"
+    ],
+    "non_examples": [
+      "show the results one at a time in the list"
+    ]
+  },
+  {
+    "term": "eventual consistency",
+    "means": "replicas may disagree briefly but converge to the same value if updates stop",
+    "when": [
+      "replica* catch* up",
+      "eventual* consisten*",
+      "replica* disagree*",
+      "stale* replica*",
+      "copies* sync* later",
+      "copies* sync* eventually",
+      "catch~up agree*",
+      "lag catch~up"
+    ],
+    "examples": [
+      "the other copies can lag a bit but they should all catch up and agree eventually",
+      "it's fine if the replicas disagree for a few seconds as long as they end up the same"
+    ],
+    "non_examples": [
+      "copies of the report are stored in the shared folder"
+    ]
+  },
+  {
+    "term": "read-your-writes",
+    "means": "after you write something, your own next read must show it",
+    "when": [
+      "see own~change* immediately",
+      "own~write*",
+      "see what~i~just~saved",
+      "own~edit* show* right~away",
+      "just~saved* disappear*",
+      "feed* just~saved",
+      "my~own show* saved"
+    ],
+    "examples": [
+      "after I save a setting I should immediately see my own change even if other users lag",
+      "right after I post it, my own feed must show what I just saved"
+    ],
+    "non_examples": [
+      "save the settings file to the desktop"
+    ]
+  },
+  {
+    "term": "atomic transaction",
+    "means": "a group of changes that all succeed or all roll back, never partly applied",
+    "when": [
+      "all~or~nothing",
+      "half* applied",
+      "partial* fail*",
+      "partly~done* roll* back",
+      "rollback* partial*",
+      "money* left* one account* not other*"
+    ],
+    "unless": [
+      "prize*",
+      "contest*"
+    ],
+    "examples": [
+      "the transfer must be all or nothing, if the second step fails undo the first",
+      "if it fails halfway it shouldn't leave the data half applied"
+    ],
+    "non_examples": [
+      "it is all or nothing for the grand prize, one winner"
+    ]
+  },
+  {
+    "term": "invariant",
+    "means": "a condition that must hold true at all times, checked after every change",
+    "when": [
+      "invariant*",
+      "must~always* true",
+      "should~never* negative",
+      "never* go~below~zero",
+      "total* always* equal*",
+      "must* always* add~up"
+    ],
+    "examples": [
+      "the balance should never go below zero no matter what order things happen",
+      "the line items must always add up to the total"
+    ],
+    "non_examples": [
+      "add a total row to the table"
+    ]
+  },
+  {
+    "term": "vacuously true",
+    "means": "a check that passes only because there was nothing to check",
+    "when": [
+      "pass* because* nothing* to~check",
+      "test* pass* empty",
+      "passes* with~no~inputs",
+      "passing* without* checking* anything",
+      "vacuous*",
+      "passing no~inputs",
+      "no~inputs check*"
+    ],
+    "examples": [
+      "the test passes only because the list is empty so it never actually checks anything",
+      "make sure the check isn't passing with no inputs"
+    ],
+    "non_examples": [
+      "the test passes after the fix"
+    ]
+  },
+  {
+    "term": "explicit state machine",
+    "means": "a fixed set of states and allowed transitions, rejecting any other move",
+    "when": [
+      "allowed* moves* between* status*",
+      "status* transition*",
+      "only certain* status* changes*",
+      "pending* shipped* cancelled*",
+      "order* status* flow*",
+      "illegal* state*",
+      "pending paid shipped",
+      "status~changes* allowed*",
+      "status* allowed* reject*"
+    ],
+    "examples": [
+      "an order goes from pending to paid to shipped and nothing else should be allowed to jump around",
+      "define which status changes are allowed and reject the rest"
+    ],
+    "non_examples": [
+      "show the order status badge in green"
+    ]
+  },
+  {
+    "term": "event sourcing",
+    "means": "store every change as an immutable event and rebuild current state by replaying them",
+    "when": [
+      "store* every change*",
+      "rebuild* from history",
+      "replay* history",
+      "history* of every change*",
+      "event* log rebuild*",
+      "replay past~state",
+      "log every~change* replay*"
+    ],
+    "examples": [
+      "store every change that ever happened and be able to rebuild the current state from the history",
+      "keep a log of every change so I can replay it to get back to any past state"
+    ],
+    "non_examples": [
+      "show a history of every purchase on the profile page"
+    ]
+  },
+  {
+    "term": "audit log",
+    "means": "an append-only record of who did what and when, for review and accountability",
+    "when": [
+      "who did what when",
+      "record* who changed*",
+      "track* who changed*",
+      "audit* log",
+      "audit* trail*",
+      "who~changed~what",
+      "tamper* trail",
+      "admin action* trail*"
+    ],
+    "examples": [
+      "I need to know who changed what and when, and it shouldn't be editable",
+      "keep a tamper-proof trail of every admin action"
+    ],
+    "non_examples": [
+      "show when the file was last changed"
+    ]
+  },
+  {
+    "term": "outbox pattern",
+    "means": "write the event in the same database transaction as the data, then publish it separately",
+    "when": [
+      "outbox*",
+      "save* and publish* same~time*",
+      "database* and queue* out~of~sync",
+      "write* db send* message* reliably",
+      "message* lost* after* commit*",
+      "queue crashes*",
+      "message* published* write*",
+      "database~write* message* published*"
+    ],
+    "examples": [
+      "save the order and send the message to the queue without ever losing one if the app crashes between them",
+      "the database write succeeds but the message never gets published sometimes"
+    ],
+    "non_examples": [
+      "send a message to the customer after the order"
+    ]
+  },
+  {
+    "term": "exactly-once vs at-least-once",
+    "means": "at-least-once delivery may duplicate, so consumers must dedupe; exactly-once is effectively dedupe",
+    "when": [
+      "exactly~once",
+      "at~least~once",
+      "at~most~once",
+      "process* message* once*",
+      "message* delivered* twice*",
+      "duplicate* message*",
+      "queue delivers~it~twice",
+      "duplicates queue*",
+      "handled~twice"
+    ],
+    "examples": [
+      "each message should be processed once even if the queue delivers it twice",
+      "I don't mind duplicates from the queue as long as nothing is handled twice"
+    ],
+    "non_examples": [
+      "send the invitation once to each guest"
+    ]
+  },
+  {
+    "term": "backpressure",
+    "means": "slow producers down or shed load when consumers cannot keep up",
+    "when": [
+      "producer* faster* consumer*",
+      "queue* grow* unbounded*",
+      "queue* keeps* growing",
+      "overwhelm* downstream",
+      "consumer* cannot* keep~up",
+      "too many requests* piling*",
+      "downstream~can't keep~up",
+      "keep~up slow* sender*",
+      "slow* sender* piling*"
+    ],
+    "examples": [
+      "the producer is faster than the consumer and the queue keeps growing until memory blows up",
+      "when the downstream can't keep up we should slow the sender down instead of piling up"
+    ],
+    "non_examples": [
+      "the line at the cafe keeps growing at noon"
+    ]
+  },
+  {
+    "term": "thundering herd",
+    "means": "many clients hit the same resource at once, e.g. when a cache entry expires",
+    "when": [
+      "cache* expire* everyone",
+      "stampede*",
+      "thundering* herd*",
+      "all clients* retry* same~time*",
+      "everyone* hits* database* when cache* expires*",
+      "reconnect same~time knock*",
+      "outage reconnect*"
+    ],
+    "examples": [
+      "when the cache expires everyone hits the database at the same moment",
+      "after the outage all the clients reconnect at the same time and knock it over again"
+    ],
+    "non_examples": [
+      "the herd of cows is moving at the same time"
+    ]
+  },
+  {
+    "term": "exponential backoff with jitter",
+    "means": "retry with growing, randomised delays so clients don't retry in lockstep",
+    "when": [
+      "retry* wait* longer* each~time*",
+      "retry* longer* delay*",
+      "back off retry*",
+      "wait* longer* between* retr*",
+      "space* out retr*",
+      "retr* random* delay*",
+      "retry hammer*",
+      "client* hammer* retry*"
+    ],
+    "examples": [
+      "if the call fails retry but wait longer each time and add some randomness",
+      "retry a few times but don't have every client hammer it at once"
+    ],
+    "non_examples": [
+      "retry the failed upload button on the screen"
+    ]
+  },
+  {
+    "term": "circuit breaker",
+    "means": "stop calling a failing dependency for a while so failures don't cascade",
+    "when": [
+      "stop* calling* failing*",
+      "one service* dies* whole*",
+      "cascad* fail*",
+      "service* down* take* everything* down*",
+      "fail* fast* dependency*",
+      "stop* hammering* broken*",
+      "keeps~failing stop sending*",
+      "failing~stop sending*",
+      "stop sending requests*"
+    ],
+    "examples": [
+      "if one service dies the whole thing shouldn't go down, stop calling it for a while",
+      "once the payments API keeps failing stop sending it requests until it recovers"
+    ],
+    "non_examples": [
+      "stop calling me back on the phone"
+    ]
+  },
+  {
+    "term": "graceful degradation",
+    "means": "keep core functions working with reduced features when a part fails",
+    "when": [
+      "still* work* when down*",
+      "work* even* if down*",
+      "fall* back reduced* features*",
+      "degrad*",
+      "keep* working* without* recommend*",
+      "partial* outage*",
+      "service~is~down still~work*",
+      "fewer~features",
+      "still work just~without"
+    ],
+    "examples": [
+      "if the recommendations service is down the page should still work, just without them",
+      "when search is broken keep the rest of the app usable with fewer features"
+    ],
+    "non_examples": [
+      "the app should still work on my old phone"
+    ]
+  },
+  {
+    "term": "N+1 queries / batching",
+    "means": "one query per item in a loop; fix by fetching all in one query or batch",
+    "when": [
+      "query* per item*",
+      "query* each row",
+      "one query* for each",
+      "loop* hits* database*",
+      "database* call* inside* loop*",
+      "n~1~quer*"
+    ],
+    "examples": [
+      "it runs one database query for each item in the list which is really slow, fetch them together",
+      "there's a loop that hits the database inside every iteration"
+    ],
+    "non_examples": [
+      "add a search box above the list of items"
+    ]
+  },
+  {
+    "term": "connection pooling",
+    "means": "reuse a limited set of open connections instead of opening a new one per request",
+    "when": [
+      "reuse* connection*",
+      "open* new connection* each",
+      "too many connection*",
+      "connection* pool*",
+      "run out of connection*"
+    ],
+    "examples": [
+      "it opens a new database connection for every request, reuse them instead",
+      "we run out of connections under load"
+    ],
+    "non_examples": [
+      "reuse the same button style everywhere"
+    ]
+  },
+  {
+    "term": "I/O-bound vs CPU-bound",
+    "means": "limited by waiting on disk or network vs limited by computation",
+    "when": [
+      "waiting* on network* or disk*",
+      "waiting* more than computing*",
+      "slow* because* waiting*",
+      "cpu~bound",
+      "io~bound",
+      "maxing* out cpu"
+    ],
+    "examples": [
+      "figure out if it's slow because it's waiting on the network or because it's crunching numbers",
+      "is the slowness from waiting on disk more than computing"
+    ],
+    "non_examples": [
+      "it is slow because the image is large"
+    ]
+  },
+  {
+    "term": "control plane vs data plane",
+    "means": "the part that configures the system vs the part that carries traffic",
+    "when": [
+      "control* plane*",
+      "data* plane*",
+      "config* path* separate* traffic*",
+      "management* separate* from traffic*",
+      "configures handles~the~traffic",
+      "config* live~requests*"
+    ],
+    "examples": [
+      "separate the part that configures things from the part that actually handles the traffic",
+      "the admin and config stuff shouldn't be in the same path as the live requests"
+    ],
+    "non_examples": [
+      "fly the plane on the data path"
+    ],
+    "unless": [
+      "fly*"
+    ]
+  },
+  {
+    "term": "schema versioning",
+    "means": "let old and new data formats coexist with explicit versions and compatibility",
+    "when": [
+      "old clients* new format*",
+      "old data* new format*",
+      "version* the format*",
+      "backward* compatib*",
+      "older* version* still* work*",
+      "old and new data* both",
+      "keep understanding both",
+      "older data loads*",
+      "payload version*",
+      "version* payload*"
+    ],
+    "examples": [
+      "old clients still send the old format so the server must keep understanding both",
+      "version the payload so older data still loads after we change the fields"
+    ],
+    "non_examples": [
+      "there is a new format for the report title"
+    ]
+  },
+  {
+    "term": "optimistic locking",
+    "means": "check a version number on write and reject the update if someone changed it meanwhile",
+    "when": [
+      "version* check* on save*",
+      "overwrit* someone* else* changes*",
+      "stale* edit*",
+      "lost* update*",
+      "changed* since* i loaded*",
+      "someone* else* edited* first*",
+      "edited record since*",
+      "overwriting each~other*",
+      "silently overwriting*"
+    ],
+    "examples": [
+      "when I save it should fail if someone else edited the record since I loaded it",
+      "stop people silently overwriting each other's changes"
+    ],
+    "non_examples": [
+      "save the version number in the footer"
+    ]
+  },
+  {
+    "term": "distributed lock / lease",
+    "means": "a time-limited claim that lets only one node act on a resource at a time",
+    "when": [
+      "only one worker* at~a~time*",
+      "only one instance* run",
+      "claim* job expire*",
+      "lock* expires*",
+      "single* worker* runs* job",
+      "leader* election*",
+      "claims task dies*",
+      "worker claims*",
+      "loses it dies*"
+    ],
+    "examples": [
+      "only one instance should run the nightly job at a time and the claim should expire if it crashes",
+      "a worker claims the task and loses it if it dies, so another can take over"
+    ],
+    "non_examples": [
+      "only one person can use the booth at a time"
+    ]
+  },
+  {
+    "term": "local-first",
+    "means": "the app works fully on-device and syncs later, with the local copy authoritative",
+    "when": [
+      "work* offline* sync* later*",
+      "offline* first*",
+      "local* first*",
+      "local~first",
+      "works* without* internet* sync*",
+      "data* stays* on device*",
+      "offline sync network*",
+      "sync background*",
+      "device sync*"
+    ],
+    "examples": [
+      "it should work completely offline and sync when the network comes back, the device copy is the real one",
+      "keep everything on the user's device and sync in the background"
+    ],
+    "non_examples": [
+      "I work from my local cafe first thing"
+    ],
+    "unless": [
+      "cafe*"
+    ]
+  },
+  {
+    "term": "workflow orchestration",
+    "means": "a durable engine that runs multi-step jobs, retrying and resuming after failures",
+    "when": [
+      "multi~step* job resume*",
+      "pick* up where* left* off",
+      "resume* after* crash*",
+      "long* running* job survive*",
+      "retry* individual* step*",
+      "orchestrat*",
+      "each~step retried survives*",
+      "survives crash*",
+      "step retried*"
+    ],
+    "examples": [
+      "a long multi step job that picks up where it left off if the server restarts",
+      "each step can be retried on its own and the whole run survives a crash"
+    ],
+    "non_examples": [
+      "picks up where the story left off in chapter two"
+    ],
+    "unless": [
+      "story*",
+      "chapter*"
+    ]
+  },
+  {
+    "term": "durable objects",
+    "means": "single-instance stateful actors with their own storage, one per entity, addressed by ID",
+    "when": [
+      "durable~object*",
+      "one instance* per user* with state*",
+      "actor* per room*",
+      "stateful* per~room*",
+      "single* writer* per document*",
+      "stateful instance* chat~room*",
+      "single writer* collide*",
+      "instance per~chat~room*"
+    ],
+    "examples": [
+      "one little stateful instance per chat room that owns its own storage",
+      "each document gets a single writer so edits never collide"
+    ],
+    "non_examples": [
+      "a durable backpack for each room in the hotel"
+    ]
+  },
+  {
+    "term": "preemptive pluralization",
+    "means": "design for many (users, items, tenants) from the start instead of assuming exactly one",
+    "when": [
+      "support* many not just one",
+      "more than one later*",
+      "multi~tenant*",
+      "single* user* assum*",
+      "many accounts* later*",
+      "hardcode single*",
+      "more~than~one workspace*"
+    ],
+    "examples": [
+      "right now it's one user but later there will be many so don't hardcode a single one",
+      "design the model so there can be more than one workspace down the road"
+    ],
+    "non_examples": [
+      "make one more copy of the poster"
+    ]
+  },
+  {
+    "term": "composable primitives",
+    "means": "small general building blocks that combine, rather than special-purpose features",
+    "when": [
+      "small* building* blocks*",
+      "building* blocks* combine*",
+      "reusable* primitives*",
+      "mix~and~match pieces*",
+      "mix~and~match"
+    ],
+    "examples": [
+      "give me small building blocks I can combine instead of a one off feature for each case",
+      "make the pieces mix and match so new flows need no new code"
+    ],
+    "non_examples": [
+      "play with building blocks on the rug"
+    ]
+  },
+  {
+    "term": "PII redaction",
+    "means": "strip or mask personally identifiable data before logging, storing, or sending",
+    "when": [
+      "strip* personal* data*",
+      "mask* personal* info*",
+      "remove* names* emails* before*",
+      "redact*",
+      "scrub* personal*",
+      "personal* data* in logs*",
+      "strip emails* before*",
+      "names emails logs",
+      "strip names emails*"
+    ],
+    "examples": [
+      "strip out names and emails before anything goes into the logs",
+      "scrub personal info from the text before sending it anywhere"
+    ],
+    "non_examples": [
+      "remove the names from the guest list"
+    ]
+  }
+]
