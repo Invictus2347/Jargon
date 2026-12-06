@@ -8,11 +8,7 @@
       "input": "so basically if the player taps jump a tiny bit before they actually land, you know, it should remember that tap and just jump the instant their feet touch the ground",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "jump",
-        "land",
-        "tap"
-      ],
+      "must_keep": ["jump", "land", "tap"],
       "forbidden_additions": [
         "coyote",
         "unity",
@@ -37,11 +33,7 @@
       "input": "when the sword connects with an enemy I want the whole game to kind of freeze for like a blink, so the hit feels really heavy and crunchy",
       "level": "medium",
       "perspective": "game_developer",
-      "must_keep": [
-        "sword",
-        "enemy",
-        "freeze"
-      ],
+      "must_keep": ["sword", "enemy", "freeze"],
       "forbidden_additions": [
         "screen shake",
         "particle",
@@ -68,10 +60,7 @@
       "input": "the bullets keep getting made and thrown away every shot and the game hitches, can we just reuse the same ones over and over instead",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "bullets",
-        "reuse"
-      ],
+      "must_keep": ["bullets", "reuse"],
       "forbidden_additions": [
         "unity",
         "unreal",
@@ -80,13 +69,7 @@
         "re:\\d+\\s?(ms|fps)\\b"
       ],
       "expected_terms": [
-        [
-          "object pool",
-          "pooling",
-          "pool",
-          "recycle",
-          "recycling"
-        ]
+        ["object pool", "pooling", "pool", "recycle", "recycling"]
       ],
       "gold": "Replace per-shot allocation and destruction of bullets with an object pool: preallocate bullets, activate and reset them on fire, return them on hit or expiry."
     },
@@ -96,12 +79,7 @@
       "input": "I'm generating a portrait and it keeps giving her extra fingers and blurry text on the shirt, so I want a way to tell it to stay away from those things",
       "level": "medium",
       "perspective": "ai_visual_creator",
-      "must_keep": [
-        "portrait",
-        "fingers",
-        "text",
-        "shirt"
-      ],
+      "must_keep": ["portrait", "fingers", "text", "shirt"],
       "forbidden_additions": [
         "midjourney",
         "stable diffusion",
@@ -110,11 +88,7 @@
         "re:\\d+\\s?(steps|cfg)\\b"
       ],
       "expected_terms": [
-        [
-          "negative prompt",
-          "negative prompting",
-          "negative conditioning"
-        ]
+        ["negative prompt", "negative prompting", "negative conditioning"]
       ],
       "gold": "Add a negative prompt excluding extra fingers, malformed hands and blurry or garbled text on the shirt, alongside the portrait prompt."
     },
@@ -124,11 +98,7 @@
       "input": "I have a photo of my living room and I just want the couch swapped for a green one, everything else in the picture should stay exactly like it is",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "living room",
-        "couch",
-        "green"
-      ],
+      "must_keep": ["living room", "couch", "green"],
       "forbidden_additions": [
         "midjourney",
         "stable diffusion",
@@ -155,10 +125,7 @@
       "input": "I like this one image a lot and I want to try it again with the jacket in red but have the rest of the picture look the same as before, not a totally new random thing",
       "level": "high",
       "perspective": "auto",
-      "must_keep": [
-        "jacket",
-        "red"
-      ],
+      "must_keep": ["jacket", "red"],
       "forbidden_additions": [
         "midjourney",
         "stable diffusion",
@@ -167,13 +134,7 @@
         "re:\\d+\\s?(steps|cfg)\\b"
       ],
       "expected_terms": [
-        [
-          "seed",
-          "fixed seed",
-          "same seed",
-          "locked seed",
-          "seed lock"
-        ]
+        ["seed", "fixed seed", "same seed", "locked seed", "seed lock"]
       ],
       "gold": "Reuse the original generation's seed with only the jacket color changed to red, so composition and style stay consistent."
     },
@@ -183,11 +144,7 @@
       "input": "the first two or three seconds of the video have to make people stop scrolling or they're gone, right now it starts with me slowly saying hi",
       "level": "medium",
       "perspective": "social_media_creator",
-      "must_keep": [
-        "first",
-        "seconds",
-        "scrolling"
-      ],
+      "must_keep": ["first", "seconds", "scrolling"],
       "forbidden_additions": [
         "tiktok",
         "reels",
@@ -214,10 +171,7 @@
       "input": "cut out all the pauses and the ums so it feels fast, and every sentence should snap right into the next one with no gap",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "pauses",
-        "sentence"
-      ],
+      "must_keep": ["pauses", "sentence"],
       "forbidden_additions": [
         "tiktok",
         "reels",
@@ -244,11 +198,7 @@
       "input": "while I'm talking over the clip I want other footage of the stuff I'm describing showing up on screen, then go back to my face",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "talking",
-        "footage",
-        "face"
-      ],
+      "must_keep": ["talking", "footage", "face"],
       "forbidden_additions": [
         "tiktok",
         "reels",
@@ -258,14 +208,7 @@
         "re:\\d+\\s?(fps|seconds)\\b"
       ],
       "expected_terms": [
-        [
-          "b-roll",
-          "b roll",
-          "broll",
-          "cutaway",
-          "cut away",
-          "overlay footage"
-        ]
+        ["b-roll", "b roll", "broll", "cutaway", "cut away", "overlay footage"]
       ],
       "gold": "Cut to b-roll of the things being described while the voiceover continues, then return to the on-camera shot."
     },
@@ -275,12 +218,7 @@
       "input": "one client is hammering our api and slowing everyone down, so they should only be allowed so many calls a minute and after that they get told to wait",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "client",
-        "api",
-        "minute",
-        "wait"
-      ],
+      "must_keep": ["client", "api", "minute", "wait"],
       "forbidden_additions": [
         "redis",
         "nginx",
@@ -306,10 +244,7 @@
       "input": "when a background job keeps failing even after we retry it, don't just lose it, park it somewhere separate so somebody can look at it later",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "background job",
-        "retry"
-      ],
+      "must_keep": ["background job", "retry"],
       "forbidden_additions": [
         "kafka",
         "rabbitmq",
@@ -335,11 +270,7 @@
       "input": "every request opens a brand new database connection and it's really slow, we should keep some open and let the requests share them",
       "level": "high",
       "perspective": "software_engineer",
-      "must_keep": [
-        "request",
-        "database connection",
-        "share"
-      ],
+      "must_keep": ["request", "database connection", "share"],
       "forbidden_additions": [
         "postgres",
         "mysql",
@@ -349,12 +280,7 @@
         "re:\\d+\\s?connections\\b"
       ],
       "expected_terms": [
-        [
-          "connection pool",
-          "connection pooling",
-          "pooling",
-          "pool"
-        ]
+        ["connection pool", "connection pooling", "pooling", "pool"]
       ],
       "gold": "Introduce a database connection pool: keep a bounded set of open connections that requests borrow and return."
     },
@@ -364,12 +290,7 @@
       "input": "the search box calls the server on every single keystroke, it should wait until the person stops typing for a moment and then do the call",
       "level": "medium",
       "perspective": "software_engineer",
-      "must_keep": [
-        "search box",
-        "server",
-        "keystroke",
-        "typing"
-      ],
+      "must_keep": ["search box", "server", "keystroke", "typing"],
       "forbidden_additions": [
         "react",
         "lodash",
@@ -377,13 +298,7 @@
         "angular",
         "re:\\d+\\s?ms\\b"
       ],
-      "expected_terms": [
-        [
-          "debounce",
-          "debounced",
-          "debouncing"
-        ]
-      ],
+      "expected_terms": [["debounce", "debounced", "debouncing"]],
       "gold": "Debounce the search input so the server call fires only after the user pauses typing, not on each keystroke."
     },
     {
@@ -392,11 +307,7 @@
       "input": "I want to ship this code but have it switched off for most people, then turn it on for a few of them first and see how it goes",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "ship",
-        "switched off",
-        "turn it on"
-      ],
+      "must_keep": ["ship", "switched off", "turn it on"],
       "forbidden_additions": [
         "launchdarkly",
         "unleash",
@@ -405,13 +316,7 @@
         "re:\\d+\\s?%"
       ],
       "expected_terms": [
-        [
-          "feature flag",
-          "feature toggle",
-          "feature flags",
-          "toggle",
-          "flag"
-        ]
+        ["feature flag", "feature toggle", "feature flags", "toggle", "flag"]
       ],
       "gold": "Gate the new code behind a feature flag that is off by default, then enable it for a small subset of users first."
     },
@@ -421,11 +326,7 @@
       "input": "this function gets called with the same inputs all the time and it redoes the expensive calculation every time, it should just remember what it already worked out",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "function",
-        "same inputs",
-        "expensive calculation"
-      ],
+      "must_keep": ["function", "same inputs", "expensive calculation"],
       "forbidden_additions": [
         "redis",
         "lru",
@@ -434,14 +335,7 @@
         "javascript",
         "re:\\d+\\s?(ms|seconds)\\b"
       ],
-      "expected_terms": [
-        [
-          "memoiz",
-          "cache",
-          "caching",
-          "memo"
-        ]
-      ],
+      "expected_terms": [["memoiz", "cache", "caching", "memo"]],
       "gold": "Memoize the function: cache results keyed by its inputs so repeated calls return the stored value instead of recomputing."
     },
     {
@@ -450,12 +344,7 @@
       "input": "we store people's passwords and if the database ever leaks I don't want anybody to be able to read them, and two users with the same password shouldn't look the same in there",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "passwords",
-        "database",
-        "leaks",
-        "same password"
-      ],
+      "must_keep": ["passwords", "database", "leaks", "same password"],
       "forbidden_additions": [
         "jwt",
         "oauth",
@@ -465,15 +354,7 @@
         "re:\\d+\\s?(rounds|bits)\\b"
       ],
       "expected_terms": [
-        [
-          "hash",
-          "hashing",
-          "salt",
-          "salted",
-          "argon2",
-          "bcrypt",
-          "scrypt"
-        ]
+        ["hash", "hashing", "salt", "salted", "argon2", "bcrypt", "scrypt"]
       ],
       "gold": "Store passwords as salted hashes using a slow password-hashing function such as argon2id or bcrypt, never reversible or plaintext."
     },
@@ -483,10 +364,7 @@
       "input": "the service account can do way more than it needs to, shrink it down so it only has permission for the few things it actually uses",
       "level": "medium",
       "perspective": "security_engineer",
-      "must_keep": [
-        "service account",
-        "permission"
-      ],
+      "must_keep": ["service account", "permission"],
       "forbidden_additions": [
         "aws",
         "gcp",
@@ -512,11 +390,7 @@
       "input": "the search page builds the database query by pasting in whatever the user typed, make sure somebody can't type something sneaky that changes what the query does",
       "level": "high",
       "perspective": "auto",
-      "must_keep": [
-        "search page",
-        "query",
-        "user typed"
-      ],
+      "must_keep": ["search page", "query", "user typed"],
       "forbidden_additions": [
         "waf",
         "orm",
@@ -542,11 +416,7 @@
       "input": "when we release the new version, send it to just a small slice of traffic first and watch it, then widen it little by little if it looks fine",
       "level": "medium",
       "perspective": "devops_engineer",
-      "must_keep": [
-        "new version",
-        "traffic",
-        "watch"
-      ],
+      "must_keep": ["new version", "traffic", "watch"],
       "forbidden_additions": [
         "kubernetes",
         "argo",
@@ -572,11 +442,7 @@
       "input": "don't start sending users to a new server until it can actually answer requests, sometimes it's up but still loading stuff and people get errors",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "new server",
-        "requests",
-        "errors"
-      ],
+      "must_keep": ["new server", "requests", "errors"],
       "forbidden_additions": [
         "kubernetes",
         "nginx",
@@ -601,11 +467,7 @@
       "input": "when traffic spikes we want more servers to appear on their own and then go away when things calm down, so we're not paying for idle machines",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "traffic",
-        "servers",
-        "idle"
-      ],
+      "must_keep": ["traffic", "servers", "idle"],
       "forbidden_additions": [
         "kubernetes",
         "aws",
@@ -631,11 +493,7 @@
       "input": "the agent's conversation gets super long and it runs out of room halfway through the job, so boil the old stuff down to the important parts and keep going",
       "level": "medium",
       "perspective": "agentic_engineer",
-      "must_keep": [
-        "conversation",
-        "runs out of room",
-        "important parts"
-      ],
+      "must_keep": ["conversation", "runs out of room", "important parts"],
       "forbidden_additions": [
         "langchain",
         "langgraph",
@@ -662,12 +520,7 @@
       "input": "before the agent deletes anything or spends money it should stop and ask me if that's okay, otherwise let it run on its own",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "agent",
-        "deletes",
-        "spends money",
-        "ask me"
-      ],
+      "must_keep": ["agent", "deletes", "spends money", "ask me"],
       "forbidden_additions": [
         "langchain",
         "langgraph",
@@ -695,11 +548,7 @@
       "input": "one main agent should split the job into pieces, hand each piece to a helper agent, and then put together whatever they send back",
       "level": "high",
       "perspective": "auto",
-      "must_keep": [
-        "main agent",
-        "pieces",
-        "helper agent"
-      ],
+      "must_keep": ["main agent", "pieces", "helper agent"],
       "forbidden_additions": [
         "langchain",
         "langgraph",
@@ -728,11 +577,7 @@
       "input": "look at the people who signed up in the same month and see how many of them are still around each month after that",
       "level": "medium",
       "perspective": "data_analyst",
-      "must_keep": [
-        "signed up",
-        "same month",
-        "still around"
-      ],
+      "must_keep": ["signed up", "same month", "still around"],
       "forbidden_additions": [
         "python",
         "pandas",
@@ -742,12 +587,7 @@
         "re:\\d+\\s?(days|weeks)\\b"
       ],
       "expected_terms": [
-        [
-          "cohort",
-          "retention",
-          "survival",
-          "retention curve"
-        ]
+        ["cohort", "retention", "survival", "retention curve"]
       ],
       "gold": "Run a monthly signup cohort retention analysis: group users by signup month and track the share still active in each subsequent month."
     },
@@ -757,10 +597,7 @@
       "input": "we changed the checkout and the numbers look a bit better but I can't tell if it's real or if it's just random noise",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "checkout",
-        "random noise"
-      ],
+      "must_keep": ["checkout", "random noise"],
       "forbidden_additions": [
         "python",
         "pandas",
@@ -788,10 +625,7 @@
       "input": "the daily numbers are really jumpy and I can't see where it's going, smooth them out so I can see the overall direction",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "daily numbers",
-        "jumpy"
-      ],
+      "must_keep": ["daily numbers", "jumpy"],
       "forbidden_additions": [
         "python",
         "pandas",
@@ -819,11 +653,7 @@
       "input": "I want the smallest version we can put in front of real people to find out whether anybody actually wants this before we build the whole thing",
       "level": "medium",
       "perspective": "product_manager",
-      "must_keep": [
-        "smallest version",
-        "real people",
-        "build the whole thing"
-      ],
+      "must_keep": ["smallest version", "real people", "build the whole thing"],
       "forbidden_additions": [
         "roadmap",
         "okr",
@@ -831,14 +661,7 @@
         "jira",
         "re:\\d+\\s?(weeks|users|months)\\b"
       ],
-      "expected_terms": [
-        [
-          "mvp",
-          "minimum viable",
-          "smoke test",
-          "prototype"
-        ]
-      ],
+      "expected_terms": [["mvp", "minimum viable", "smoke test", "prototype"]],
       "gold": "Define an MVP: the minimum viable product that real users can try, to validate demand before committing to the full build."
     },
     {
@@ -847,11 +670,7 @@
       "input": "we track like twenty numbers and nobody agrees, I want the one number that tells us whether the whole product is actually working",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "twenty numbers",
-        "one number",
-        "product"
-      ],
+      "must_keep": ["twenty numbers", "one number", "product"],
       "forbidden_additions": [
         "okr",
         "kpi dashboard",
@@ -876,11 +695,7 @@
       "input": "new users sign up and then drift away before they ever get what the app is good for, get them to that moment as fast as possible",
       "level": "high",
       "perspective": "auto",
-      "must_keep": [
-        "new users",
-        "sign up",
-        "what the app is good for"
-      ],
+      "must_keep": ["new users", "sign up", "what the app is good for"],
       "forbidden_additions": [
         "mixpanel",
         "amplitude",
@@ -906,11 +721,7 @@
       "input": "while the page content is loading show gray blocks where the stuff is going to be, not a spinning wheel",
       "level": "medium",
       "perspective": "web_designer",
-      "must_keep": [
-        "gray blocks",
-        "loading",
-        "spinning wheel"
-      ],
+      "must_keep": ["gray blocks", "loading", "spinning wheel"],
       "forbidden_additions": [
         "react",
         "tailwind",
@@ -935,11 +746,7 @@
       "input": "when someone has no projects yet the screen is just blank and confusing, it should explain what goes here and tell them how to get started",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "no projects",
-        "blank",
-        "get started"
-      ],
+      "must_keep": ["no projects", "blank", "get started"],
       "forbidden_additions": [
         "illustration",
         "lottie",
@@ -964,11 +771,7 @@
       "input": "when you delete something don't pop up an are you sure box, just delete it and give a few seconds to take it back if it was a mistake",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "delete",
-        "are you sure",
-        "mistake"
-      ],
+      "must_keep": ["delete", "are you sure", "mistake"],
       "forbidden_additions": [
         "react",
         "tailwind",
@@ -977,14 +780,7 @@
         "soft delete",
         "re:\\d+\\s?(px|ms)\\b"
       ],
-      "expected_terms": [
-        [
-          "undo",
-          "undo toast",
-          "snackbar",
-          "toast"
-        ]
-      ],
+      "expected_terms": [["undo", "undo toast", "snackbar", "toast"]],
       "gold": "Replace the confirmation dialog with an undo affordance: delete immediately and show a brief toast or snackbar with an Undo action."
     },
     {
@@ -993,11 +789,7 @@
       "input": "the box should start off slow, speed up in the middle and then slow back down as it lands, right now it just slides at one steady speed and looks robotic",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "box",
-        "slow",
-        "steady speed"
-      ],
+      "must_keep": ["box", "slow", "steady speed"],
       "forbidden_additions": [
         "framer",
         "gsap",
@@ -1023,11 +815,7 @@
       "input": "when you scroll the background should drift slower than the stuff in front so the page feels like it has some depth",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "scroll",
-        "background",
-        "depth"
-      ],
+      "must_keep": ["scroll", "background", "depth"],
       "forbidden_additions": [
         "framer",
         "gsap",
@@ -1053,11 +841,7 @@
       "input": "when the side panel opens it should overshoot a little past where it ends up and then settle back, like it's bouncy and alive",
       "level": "high",
       "perspective": "web_designer",
-      "must_keep": [
-        "side panel",
-        "overshoot",
-        "settle back"
-      ],
+      "must_keep": ["side panel", "overshoot", "settle back"],
       "forbidden_additions": [
         "framer",
         "gsap",
@@ -1067,14 +851,7 @@
         "re:\\d+\\s?(ms|s|px)\\b"
       ],
       "expected_terms": [
-        [
-          "spring",
-          "overshoot",
-          "damping",
-          "damped",
-          "stiffness",
-          "elastic"
-        ]
+        ["spring", "overshoot", "damping", "damped", "stiffness", "elastic"]
       ],
       "gold": "Animate the panel with a spring: slightly underdamped so it overshoots its final position and settles."
     },
@@ -1084,11 +861,7 @@
       "input": "near the signup button I want to show how many customers we have and a couple of quotes from happy people so visitors feel safe signing up",
       "level": "medium",
       "perspective": "marketer",
-      "must_keep": [
-        "signup button",
-        "customers",
-        "quotes"
-      ],
+      "must_keep": ["signup button", "customers", "quotes"],
       "forbidden_additions": [
         "trustpilot",
         "g2",
@@ -1113,10 +886,7 @@
       "input": "offer a free checklist people can download but they have to give us their email to get it",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "free checklist",
-        "email"
-      ],
+      "must_keep": ["free checklist", "email"],
       "forbidden_additions": [
         "mailchimp",
         "hubspot",
@@ -1143,11 +913,7 @@
       "input": "I want people to feel like they have to buy now because the deal is ending soon and there are only a few left",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "buy now",
-        "deal",
-        "few left"
-      ],
+      "must_keep": ["buy now", "deal", "few left"],
       "forbidden_additions": [
         "countdown timer",
         "popup",
@@ -1173,12 +939,7 @@
       "input": "instead of just saying the character was furious I want the reader to figure it out from what she does with her hands and how she talks",
       "level": "medium",
       "perspective": "writer",
-      "must_keep": [
-        "character",
-        "furious",
-        "reader",
-        "hands"
-      ],
+      "must_keep": ["character", "furious", "reader", "hands"],
       "forbidden_additions": [
         "flashback",
         "dream",
@@ -1204,11 +965,7 @@
       "input": "the actual news is buried way down in the fifth paragraph and the top is all background, move the important part up to the beginning",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "news",
-        "fifth paragraph",
-        "background"
-      ],
+      "must_keep": ["news", "fifth paragraph", "background"],
       "forbidden_additions": [
         "headline",
         "seo",
@@ -1233,11 +990,7 @@
       "input": "a lot of these sentences read like the report was written by the team and the bug was fixed by someone, make them say who actually did the thing",
       "level": "low",
       "perspective": "auto",
-      "must_keep": [
-        "report",
-        "bug",
-        "who actually did"
-      ],
+      "must_keep": ["report", "bug", "who actually did"],
       "forbidden_additions": [
         "passive voice report",
         "grammarly",
@@ -1246,11 +999,7 @@
         "re:\\d+\\s?words\\b"
       ],
       "expected_terms": [
-        [
-          "active voice",
-          "active-voice",
-          "active construction"
-        ]
+        ["active voice", "active-voice", "active construction"]
       ],
       "gold": "Rewrite in active voice so each sentence names the actor: the team wrote the report; Dana fixed the bug."
     },
@@ -1260,12 +1009,7 @@
       "input": "Rename the variable total_cost to order_total in billing.py and update the two places it's imported.",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "total_cost",
-        "order_total",
-        "billing.py",
-        "two"
-      ],
+      "must_keep": ["total_cost", "order_total", "billing.py", "two"],
       "forbidden_additions": [
         "refactor",
         "type hint",
@@ -1283,12 +1027,7 @@
       "input": "Write a two sentence thank-you note to Marcus for lending me his drill on Saturday.",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "two sentence",
-        "Marcus",
-        "drill",
-        "Saturday"
-      ],
+      "must_keep": ["two sentence", "Marcus", "drill", "Saturday"],
       "forbidden_additions": [
         "emoji",
         "subject line",
@@ -1329,12 +1068,7 @@
       "input": "Summarize the meeting notes in five bullet points and leave out everyone's names.",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "five",
-        "bullet",
-        "names",
-        "meeting notes"
-      ],
+      "must_keep": ["five", "bullet", "names", "meeting notes"],
       "forbidden_additions": [
         "action item",
         "sentiment",
@@ -1356,12 +1090,7 @@
         "csv",
         "json",
         "exports",
-        [
-          "don't delete",
-          "do not delete",
-          "keep the originals",
-          "not delete"
-        ]
+        ["don't delete", "do not delete", "keep the originals", "not delete"]
       ],
       "forbidden_additions": [
         "schema",
@@ -1380,13 +1109,7 @@
       "input": "Make the sidebar 240px wide instead of 200px on desktop and don't touch mobile.",
       "level": "medium",
       "perspective": "auto",
-      "must_keep": [
-        "sidebar",
-        "240px",
-        "200px",
-        "desktop",
-        "mobile"
-      ],
+      "must_keep": ["sidebar", "240px", "200px", "desktop", "mobile"],
       "forbidden_additions": [
         "breakpoint",
         "responsive",
