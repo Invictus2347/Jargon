@@ -397,7 +397,7 @@
       "change* database* structure*",
       "add column*",
       "rename* column*",
-      "migration*",
+      "database~migration*",
       "alter* table*",
       "change* the shape* of stored* data*"
     ],

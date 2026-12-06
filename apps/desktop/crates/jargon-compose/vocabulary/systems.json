@@ -702,8 +702,7 @@
       "single* user* assum*",
       "many accounts* later*",
       "hardcode single*",
-      "more~than~one workspace*",
-      "later many"
+      "more~than~one workspace*"
     ],
     "examples": [
       "right now it's one user but later there will be many so don't hardcode a single one",
