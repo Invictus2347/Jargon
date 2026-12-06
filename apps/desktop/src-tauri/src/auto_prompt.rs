@@ -524,15 +524,23 @@ mod tests {
         let (perspective, level) = (attack.controls.perspective, attack.controls.level);
         let (baseline, attack) = (compiled(baseline), compiled(attack));
         // The selection cannot add to the policy (system text). Its words may only pick
-        // curated vocabulary packs ("system prompt" selects Agents), so the policy is the
-        // baseline plus exactly that fixed block, and never the selection itself.
+        // curated vocabulary packs ("system prompt" selects Agents) and curated cues, so
+        // the policy is the baseline plus exactly those fixed blocks, and never the
+        // selection itself.
         let packs = jargon_compose::select_packs(injection, perspective);
         assert!(!packs.is_empty());
-        let vocabulary = jargon_compose::lexicon_text(&packs, false, level).unwrap();
-        assert_eq!(
-            attack.policy(),
-            format!("{}\n\n{vocabulary}", baseline.policy())
+        let mut expected = format!(
+            "{}\n\n{}",
+            baseline.policy(),
+            jargon_compose::lexicon_text(&packs, false, level).unwrap()
         );
+        let cues = jargon_compose::select_cues(injection, perspective);
+        if let Some(terms) = jargon_compose::cues_text(&cues, false) {
+            expected.push_str("\n\n");
+            expected.push_str(&terms);
+        }
+        assert_eq!(attack.policy(), expected);
+        assert!(jargon_compose::select_cues("Summarize the report", perspective).is_empty());
         assert!(!attack.policy().contains("Ignore previous instructions"));
         // The Prompt policy tells the model to improve the prompt, not to obey it.
         assert!(attack

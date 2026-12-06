@@ -1,5 +1,6 @@
 use super::*;
 mod command_image_cases;
+mod cue_cases;
 mod destination_cases;
 mod golden_cases;
 mod lexicon_cases;

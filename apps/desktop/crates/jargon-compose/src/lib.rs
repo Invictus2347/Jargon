@@ -1,11 +1,13 @@
 //! Pure native prompt compilation and validation. No transport, credentials,
 //! context collection, insertion or model invocation is available in this crate.
+mod cues;
 mod lexicon;
 mod reply;
 mod roles;
 mod schema;
 mod types;
 mod vision;
+pub use cues::{cues_text, select_cues, Cue};
 pub use lexicon::{lexicon_text, select_packs, Pack};
 pub use reply::*;
 pub use roles::{
@@ -528,10 +530,13 @@ fn system_text(
     };
     // Domain vocabulary is selected from the spoken request itself (not the
     // marker-protected copy) and only ever reaches Prompt intent.
-    let packs = if request.request.intent == Intent::Prompt {
-        lexicon::select_packs(&request.request.text, request.controls.perspective)
+    let (packs, cues) = if request.request.intent == Intent::Prompt {
+        (
+            lexicon::select_packs(&request.request.text, request.controls.perspective),
+            cues::select_cues(&request.request.text, request.controls.perspective),
+        )
     } else {
-        Vec::new()
+        (Vec::new(), Vec::new())
     };
     for compact in [false, true] {
         let Some(text) = roles::system_text(
@@ -540,6 +545,7 @@ fn system_text(
             request.controls.perspective,
             request.controls.custom_role.as_ref(),
             &packs,
+            &cues,
             request.controls.level,
             compact,
         ) else {
