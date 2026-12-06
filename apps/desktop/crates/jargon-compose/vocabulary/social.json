@@ -1,1 +1,651 @@
-[]
+[
+  {
+    "term": "hook",
+    "means": "the first 1-3 seconds designed to stop the scroll and promise a reason to keep watching",
+    "when": [
+      "hook~viewers",
+      "grab* attention first~few~seconds",
+      "first~three~seconds",
+      "first~3~seconds",
+      "stop* the~scroll",
+      "scroll~stopp*",
+      "opening~line video*",
+      "strong~opening video*",
+      "hook~viewers",
+      "opening~hook",
+      "video~hook",
+      "reel~hook"
+    ],
+    "unless": [],
+    "examples": [
+      "i want the first few seconds of the video to grab attention and stop the scroll",
+      "give my reel an opening that stops the scroll"
+    ],
+    "non_examples": [
+      "the opening line of my cover letter should be warmer"
+    ]
+  },
+  {
+    "term": "pattern interrupt",
+    "means": "a sudden change in visual, sound, or pace that wins attention back",
+    "when": [
+      "pattern~interrupt",
+      "pattern~break",
+      "visual~change every~few~seconds",
+      "sudden~change video*"
+    ],
+    "unless": [],
+    "examples": [
+      "add a pattern interrupt partway through so people don't tune out",
+      "change something every few seconds so viewers don't drift, a sudden change in the video"
+    ],
+    "non_examples": [
+      "interrupt the build when the pattern in the log file matches"
+    ]
+  },
+  {
+    "term": "retention",
+    "means": "how much of a video viewers keep watching, shown as a retention curve",
+    "when": [
+      "audience~retention",
+      "viewer~retention",
+      "retention~curve",
+      "retention~graph",
+      "people* drop* off video*",
+      "viewers* drop* off",
+      "drop~off video*",
+      "keep* people~watching",
+      "keep* viewers~watching",
+      "stay* till~the~end video*"
+    ],
+    "unless": [
+      "customer*",
+      "employee*",
+      "churn*",
+      "subscription*"
+    ],
+    "examples": [
+      "people drop off in the middle of my videos, how do i keep them watching",
+      "check the retention curve and fix where viewers leave"
+    ],
+    "non_examples": [
+      "improve customer retention for our monthly subscription app"
+    ]
+  },
+  {
+    "term": "watch time",
+    "means": "total time viewers spend watching, a signal platforms rank on",
+    "when": [
+      "watch~time",
+      "average~view~duration",
+      "view~duration",
+      "average~watch~time",
+      "watch* through~rate",
+      "completion~rate video*",
+      "watch~through"
+    ],
+    "unless": [],
+    "examples": [
+      "i want a higher average watch time so the platform pushes it",
+      "boost average view duration on my youtube videos"
+    ],
+    "non_examples": [
+      "track the time spent on the checkout page"
+    ]
+  },
+  {
+    "term": "CTA (call to action)",
+    "means": "a clear line telling viewers the one thing to do next, such as follow or click",
+    "when": [
+      "call~to~action",
+      "cta",
+      "end* telling~viewers~to",
+      "tell* people~to follow",
+      "ask* people~to follow",
+      "end~screen",
+      "tell* them~to~subscribe"
+    ],
+    "unless": [],
+    "examples": [
+      "at the end tell people to follow for part two",
+      "finish with a clear call to action to click the link in bio"
+    ],
+    "non_examples": [
+      "tell the user to confirm the email address on signup"
+    ]
+  },
+  {
+    "term": "burned-in captions",
+    "means": "subtitles rendered into the video pixels so they show on every platform",
+    "when": [
+      "burned~in~caption*",
+      "burned~in~subtitle*",
+      "burned~in",
+      "hardcoded~caption*",
+      "hardcoded~subtitle*",
+      "captions~on~screen",
+      "subtitles~on~screen",
+      "word~by~word~caption*",
+      "karaoke~caption*",
+      "animated~caption*",
+      "captions~on~the~video",
+      "subtitles~on~the~video",
+      "on~screen~text",
+      "text~overlay* video*",
+      "text~on~the~video"
+    ],
+    "unless": [
+      "accessib*"
+    ],
+    "examples": [
+      "put the captions on the video itself, word by word as they're spoken",
+      "add burned in subtitles so people can watch on mute"
+    ],
+    "non_examples": [
+      "burn the disk image onto a usb for the machine"
+    ]
+  },
+  {
+    "term": "jump cut",
+    "means": "an abrupt cut within one shot that removes pauses and keeps pace fast",
+    "when": [
+      "jump~cut",
+      "jump~cuts",
+      "cut~out~pauses",
+      "cut* out~the~pauses",
+      "remove* pauses video*",
+      "tighten* pacing video*",
+      "cut* dead~air",
+      "remove* dead~air",
+      "cut* the~ums",
+      "remove* ums"
+    ],
+    "unless": [],
+    "examples": [
+      "cut out the pauses and the ums so it moves fast",
+      "use jump cuts to keep the pacing tight"
+    ],
+    "non_examples": [
+      "cut out the pause in the song at the end of the playlist"
+    ]
+  },
+  {
+    "term": "B-roll",
+    "means": "supplementary footage laid over the main shot to illustrate or cover cuts",
+    "when": [
+      "b~roll",
+      "broll",
+      "extra~footage over*",
+      "cutaway* footage",
+      "cover* cuts footage",
+      "footage* over~my~voice",
+      "footage* over~the~talking",
+      "visuals* over~my~voice",
+      "visuals* over~the~talking"
+    ],
+    "unless": [],
+    "examples": [
+      "add some extra footage over the talking so it isn't just my face",
+      "use b roll while i explain the steps"
+    ],
+    "non_examples": [
+      "add a roll of cinnamon bread to the bakery menu"
+    ]
+  },
+  {
+    "term": "UGC style",
+    "means": "user-generated content look: filmed on a phone, casual, as if by a real customer",
+    "when": [
+      "ugc",
+      "user~generated~content",
+      "looks~like~a~real~customer",
+      "feel* like~a~real~person* video*",
+      "filmed~on~a~phone",
+      "shot~on~a~phone",
+      "authentic~phone~video",
+      "raw~phone~video",
+      "real~customer~video*",
+      "customer~review~video*"
+    ],
+    "unless": [],
+    "examples": [
+      "make the ad look like it was shot on a phone by a real customer",
+      "i want ugc style videos for the product"
+    ],
+    "non_examples": [
+      "add a review queue to the admin panel"
+    ]
+  },
+  {
+    "term": "talking head",
+    "means": "a person speaking directly to camera, often a close-framed single shot",
+    "when": [
+      "talking~head",
+      "talking~heads",
+      "speak* straight~to~camera",
+      "speak* directly~to~camera",
+      "speak* to~camera",
+      "looking~at~the~camera",
+      "face~to~camera",
+      "selfie~style video*",
+      "facecam",
+      "face~cam"
+    ],
+    "unless": [],
+    "examples": [
+      "just me looking at the camera and explaining it",
+      "a talking head video where she speaks straight to camera"
+    ],
+    "non_examples": [
+      "add a talking points slide to the deck"
+    ]
+  },
+  {
+    "term": "9:16 vertical video",
+    "means": "the full-screen portrait ratio used by Reels, TikTok and Shorts",
+    "when": [
+      "9~16",
+      "vertical~video",
+      "vertical~format",
+      "vertical~reel*",
+      "full~screen~vertical",
+      "portrait~video",
+      "tiktok~format",
+      "reels~format",
+      "shorts~format",
+      "phone~format~video"
+    ],
+    "unless": [],
+    "examples": [
+      "make this a full screen vertical video for reels",
+      "export it at 9:16 for tiktok and shorts"
+    ],
+    "non_examples": [
+      "make the page layout vertical on the mobile site"
+    ]
+  },
+  {
+    "term": "trending sound",
+    "means": "popular audio many posts reuse, which can boost reach",
+    "when": [
+      "trending~sound",
+      "trending~audio",
+      "trending~song",
+      "popular~sound",
+      "viral~sound",
+      "viral~audio",
+      "popular~audio",
+      "trending~music",
+      "use* a~trend",
+      "ride* a~trend",
+      "hop* on~the~trend",
+      "trend~format"
+    ],
+    "unless": [],
+    "examples": [
+      "use the popular audio everyone is using right now",
+      "hop on the trend with a viral sound"
+    ],
+    "non_examples": [
+      "the trend line in the sales chart is going up"
+    ]
+  },
+  {
+    "term": "content pillars",
+    "means": "3-5 recurring themes an account consistently posts about",
+    "when": [
+      "content~pillar",
+      "content~pillars",
+      "recurring~themes",
+      "recurring~topics account*",
+      "topics* i~post~about",
+      "what~to~post~about",
+      "themes* my~account",
+      "main~topics account*",
+      "content~buckets",
+      "content~themes"
+    ],
+    "unless": [],
+    "examples": [
+      "figure out the main topics my account should keep posting about",
+      "set my content pillars for the brand"
+    ],
+    "non_examples": [
+      "the pillars of the bridge need an inspection report"
+    ]
+  },
+  {
+    "term": "posting cadence",
+    "means": "how often and when you post, kept consistent",
+    "when": [
+      "posting~cadence",
+      "posting~schedule",
+      "post* how~often",
+      "how~often* post*",
+      "how~often~to~post",
+      "post* every~day",
+      "post* three~times~a~week",
+      "posting~frequency",
+      "content~calendar",
+      "posting~consisten*"
+    ],
+    "unless": [],
+    "examples": [
+      "how often should i post and what days",
+      "set a posting schedule that i can keep up with"
+    ],
+    "non_examples": [
+      "how often should i water the plants"
+    ]
+  },
+  {
+    "term": "thumbnail",
+    "means": "the still cover image that decides whether people tap",
+    "when": [
+      "thumbnail",
+      "thumbnails",
+      "cover~image video*",
+      "cover~photo video*",
+      "video~cover",
+      "click* image video*",
+      "image* people~click video*",
+      "youtube~cover"
+    ],
+    "unless": [
+      "thumbnail~size*",
+      "image~thumbnail~grid*",
+      "gallery*",
+      "upload*"
+    ],
+    "examples": [
+      "design the image people see before they click the video",
+      "make a stronger thumbnail for my youtube video"
+    ],
+    "non_examples": [
+      "resize the thumbnail grid in the photo gallery upload"
+    ]
+  },
+  {
+    "term": "open loop",
+    "means": "a question or tease raised early and paid off later to hold attention",
+    "when": [
+      "open~loop",
+      "open~loops",
+      "cliffhanger",
+      "tease* then~pay~off",
+      "tease* something~for~later",
+      "save* the~answer~for~later",
+      "make* people~wait~for~the~answer",
+      "unanswered~question video*",
+      "curiosity~gap",
+      "hold~back~the~answer video*",
+      "hold~back~the~answer until~the~end"
+    ],
+    "unless": [
+      "file*",
+      "socket*",
+      "loop~over*",
+      "array*"
+    ],
+    "examples": [
+      "raise a curiosity gap at the start and hold back the answer until the end",
+      "use an open loop so people keep watching"
+    ],
+    "non_examples": [
+      "close the open loop over the array of files in the script"
+    ]
+  },
+  {
+    "term": "payoff",
+    "means": "the reward at the end that delivers on the hook's promise",
+    "when": [
+      "payoff",
+      "pay~off~the~hook",
+      "deliver* on~the~hook",
+      "deliver* on~the~promise~of~the~hook",
+      "reward* viewers* at~the~end",
+      "satisfying~ending video*",
+      "end* with~a~reveal",
+      "big~reveal video*",
+      "payoff~video*",
+      "video* payoff"
+    ],
+    "unless": [
+      "pay~off~debt*",
+      "loan*",
+      "mortgage*"
+    ],
+    "examples": [
+      "the video needs a payoff that delivers on the hook",
+      "end with a big reveal video viewers will love"
+    ],
+    "non_examples": [
+      "plan how to pay off my credit card"
+    ]
+  },
+  {
+    "term": "duet / stitch",
+    "means": "reply formats that place your clip beside or after another creator's",
+    "when": [
+      "duet",
+      "stitch~video*",
+      "stitch~their",
+      "stitch~with",
+      "react* to~their~video",
+      "reaction~video",
+      "side~by~side~with~their~video",
+      "reaction~video* mine",
+      "react* video* mine"
+    ],
+    "unless": [
+      "git*",
+      "sew*",
+      "knit*",
+      "image*",
+      "panorama*",
+      "photo*"
+    ],
+    "examples": [
+      "react to their video with mine, a reaction video next to it",
+      "make a stitch video of their clip and add my answer"
+    ],
+    "non_examples": [
+      "stitch the panorama photos together"
+    ]
+  },
+  {
+    "term": "carousel",
+    "means": "a multi-slide swipeable post, strong for saves and shares",
+    "when": [
+      "carousel",
+      "swipe* post*",
+      "swipeable",
+      "multi~slide post*",
+      "slideshow~post*",
+      "multiple~slides~instagram",
+      "swipe~through~slides",
+      "slide~post"
+    ],
+    "unless": [
+      "hero*",
+      "homepage*",
+      "website*",
+      "component*",
+      "image~slider*",
+      "react*",
+      "css*"
+    ],
+    "examples": [
+      "make a swipeable post with several slides for instagram",
+      "turn this into a carousel people will save"
+    ],
+    "non_examples": [
+      "add a carousel component to the homepage hero in react"
+    ]
+  },
+  {
+    "term": "engagement bait",
+    "means": "posts begging for likes or comments, which platforms can downrank",
+    "when": [
+      "engagement~bait",
+      "like~bait",
+      "comment~bait",
+      "follow~bait",
+      "ask* for~likes",
+      "ask* for~comments",
+      "beg* for~likes",
+      "tag~a~friend",
+      "share~if~you~agree",
+      "like~and~share~to"
+    ],
+    "unless": [],
+    "examples": [
+      "i want a line that says tag a friend and comment below",
+      "ask for likes so the post does well"
+    ],
+    "non_examples": [
+      "tag the release commit with the version number"
+    ]
+  },
+  {
+    "term": "social proof",
+    "means": "evidence that others trust or use it, such as reviews, counts, or testimonials",
+    "when": [
+      "social~proof",
+      "testimonial* video*",
+      "customer~reviews~in~the~video",
+      "show* real~reviews",
+      "show* review* on~screen",
+      "number~of~followers~on~screen",
+      "people~already~using~it",
+      "others~using~it",
+      "trusted~by~other* people",
+      "customer~results~on~screen"
+    ],
+    "unless": [],
+    "examples": [
+      "show real reviews on screen so viewers trust it",
+      "add social proof showing how many people already use it"
+    ],
+    "non_examples": [
+      "proof the documentation for typos before sharing"
+    ]
+  },
+  {
+    "term": "loop (seamless loop)",
+    "means": "a video whose end flows back into its start so replays count as watch time",
+    "when": [
+      "seamless~loop",
+      "looping~video",
+      "loop~video",
+      "video* loops",
+      "end* flows~into~the~start",
+      "ending~connects~to~the~beginning",
+      "replay* video* automatically",
+      "make* people~rewatch",
+      "loopable"
+    ],
+    "unless": [
+      "for~loop",
+      "while~loop",
+      "code*",
+      "array*"
+    ],
+    "examples": [
+      "make the ending connect to the beginning so the video loops",
+      "i want a seamless loop so people watch it twice"
+    ],
+    "non_examples": [
+      "write a for loop that counts to ten"
+    ]
+  },
+  {
+    "term": "series (part 2 hook)",
+    "means": "a multi-part run of posts that keeps people coming back for the next one",
+    "when": [
+      "part~2",
+      "part~two",
+      "part~1~of",
+      "series~of~videos",
+      "video~series",
+      "multi~part~series",
+      "episodic~content",
+      "next~episode~hook",
+      "follow~for~part",
+      "follow~for~more~parts",
+      "weekly~series",
+      "mini~series"
+    ],
+    "unless": [
+      "chapter*",
+      "book*",
+      "novel*",
+      "tutorial*",
+      "docs*"
+    ],
+    "examples": [
+      "split this into a series so people follow for part two",
+      "make a video series with a hook for the next episode"
+    ],
+    "non_examples": [
+      "summarize part 2 of the novel for my book club"
+    ]
+  },
+  {
+    "term": "caption (post copy)",
+    "means": "the text posted with a video, which affects search and context",
+    "when": [
+      "write~a~caption",
+      "post~caption",
+      "instagram~caption",
+      "tiktok~caption",
+      "caption~for~my~post",
+      "caption~for~the~reel",
+      "caption~for~this~reel",
+      "caption~for~my~video",
+      "hashtags*",
+      "hashtag*"
+    ],
+    "unless": [
+      "image~alt*",
+      "alt~text",
+      "accessib*",
+      "figcaption*",
+      "html*"
+    ],
+    "examples": [
+      "write a caption for my reel with some hashtags",
+      "i need a post caption for this tiktok"
+    ],
+    "non_examples": [
+      "add a figure caption below the chart in the html"
+    ]
+  },
+  {
+    "term": "content repurposing",
+    "means": "adapting one long piece into many short clips for several platforms",
+    "when": [
+      "cut* long~video* into~clips",
+      "clips~from~long~video*",
+      "short~clips~from",
+      "long~form~into~short~form",
+      "podcast~into~clips",
+      "turn* podcast* into~clips",
+      "chop* up~video",
+      "reuse* video* for~tiktok",
+      "reuse* content* across~platforms",
+      "repurpose* video*",
+      "repurpose* podcast*",
+      "repurpose* webinar*",
+      "repurpose* stream*"
+    ],
+    "unless": [],
+    "examples": [
+      "repurpose my long video into short clips for tiktok",
+      "turn my podcast into clips for the shorts"
+    ],
+    "non_examples": [
+      "repurpose the old kitchen table as a desk"
+    ]
+  }
+]

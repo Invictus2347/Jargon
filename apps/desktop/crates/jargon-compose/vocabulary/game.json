@@ -1,1 +1,851 @@
-[]
+[
+  {
+    "term": "coyote time",
+    "means": "a short grace window that still allows a jump just after leaving a ledge",
+    "when": [
+      "ledge jump*",
+      "off~the~edge jump*",
+      "off~a~ledge jump*",
+      "fall* off ledge* jump*",
+      "coyote~time"
+    ],
+    "unless": [
+      "section*",
+      "link*",
+      "anchor*",
+      "docs",
+      "nav*"
+    ],
+    "examples": [
+      "when the player runs off a ledge let them still jump for a split second",
+      "i keep missing jumps by a hair right after walking off the edge, forgive me a little"
+    ],
+    "non_examples": [
+      "add a jump button to the onboarding screen",
+      "jump to the ledger page from the dashboard"
+    ]
+  },
+  {
+    "term": "jump buffering",
+    "means": "remembers a jump pressed just before landing and fires it on touchdown",
+    "when": [
+      "jump* before~landing",
+      "jump* before~i~land",
+      "press* before~landing",
+      "jump~buffer*",
+      "input~buffer*",
+      "buffer* jump* input*"
+    ],
+    "unless": [
+      "section*",
+      "link*",
+      "anchor*",
+      "docs",
+      "nav*"
+    ],
+    "examples": [
+      "if i press jump a hair before landing it should still count and jump when i touch down",
+      "the controls drop my inputs when i press right before landing, queue them up"
+    ],
+    "non_examples": [
+      "jump to the next section before landing on the pricing page"
+    ]
+  },
+  {
+    "term": "hitstop",
+    "means": "a few frozen frames when a hit lands to give attacks weight",
+    "when": [
+      "hitstop",
+      "hit~stop",
+      "hit~freeze",
+      "freez* hit~lands",
+      "tiny~freeze hit*",
+      "brief~freeze hit*",
+      "freez* punch*",
+      "freez* sword*"
+    ],
+    "unless": [
+      "video*",
+      "playback*"
+    ],
+    "examples": [
+      "make the sword hit feel heavy, a tiny freeze for a moment when it connects",
+      "when the punch lands freeze everything for a split second"
+    ],
+    "non_examples": [
+      "stop the video when the user hits the pause button"
+    ]
+  },
+  {
+    "term": "impact frame",
+    "means": "a single stylized frame, often white or high contrast, held on the moment of a hit",
+    "when": [
+      "impact~frame",
+      "impact~frames",
+      "held~frame hit*",
+      "one~frame~flash hit*",
+      "single~frame hit*",
+      "freeze~frame hit*"
+    ],
+    "unless": [],
+    "examples": [
+      "on the big hit hold one single frame of the strike like in anime",
+      "show a single held frame on the hit with high contrast before it plays on"
+    ],
+    "non_examples": [
+      "capture the impact of the hit on our weekly active users metric"
+    ]
+  },
+  {
+    "term": "screen shake",
+    "means": "camera shake driven by a trauma value that decays, scaled to the event",
+    "when": [
+      "screen~shake",
+      "screen~shakes",
+      "screen~shaking",
+      "camera~shake",
+      "camera~shakes",
+      "shake* explosion*",
+      "shak* big~hit*"
+    ],
+    "unless": [],
+    "examples": [
+      "screen shake when the boss slams the ground",
+      "add camera shake on explosions but not too much"
+    ],
+    "non_examples": [
+      "shake the phone to undo the last edit",
+      "use a shaker bottle emoji in the footer"
+    ]
+  },
+  {
+    "term": "camera look-ahead",
+    "means": "the camera leads the player to show more of the space they are moving toward",
+    "when": [
+      "look~ahead camera",
+      "camera show* ahead",
+      "camera ahead~of~the~player",
+      "camera lead* player*",
+      "camera more~ahead"
+    ],
+    "unless": [
+      "photo*",
+      "phone*",
+      "scan*",
+      "upload*"
+    ],
+    "examples": [
+      "the camera should lead the player and show more of what's ahead when they run",
+      "i can't see what's coming, have the camera show further ahead of where the character is going"
+    ],
+    "non_examples": [
+      "the phone camera should show the preview ahead of capture"
+    ]
+  },
+  {
+    "term": "camera damping",
+    "means": "the camera follows the target with smoothed lag instead of rigidly",
+    "when": [
+      "camera smooth* follow*",
+      "camera follow* smooth*",
+      "camera lag* behind",
+      "camera ease* follow*",
+      "smooth~camera~follow*"
+    ],
+    "unless": [
+      "photo*",
+      "phone*",
+      "scan*",
+      "video~call*",
+      "upload*"
+    ],
+    "examples": [
+      "make the camera follow the player smoothly, kind of lagging behind a little",
+      "the camera is too stiff, it should ease into following the character"
+    ],
+    "non_examples": [
+      "make the phone camera follow my face smoothly in the video call"
+    ]
+  },
+  {
+    "term": "variable jump height",
+    "means": "jump height scales with how long the button is held",
+    "when": [
+      "tap* small~jump hold*",
+      "short~hop hold*",
+      "hold* jump* higher",
+      "hold* jump* longer",
+      "hold* longer jump* higher",
+      "tap* jump* short~hop"
+    ],
+    "unless": [
+      "section*",
+      "link*",
+      "anchor*",
+      "docs",
+      "nav*"
+    ],
+    "examples": [
+      "tap for a little hop and hold the jump button to go higher",
+      "the longer i hold the jump button the higher i should go"
+    ],
+    "non_examples": [
+      "hold the jump to section link to open the docs in a new tab"
+    ]
+  },
+  {
+    "term": "apex hang",
+    "means": "reduced gravity near the top of a jump for a floaty, controllable peak",
+    "when": [
+      "apex~hang",
+      "hang~time jump*",
+      "float* top~of~the~jump",
+      "hang* top~of~the~jump",
+      "float* peak~of~the~jump",
+      "hang* peak~of~the~jump",
+      "apex~of~the~jump"
+    ],
+    "unless": [],
+    "examples": [
+      "i want a floaty moment right at the top of the jump so i can steer",
+      "there should be a little hang at the top of the jump"
+    ],
+    "non_examples": [
+      "hang the picture at the top of the wall"
+    ]
+  },
+  {
+    "term": "fast fall",
+    "means": "holding down makes the character fall faster than normal gravity",
+    "when": [
+      "fast~fall",
+      "fast~falling",
+      "hold~down fall* faster",
+      "press~down fall* faster",
+      "hold~down drop* faster",
+      "down fall* faster jump*"
+    ],
+    "unless": [],
+    "examples": [
+      "when i hold down in the air the character should fall faster",
+      "add a fast fall when you press down mid jump"
+    ],
+    "non_examples": [
+      "make the dropdown fall open faster when i hold the arrow"
+    ]
+  },
+  {
+    "term": "corner correction",
+    "means": "nudges the player around a corner they just clipped so a jump isn't wasted",
+    "when": [
+      "corner~correction",
+      "nudg* past corner*",
+      "clip* corner* jump*",
+      "snag* corner* jump*",
+      "stuck* corner* jump*",
+      "bonk* ceiling corner*"
+    ],
+    "unless": [
+      "section*",
+      "link*",
+      "anchor*",
+      "docs",
+      "nav*"
+    ],
+    "examples": [
+      "when i just clip the corner of a platform while jumping it should slide me past it",
+      "i keep getting stuck on the edge corner when i jump, nudge me over"
+    ],
+    "non_examples": [
+      "clip the corner of the card with a border radius"
+    ]
+  },
+  {
+    "term": "forgiveness mechanics",
+    "means": "small hidden leniences that make controls feel fair, like buffering and grace windows",
+    "when": [
+      "forgiv* platform*",
+      "forgiv* jump*",
+      "forgiv* controls",
+      "jump* feel* unfair*",
+      "feel* unfair* platform*"
+    ],
+    "unless": [
+      "form",
+      "forms",
+      "section*",
+      "link*"
+    ],
+    "examples": [
+      "the platforming feels unfair, make the jumps more forgiving",
+      "make the controls more forgiving so near misses still work"
+    ],
+    "non_examples": [
+      "make the signup form forgiving about extra spaces"
+    ]
+  },
+  {
+    "term": "animation cancelling",
+    "means": "lets one action interrupt another's recovery frames for responsive combat",
+    "when": [
+      "cancel* attack* animation*",
+      "cancel* recovery~frames",
+      "cancel* swing*",
+      "animation~cancel",
+      "animation~cancelling",
+      "animation~canceling",
+      "interrupt* attack*"
+    ],
+    "unless": [
+      "css",
+      "transition*",
+      "spinner*",
+      "loading"
+    ],
+    "examples": [
+      "let the player cancel the attack animation into a dodge",
+      "i get stuck finishing the whole swing, let me interrupt the attack with a roll"
+    ],
+    "non_examples": [
+      "cancel the loading spinner animation when the page is ready"
+    ]
+  },
+  {
+    "term": "anticipation and follow-through",
+    "means": "a small wind-up before a move and a settle after it, so motion reads clearly",
+    "when": [
+      "anticipation animation*",
+      "anticipation follow~through",
+      "follow~through animation*",
+      "character* wind~up before~moving",
+      "overshoot settle character*"
+    ],
+    "unless": [],
+    "examples": [
+      "the character needs anticipation before it dashes and some follow through after",
+      "add anticipation and follow through to the jump animation"
+    ],
+    "non_examples": [
+      "we anticipate a follow up question from the customer"
+    ]
+  },
+  {
+    "term": "squash and stretch",
+    "means": "deforming a character on motion and impact to sell weight and speed",
+    "when": [
+      "squash~and~stretch",
+      "squash~stretch",
+      "squish* land*",
+      "stretch* jump*",
+      "stretch~tall jump*"
+    ],
+    "unless": [
+      "section*",
+      "link*",
+      "fit",
+      "text*",
+      "image*"
+    ],
+    "examples": [
+      "make the blob stretch tall as it jumps and flatten when it lands",
+      "the character feels stiff, give it some squash and stretch"
+    ],
+    "non_examples": [
+      "stretch the image to fit the section"
+    ]
+  },
+  {
+    "term": "game feel (juice)",
+    "means": "layered moment-to-moment feedback that makes actions feel satisfying",
+    "when": [
+      "game~feel",
+      "juic* game*",
+      "game~juice",
+      "satisf* hit*",
+      "satisf* attack*",
+      "feel* flat game*",
+      "game* feel* flat",
+      "feel* dead game*"
+    ],
+    "unless": [],
+    "examples": [
+      "the game feels flat, make it juicier and more satisfying to play",
+      "hitting enemies should feel satisfying, right now it feels dead"
+    ],
+    "non_examples": [
+      "write a story where the main character feels flat and tired"
+    ]
+  },
+  {
+    "term": "feedback layering",
+    "means": "stacking sound, particles, flash and motion on one event so it lands",
+    "when": [
+      "layer* feedback*",
+      "sound* particle* shake*",
+      "sound* particles* flash*",
+      "sound* flash* shake*",
+      "stack* effects hit*"
+    ],
+    "unless": [],
+    "examples": [
+      "when you collect a coin do sound and particles and a little shake all together",
+      "layer the feedback on a kill so it feels big"
+    ],
+    "non_examples": [
+      "add a table of sound and particle counts to the report"
+    ]
+  },
+  {
+    "term": "telegraphing",
+    "means": "giving a readable wind-up cue before an attack so the player can react",
+    "when": [
+      "warn* before enem* attack*",
+      "enem* attack* tell*",
+      "readable attack*",
+      "telegraph* attack*",
+      "show* enem* about~to attack",
+      "attack* hard~to~read"
+    ],
+    "unless": [],
+    "examples": [
+      "i want a warning before the enemy attacks so the player can dodge",
+      "the boss attacks come out of nowhere, make them readable"
+    ],
+    "non_examples": [
+      "warn the user before the subscription renews"
+    ]
+  },
+  {
+    "term": "aim assist",
+    "means": "gentle help that nudges aim toward targets, mainly for controllers",
+    "when": [
+      "aim~assist",
+      "aim~help",
+      "help* aim* controller*",
+      "sticky~aim",
+      "auto~aim",
+      "aim* magnetism"
+    ],
+    "unless": [],
+    "examples": [
+      "aiming with a controller is hard, give it some help toward enemies",
+      "add aim assist that pulls the crosshair a bit toward targets"
+    ],
+    "non_examples": [
+      "help the sales team aim for a higher quota"
+    ]
+  },
+  {
+    "term": "dead zone",
+    "means": "a small stick range ignored so resting-stick drift causes no movement",
+    "when": [
+      "dead~zone stick*",
+      "dead~zone joystick*",
+      "dead~zone controller*",
+      "deadzone",
+      "stick~drift",
+      "thumbstick~drift",
+      "joystick~drift",
+      "controller~drift"
+    ],
+    "unless": [],
+    "examples": [
+      "the character drifts when i'm not touching the stick, add a dead zone for tiny movement",
+      "add a dead zone on the joystick"
+    ],
+    "non_examples": [
+      "the dead zone in our cell coverage map needs a label"
+    ]
+  },
+  {
+    "term": "core loop",
+    "means": "the short action cycle players repeat and enjoy; the heart of the game design",
+    "when": [
+      "core~loop",
+      "core~gameplay~loop",
+      "gameplay~loop",
+      "game* over~and~over",
+      "player* over~and~over",
+      "fun~loop"
+    ],
+    "unless": [],
+    "examples": [
+      "what is the thing the player does over and over, let's pin that down",
+      "design the core loop for a small farming game"
+    ],
+    "non_examples": [
+      "write a loop over the array and print each item"
+    ]
+  },
+  {
+    "term": "meta loop",
+    "means": "the progression layer between runs: unlocks and permanent upgrades",
+    "when": [
+      "meta~loop",
+      "meta~progression",
+      "progress* between~runs",
+      "upgrades between~runs",
+      "keep* upgrades after~dying",
+      "keep* unlock* after~dying"
+    ],
+    "unless": [],
+    "examples": [
+      "players should keep upgrades after dying so each run builds on the last",
+      "add meta progression between runs"
+    ],
+    "non_examples": [
+      "run the tests between builds and keep the logs"
+    ]
+  },
+  {
+    "term": "difficulty curve",
+    "means": "how challenge ramps over time to keep players between boredom and frustration",
+    "when": [
+      "difficulty~curve",
+      "difficulty~spike",
+      "difficulty~spikes",
+      "difficulty~ramp",
+      "game* gets~harder",
+      "level* get~harder",
+      "enem* get~harder"
+    ],
+    "unless": [],
+    "examples": [
+      "the game gets harder too fast in level three, smooth it out",
+      "how should enemies get harder over the first hour"
+    ],
+    "non_examples": [
+      "the exam gets harder over the semester so plan a study schedule"
+    ]
+  },
+  {
+    "term": "rubber-banding",
+    "means": "dynamic help that keeps trailing players close to the leaders",
+    "when": [
+      "rubber~banding",
+      "rubberbanding",
+      "catch~up~mechanic",
+      "catch~up~mechanics",
+      "behind boost* race*",
+      "help* players~who~fall~behind"
+    ],
+    "unless": [
+      "condition*"
+    ],
+    "examples": [
+      "if someone falls far behind in the race give them a speed boost so it stays close",
+      "add a catch up mechanic so the last place racer stays in it"
+    ],
+    "non_examples": [
+      "fix the race condition where the boost job runs behind the queue"
+    ]
+  },
+  {
+    "term": "risk vs reward",
+    "means": "a design lever: greater danger offers greater payoff",
+    "when": [
+      "player* risk* reward*",
+      "enem* risk* reward*",
+      "game* risk* reward*",
+      "level* risk* reward*",
+      "greedy~option*"
+    ],
+    "unless": [
+      "invest*",
+      "stock*",
+      "financ*",
+      "trad*",
+      "portfolio*"
+    ],
+    "examples": [
+      "players should take bigger risks for bigger rewards in this level",
+      "make the player risk more for a bigger reward on the shortcut"
+    ],
+    "non_examples": [
+      "compare the risk and reward of this stock for my portfolio"
+    ]
+  },
+  {
+    "term": "FTUE (teach by doing)",
+    "means": "the first-time user experience; teaching mechanics by play, not text",
+    "when": [
+      "ftue",
+      "teach* by~doing player*",
+      "teach* by~doing game*",
+      "learn* by~playing",
+      "tutorial* without text*",
+      "without~a~tutorial game*"
+    ],
+    "unless": [],
+    "examples": [
+      "i don't want a text tutorial, the player should learn by playing in the first minute",
+      "design the ftue for the first level"
+    ],
+    "non_examples": [
+      "teach me tax filing by doing a worked example"
+    ]
+  },
+  {
+    "term": "diegetic UI",
+    "means": "interface elements that exist inside the game world, such as ammo on the gun",
+    "when": [
+      "diegetic",
+      "ammo* on~the~gun",
+      "health* on~the~character",
+      "ui~inside~the~game~world",
+      "interface* inside~the~game~world",
+      "hud* in~world"
+    ],
+    "unless": [],
+    "examples": [
+      "no hud, show ammo on the gun and health on the character's back",
+      "make the ui inside the game world instead of overlaid"
+    ],
+    "non_examples": [
+      "add a heads up display to the dashboard"
+    ]
+  },
+  {
+    "term": "breadcrumbing",
+    "means": "placing coins or pickups to subtly lead the player along the intended path",
+    "when": [
+      "breadcrumb* player*",
+      "guide* player* with~coins",
+      "lead* player* with~coins",
+      "trail* of~coins",
+      "trail* of~pickups",
+      "pickups~guide~the~player"
+    ],
+    "unless": [
+      "nav*",
+      "menu*",
+      "page*",
+      "navigation"
+    ],
+    "examples": [
+      "use a trail of coins to lead the player toward the exit",
+      "have the pickups guide the player through the cave"
+    ],
+    "non_examples": [
+      "add breadcrumbs to the media player page"
+    ]
+  },
+  {
+    "term": "golden path",
+    "means": "the intended route through a level that the design steers the player along",
+    "when": [
+      "golden~path level*",
+      "golden~path game*",
+      "golden~path player*",
+      "intended~route level*",
+      "main~route~through~the~level"
+    ],
+    "unless": [
+      "deploy*",
+      "platform*",
+      "pipeline*",
+      "service*",
+      "template*"
+    ],
+    "examples": [
+      "players should naturally follow the golden path through the level",
+      "the intended route through the level isn't obvious, steer the player"
+    ],
+    "non_examples": [
+      "document the golden path for deploying a new service"
+    ]
+  },
+  {
+    "term": "weenie (visual landmark)",
+    "means": "a tall, distinctive landmark that draws players toward a destination",
+    "when": [
+      "weenie",
+      "landmark* player*",
+      "landmark* level*",
+      "distant landmark* game*",
+      "something~in~the~distance player*"
+    ],
+    "unless": [
+      "map*",
+      "address*",
+      "hotel*"
+    ],
+    "examples": [
+      "put a landmark the player can see from far away to pull them forward",
+      "use a landmark in the level so players know where to head"
+    ],
+    "non_examples": [
+      "add a landmark pin to the hotel map"
+    ]
+  },
+  {
+    "term": "fixed timestep",
+    "means": "simulating physics in fixed-size steps, decoupled from render frame rate",
+    "when": [
+      "fixed~timestep",
+      "fixed~time~step",
+      "physics* frame~rate",
+      "physics~depend* frame~rate",
+      "physics* fps",
+      "faster~on~120hz"
+    ],
+    "unless": [],
+    "examples": [
+      "the game runs faster on high fps monitors because physics ties to fps",
+      "the physics act different when the frame rate changes"
+    ],
+    "non_examples": [
+      "lower the video export frame rate"
+    ]
+  },
+  {
+    "term": "client-side prediction",
+    "means": "moving locally at once and reconciling with the server to hide latency",
+    "when": [
+      "client~side~prediction",
+      "predict* movement* multiplayer",
+      "predict* movement* online",
+      "hide* lag* multiplayer",
+      "hide* latency* multiplayer",
+      "hide* lag* online game*"
+    ],
+    "unless": [],
+    "examples": [
+      "in multiplayer my movement feels delayed, hide the lag by guessing ahead",
+      "predict movement locally in multiplayer and fix it when the server answers"
+    ],
+    "non_examples": [
+      "predict next month's sales with a regression model"
+    ]
+  },
+  {
+    "term": "rollback netcode",
+    "means": "online play that rewinds and replays when late inputs arrive",
+    "when": [
+      "rollback~netcode",
+      "rollback~netplay",
+      "rollback fighting~game*",
+      "rewind* replay* late~input*",
+      "fighting~game* netcode",
+      "fighting~game* online lag*",
+      "delay~based~netcode"
+    ],
+    "unless": [],
+    "examples": [
+      "our fighting game feels laggy online, rewind and replay when the other input arrives late",
+      "use rollback netcode for the versus mode"
+    ],
+    "non_examples": [
+      "rollback the database migration from last night"
+    ]
+  },
+  {
+    "term": "lag compensation",
+    "means": "server-side rewinding so shots that looked like hits on the shooter's screen count",
+    "when": [
+      "lag~compensation",
+      "shots~not~registering",
+      "hit~reg",
+      "hit~registration",
+      "favor~the~shooter",
+      "bullets~miss~but~should~hit",
+      "shots* miss* online"
+    ],
+    "unless": [],
+    "examples": [
+      "fix shots not registering online even though they look like hits",
+      "fix hit registration so the shooter gets the benefit of lag"
+    ],
+    "non_examples": [
+      "register the new user's shots of espresso in the cafe app"
+    ]
+  },
+  {
+    "term": "frame budget",
+    "means": "the time allowed per frame, about 16.6 ms at 60 fps, shared by all systems",
+    "when": [
+      "frame~budget",
+      "ms~per~frame",
+      "budget~per~frame",
+      "time~per~frame game*",
+      "game* 60~fps budget*",
+      "time~allowed~per~frame"
+    ],
+    "unless": [],
+    "examples": [
+      "we only have about 16 ms per frame so the ai needs to stay small",
+      "set a frame budget for the game's systems"
+    ],
+    "non_examples": [
+      "time per frame in this animated gif is too slow to export"
+    ]
+  },
+  {
+    "term": "hitch (stutter)",
+    "means": "an occasional long frame that shows as a visible freeze or judder",
+    "when": [
+      "hitch game*",
+      "hitches game*",
+      "stutter* game*",
+      "game* stutter*",
+      "frame~spike",
+      "frame~spikes",
+      "micro~stutter",
+      "micro~stuttering",
+      "game* randomly~freez*",
+      "game* hiccup*"
+    ],
+    "unless": [
+      "video~call*"
+    ],
+    "examples": [
+      "the game randomly freezes for a split second when enemies spawn",
+      "there's a stutter whenever a new area loads in the game"
+    ],
+    "non_examples": [
+      "the video call stutters when my wifi drops"
+    ]
+  },
+  {
+    "term": "object pooling",
+    "means": "reusing pre-made objects such as bullets instead of creating and destroying them",
+    "when": [
+      "object~pool",
+      "object~pooling",
+      "object~pools",
+      "reuse* bullet*",
+      "reuse* projectile*",
+      "recycle* bullet*",
+      "recycle* projectile*"
+    ],
+    "unless": [],
+    "examples": [
+      "spawning lots of bullets makes it lag, reuse them instead of creating new ones",
+      "recycle the projectiles instead of creating them each shot"
+    ],
+    "non_examples": [
+      "pool the swimming lanes for the booking system"
+    ]
+  },
+  {
+    "term": "LOD (level of detail)",
+    "means": "swapping in simpler models or effects for objects far from the camera",
+    "when": [
+      "level~of~detail",
+      "lod",
+      "lods",
+      "lower~detail far~away",
+      "simplif* far~away model*",
+      "low~poly far~away",
+      "distant model* lower~poly"
+    ],
+    "unless": [],
+    "examples": [
+      "use a level of detail swap for things far away to help performance",
+      "add lods so far trees use fewer polygons"
+    ],
+    "non_examples": [
+      "add a detail slider to the report settings"
+    ]
+  }
+]
