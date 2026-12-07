@@ -1,7 +1,10 @@
 //! Pure native prompt compilation and validation. No transport, credentials,
-//! context collection, insertion or model invocation is available in this crate.
+//! context collection, insertion or provider model call is available in this
+//! crate. The one model it can use is the optional local embedding table that
+//! the host loads from disk and installs for meaning-based cue matching.
 mod cues;
 mod lexicon;
+pub mod meaning;
 mod reply;
 mod roles;
 mod schema;

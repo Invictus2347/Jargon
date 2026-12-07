@@ -33,6 +33,10 @@ pub struct Cue {
     pub unless: Vec<String>,
     pub examples: Vec<String>,
     pub non_examples: Vec<String>,
+    /// Plain-language requests for this term that the triggers need not
+    /// match; meaning matching compares requests with them.
+    #[serde(default)]
+    pub plain: Vec<String>,
 }
 
 /// The bundled files, in pack order.
@@ -154,7 +158,51 @@ pub(crate) fn fires(cue: &Cue, words: &[String]) -> Option<usize> {
 
 /// Cues that fire on `request` from `cues`, deduplicated by term, most
 /// specific trigger first, then in order; at most `MAX_CUES`.
+#[cfg(test)]
 pub(crate) fn select_from<'a>(cues: &'a [(Pack, Cue)], request: &str) -> Vec<&'a Cue> {
+    select_with(cues, request, None)
+}
+
+/// Trigger matches first; then, when a meaning index built over the same
+/// `cues` is given, up to `meaning::MAX_ADDED` more cues whose similarity
+/// clears `meaning::THRESHOLD`, best first. An `unless` trigger still vetoes.
+pub(crate) fn select_with<'a>(
+    cues: &'a [(Pack, Cue)],
+    request: &str,
+    meaning: Option<&crate::meaning::MeaningIndex>,
+) -> Vec<&'a Cue> {
+    let mut out = select_exact(cues, request);
+    let Some(index) = meaning else {
+        return out;
+    };
+    let words = words(request);
+    let scores = index.scores(request);
+    let mut ranked: Vec<(usize, f32)> = scores
+        .iter()
+        .copied()
+        .enumerate()
+        .filter(|&(_, s)| s >= crate::meaning::THRESHOLD)
+        .collect();
+    // Highest similarity first; ties keep file order, so the result is stable.
+    ranked.sort_by(|a, b| b.1.total_cmp(&a.1).then(a.0.cmp(&b.0)));
+    let mut added = 0;
+    for (i, _) in ranked {
+        if out.len() == MAX_CUES || added == crate::meaning::MAX_ADDED {
+            break;
+        }
+        let cue = &cues[i].1;
+        if out.iter().any(|c| c.term.eq_ignore_ascii_case(&cue.term))
+            || cue.unless.iter().any(|t| trigger_matches(t, &words))
+        {
+            continue;
+        }
+        out.push(cue);
+        added += 1;
+    }
+    out
+}
+
+fn select_exact<'a>(cues: &'a [(Pack, Cue)], request: &str) -> Vec<&'a Cue> {
     let words = words(request);
     let mut hits: Vec<(usize, usize, &Cue)> = cues
         .iter()
@@ -194,7 +242,12 @@ pub(crate) fn select_cues_in<'a>(
     ) {
         return Vec::new();
     }
-    select_from(cues, request)
+    // The installed index is built over the bundled cues, so it only applies to them.
+    let meaning = crate::meaning::installed();
+    let meaning = meaning
+        .as_deref()
+        .filter(|_| std::ptr::eq(cues, all()));
+    select_with(cues, request, meaning)
 }
 
 /// The cue block for the system text, or `None` when no cue matched.

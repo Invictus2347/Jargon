@@ -15,6 +15,7 @@ fn cue(term: &str, when: &[&str], unless: &[&str]) -> Cue {
         unless: unless.iter().map(|s| s.to_string()).collect(),
         examples: Vec::new(),
         non_examples: Vec::new(),
+        plain: Vec::new(),
     }
 }
 

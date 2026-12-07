@@ -14,4 +14,5 @@ serde.workspace = true
 serde_json.workspace = true
 schemars.workspace = true
 ts-rs.workspace = true
+unicode-normalization = "=0.1.25"
 uuid.workspace = true
