@@ -129,6 +129,14 @@
       "default": true,
       "type": "boolean"
     },
+    "meaning_model_id": {
+      "description": "The downloaded term-matching (\"meaning\") model the user turned on, by catalog id. `None`, the default, leaves cue selection to exact triggers.",
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
     "mode": {
       "default": "dictate",
       "allOf": [

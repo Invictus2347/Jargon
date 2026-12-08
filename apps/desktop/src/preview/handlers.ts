@@ -1,6 +1,10 @@
 // Fake native command layer. One handler per Tauri command the UI calls.
 // Unknown commands reject loudly and are recorded on window.__previewMissing.
-import type { DictationSnapshot, Preferences } from "../generated/contracts";
+import type {
+  DictationSnapshot,
+  MeaningSnapshot,
+  Preferences,
+} from "../generated/contracts";
 import type { SpeechState } from "../dictation-ipc";
 import type { ShellStatus } from "../shellIpc";
 import { bus } from "./bus";
@@ -290,6 +294,32 @@ const bundled = {
   },
   route: "bundled" as "bundled" | "local_endpoint",
   available: scenario.providers !== "none",
+};
+
+const meaning: MeaningSnapshot = {
+  selected_model_id: null,
+  models: [
+    {
+      id: "potion-base-8m-v1",
+      name: "Small",
+      summary: "Quick to download. Catches most rephrasings",
+      license: "MIT",
+      download_bytes: 30_920_426,
+      memory_bytes: 8_000_000,
+      downloaded: false,
+      state: { state: "not_downloaded" },
+    },
+    {
+      id: "potion-base-32m-v1",
+      name: "Large",
+      summary: "Larger vocabulary. Closer matches on rarer terms",
+      license: "MIT",
+      download_bytes: 130_703_606,
+      memory_bytes: 32_000_000,
+      downloaded: false,
+      state: { state: "not_downloaded" },
+    },
+  ],
 };
 
 // ---- Ollama / LM Studio (the host probes them when Providers > Local is shown) ----
@@ -833,6 +863,51 @@ const handlers: Record<string, Handler> = {
         },
       };
     return { kind: "changed", status };
+  },
+  // Term matching: download simulates progress, select loads at once.
+  meaning_ipc: (args) => {
+    const c = cmd(args) as { kind: string; id?: string | null };
+    const row = meaning.models.find((m) => m.id === c.id);
+    const publish = () => bus.emit("meaning-status-v1", meaning);
+    if (c.kind === "select") {
+      meaning.selected_model_id = row?.downloaded ? row.id : null;
+      for (const m of meaning.models)
+        m.state = {
+          state:
+            m.id === meaning.selected_model_id
+              ? "ready"
+              : m.downloaded
+                ? "downloaded"
+                : "not_downloaded",
+        };
+    }
+    if (c.kind === "remove" && row) {
+      row.downloaded = false;
+      row.state = { state: "not_downloaded" };
+      if (meaning.selected_model_id === row.id)
+        meaning.selected_model_id = null;
+    }
+    if (c.kind === "download" && row)
+      return new Promise((resolve) => {
+        let done = 0;
+        const total = row.download_bytes;
+        const step = window.setInterval(() => {
+          done = Math.min(total, done + total / 12);
+          row.state = {
+            state: "downloading",
+            completed_bytes: done,
+            total_bytes: total,
+          };
+          publish();
+          if (done < total) return;
+          window.clearInterval(step);
+          row.downloaded = true;
+          row.state = { state: "downloaded" };
+          publish();
+          resolve(meaning);
+        }, 120);
+      });
+    return meaning;
   },
   // Live fake: download resolves when the simulated transfer finishes.
   bundled_ipc: (args) => {

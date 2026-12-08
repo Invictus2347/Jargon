@@ -3,6 +3,7 @@ import { ModelAvailabilityPane } from "../ModelAvailabilityPane";
 import { SpeechModels } from "../SpeechModels";
 import { BundledPane } from "../BundledPane";
 import { LocalServerPane } from "../LocalServerPane";
+import { MeaningPane } from "../MeaningPane";
 import { RecognitionPane } from "../RecognitionPane";
 import { phaseLabels } from "./navigation";
 import { visibleModelName } from "../modelLabel";
@@ -118,6 +119,16 @@ export function ModelsPage({ app }: { app: AppState }) {
           Speech and rewriting models run on this Mac. Your audio and text never
           leave it.
         </p>
+      </section>
+      <section
+        className="section"
+        id="meaning-models"
+        aria-labelledby="meaning-models-heading"
+      >
+        <h2 className="section-label" id="meaning-models-heading">
+          Term matching
+        </h2>
+        <MeaningPane busy={active} />
       </section>
       <details className="row-disclosure section recognition-disclosure">
         <summary>

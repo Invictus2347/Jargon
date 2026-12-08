@@ -40,6 +40,7 @@ export function preferences(): Preferences {
     perspective: "software_engineer",
     custom_roles: [],
     custom_role_id: null,
+    meaning_model_id: null,
     style_rules: [
       { id: "r1", body: "Prefer short sentences.", enabled: true },
       { id: "r2", body: "Never use exclamation marks.", enabled: false },

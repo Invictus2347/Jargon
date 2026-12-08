@@ -1,0 +1,194 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MeaningError",
+  "description": "Why a meaning model could not be downloaded, selected or loaded.",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "unknown_model"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "not_downloaded"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "busy"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "cancelled"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "timeout"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "download"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "integrity"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "disk_space"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "disk_full"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "unsafe_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "io"
+          ]
+        }
+      }
+    },
+    {
+      "type": "object",
+      "required": [
+        "code"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "state"
+          ]
+        }
+      }
+    },
+    {
+      "description": "The files verified but the model in them was rejected.",
+      "type": "object",
+      "required": [
+        "code",
+        "detail"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "enum": [
+            "model"
+          ]
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

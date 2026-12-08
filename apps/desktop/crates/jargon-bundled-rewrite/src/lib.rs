@@ -2,6 +2,7 @@
 mod catalog;
 mod gate;
 mod install;
+mod meaning_models;
 mod service;
 mod worker;
 pub use catalog::{ModelProfile, CATALOG, LARGE_ID, RUNTIME_VERSION, SMALL_ID};
@@ -9,6 +10,11 @@ pub use gate::{HeavyKind, InferenceLease, SharedInferenceGate};
 pub use install::{InstallPhase, InstallProgress};
 pub use jargon_local_endpoint::{
     CancellationToken, LocalPreparation, LocalResponse, PreparedLocal,
+};
+pub use meaning_models::{
+    MeaningCommand, MeaningError, MeaningFile, MeaningModelState, MeaningModelStatus,
+    MeaningProfile, MeaningService, MeaningSnapshot, MEANING_CATALOG, MEANING_LARGE_ID,
+    MEANING_SMALL_ID,
 };
 use serde::Serialize;
 pub use service::{

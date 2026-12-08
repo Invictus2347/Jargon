@@ -84,6 +84,7 @@ fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
             "window_ipc",
             "history_ipc",
             "bundled_ipc",
+            "meaning_ipc",
             "recognition_ipc",
             "selection_ipc",
             "profile_ipc",

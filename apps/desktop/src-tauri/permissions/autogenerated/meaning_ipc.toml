@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-meaning-ipc"
+description = "Enables the meaning_ipc command without any pre-configured scope."
+commands.allow = ["meaning_ipc"]
+
+[[permission]]
+identifier = "deny-meaning-ipc"
+description = "Denies the meaning_ipc command without any pre-configured scope."
+commands.deny = ["meaning_ipc"]

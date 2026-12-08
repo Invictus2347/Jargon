@@ -14,6 +14,7 @@ pub(crate) mod history;
 pub(crate) mod insertion;
 pub(crate) mod invocation;
 pub(crate) mod local_runtimes;
+pub(crate) mod meaning;
 pub(crate) mod model_availability;
 pub(crate) mod ocr;
 pub(crate) mod personalization;
@@ -55,6 +56,8 @@ pub struct Runtime {
     insertion: jargon_insertion::InsertionBroker,
     local_endpoint: Arc<jargon_local_endpoint::LocalEndpointService>,
     bundled: jargon_bundled_rewrite::BundledRewriteService,
+    /// Term-matching models; the selection itself is the `meaning_model_id` preference.
+    meaning: jargon_bundled_rewrite::MeaningService,
     rewrite_route: Arc<std::sync::atomic::AtomicU8>,
     direct: Arc<Mutex<direct::DirectHost>>,
     anthropic: Arc<Mutex<anthropic::AnthropicHost>>,
@@ -101,8 +104,10 @@ impl Runtime {
         let bundled =
             jargon_bundled_rewrite::BundledRewriteService::new(rewriting, inference_gate.clone())?;
         let bundled_selected = bundled.snapshot()?.selected_model_id.is_some();
+        let meaning = jargon_bundled_rewrite::MeaningService::new(root.join("meaning"))?;
         Ok(Self {
             bundled,
+            meaning,
             model_permissions: Arc::new(Mutex::new(
                 model_availability::PermissionObservation::default(),
             )),

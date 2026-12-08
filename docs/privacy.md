@@ -19,6 +19,12 @@ its own. Every network request it makes is listed under
 - **Local OCR.** Reading a window with local OCR recognises its pixels on the
   Mac. The image is not sent anywhere; sending the recognised text is a separate
   choice covered by the text consent below.
+- **Term matching.** The optional term-matching model compares your request
+  with Jargon's bundled vocabulary on the Mac, so a Prompt rewrite can name the
+  right term of art even when you describe the idea in other words. Your
+  request text is never sent anywhere for this; the model is a lookup table
+  that runs in the app's own process. It is off until you download a model and
+  choose it.
 - **Settings, mappings, code phrases and corrections** are kept in an encrypted
   local vault (see [Storage](#storage-on-disk)).
 
@@ -161,6 +167,7 @@ which Jargon creates with mode `0700`.
 | `diagnostics/events.json`         | Content-free diagnostic events                                | Plain JSON, no content              |
 | `speech/`                         | Downloaded speech models                                      | Checksummed on download             |
 | `speech/rewriting/`               | Downloaded on-device rewrite models and the llama.cpp runtime | Checksummed on download             |
+| `speech/meaning/`                 | Downloaded term-matching models, with their MIT license text  | Checksummed on download and on load |
 | `local-cli/local-cli-models.json` | The model name you chose for each command-line tool           | Plain JSON                          |
 | `codex-skill-profile-v1/`         | Optional isolated Codex profile                               | Managed by Codex                    |
 | `updates/`                        | Update recovery state                                         |                                     |
@@ -230,7 +237,7 @@ The app itself contacts only these hosts, each for the feature listed.
 
 | Host                                                 | When                                                                |
 | ---------------------------------------------------- | ------------------------------------------------------------------- |
-| `huggingface.co`, `cdn-lfs.huggingface.co`, `cdn-lfs.hf.co`, `cdn-lfs-us-1.hf.co`, `us.aws.cdn.hf.co`, `cas-bridge.xethub.hf.co` | Downloading an on-device rewrite model |
+| `huggingface.co`, `cdn-lfs.huggingface.co`, `cdn-lfs.hf.co`, `cdn-lfs-us-1.hf.co`, `us.aws.cdn.hf.co`, `cas-bridge.xethub.hf.co` | Downloading an on-device rewrite model; downloading a term-matching model when you click Download under Term matching |
 | `github.com`, `release-assets.githubusercontent.com` | Downloading a speech model from this repository's `models-v1` release; downloading the pinned llama.cpp runtime for on-device rewriting |
 | `api.openai.com`                                     | OpenAI API key route; ChatGPT model list and requests               |
 | `auth.openai.com`                                    | Signing in with ChatGPT and refreshing that sign-in                 |
@@ -247,6 +254,15 @@ file was asked for, as with any download.
 Rewrite-model downloads follow redirects only to the Hugging Face and GitHub
 download hosts named in `allowed` in
 `apps/desktop/crates/jargon-bundled-rewrite/src/install.rs`.
+
+Term-matching downloads happen only when you click Download under Models >
+Term matching. They fetch two files (`model.safetensors` and `tokenizer.json`)
+of Minish Lab's `potion-base-8M` or `potion-base-32M` from `huggingface.co` at
+a pinned revision, check each file's size and SHA-256, and follow redirects
+only to the same allowed hosts. The request carries no account, identifier or
+dictation content. Once a model is chosen, matching runs on the Mac; it adds no
+network request and sends nothing to any rewrite provider beyond the terms the
+rewrite already names.
 
 Command-line tools and the isolated Codex profile make their own network
 requests to their vendors; Jargon does not see or proxy them. The webview's

@@ -268,6 +268,27 @@ The prompt Jargon sends is compiled natively from fixed policy text, these setti
 content, and every model response is validated against a schema before it can be used. Detail:
 [design/prompt-compiler.md](design/prompt-compiler.md).
 
+### Term matching
+
+Prompt rewrites name terms of art from Jargon's bundled vocabulary when the request uses one of a
+term's trigger words. **Term matching** (Models page) adds an optional model that also recognizes
+the idea when the request describes it in other words. It is off by default.
+
+- Two models, both from Minish Lab and MIT-licensed: **Small** (`potion-base-8M`, about 31 MB
+  download, about 8 MB in memory) and **Large** (`potion-base-32M`, about 131 MB download, about
+  32 MB in memory). Both are lookup tables that run on any Mac without a GPU.
+- A model downloads only when the user clicks Download; the files are pinned by revision, size
+  and SHA-256 and stored with their license text. Download then turns that model on.
+- The user can switch between downloaded models, turn term matching off, or delete a download.
+  The choice is saved with the other preferences and the model is loaded again at launch, off the
+  main thread.
+- The row shows Downloading (with progress), Loading, In use, or the reason it failed (damaged
+  files, a model that would not load, no download). A failure is never hidden: term matching is
+  then off and the row says why.
+- Once loaded it applies to every route (on-device, local server, API keys, OpenRouter, signed-in
+  and command-line tools), because it only chooses which terms the compiled request names. The
+  request text never leaves the Mac for this.
+
 ### The hotkey rewrite flow (Prompt and Command)
 
 1. The transcript is ready; phrase swaps have been applied.
@@ -447,8 +468,8 @@ The Settings window has these pages:
   profiles, Destinations, Import and export.
 - **Code phrases**: create, test and review code phrases.
 - **History**: saved text and retention.
-- **Models**: speech models, models on the Mac for rewriting, Ollama and LM Studio, and Custom
-  spellings.
+- **Models**: speech models, models on the Mac for rewriting, Ollama and LM Studio, Term
+  matching, and Custom spellings.
 - **Setup health**: the state of Microphone, Speech model, Dictation shortcut, Accessibility, Text
   model, Prompt and Command shortcuts, Command screen access and Screen Recording, each with its
   fix; "Run setup again".

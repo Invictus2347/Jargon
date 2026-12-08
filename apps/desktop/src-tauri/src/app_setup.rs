@@ -73,6 +73,7 @@ pub fn build() -> tauri::Result<tauri::App> {
             runtime::window_context::window_ipc,
             runtime::history::history_ipc,
             runtime::bundled::bundled_ipc,
+            runtime::meaning::meaning_ipc,
             runtime::recognition::recognition_ipc,
             runtime::selection::selection_ipc,
             runtime::profiles::profile_ipc,
@@ -108,6 +109,7 @@ fn setup(app: &mut App) -> Result<(), Box<dyn Error>> {
     app.manage(runtime.clone());
     app.manage(chatgpt);
     runtime.monitor(handle.clone());
+    runtime.observe_meaning(&handle);
     runtime.warm_speech();
     let settings = settings::SettingsState::new(data.join("vault").join("personal.db"));
     app.manage(settings.clone());
@@ -220,6 +222,10 @@ fn open_stores(
     let opened_ok = !startup.block_store_open && restore_saved_state(&handle, &settings);
     if let Ok(snapshot) = settings.snapshot() {
         let prefs = snapshot.preferences.clone();
+        // The saved term-matching model loads on its own thread from here.
+        handle
+            .state::<runtime::Runtime>()
+            .sync_meaning(prefs.meaning_model_id.as_deref());
         let _ = handle.emit("settings-changed-v1", snapshot);
         let shell_handle = handle.clone();
         let _ = handle.run_on_main_thread(move || {

@@ -247,7 +247,12 @@ shortcut_defaults_version: number,
 /**
  * User-authored Prompt-mode roles, selected with `perspective: custom`.
  */
-custom_roles: Array<CustomRole>, custom_role_id: string | null, };
+custom_roles: Array<CustomRole>, custom_role_id: string | null, 
+/**
+ * The downloaded term-matching ("meaning") model the user turned on, by
+ * catalog id. `None`, the default, leaves cue selection to exact triggers.
+ */
+meaning_model_id: string | null, };
 export type AutoSend = { openai: boolean, anthropic: boolean, openrouter: boolean, chatgpt: boolean, claude_code: boolean, codex: boolean, grok: boolean, antigravity: boolean, gemini: boolean, cursor: boolean, opencode: boolean, copilot: boolean, qwen: boolean, kimi: boolean, };
 export type Mode = "dictate" | "jargon";
 export type EnhancementLevel = "low" | "medium" | "high";
@@ -345,3 +350,16 @@ export type Verification = "readback" | "user_confirmation" | "none";
 export type AdapterId = "text_edit_plain_text" | "synthetic_native_field" | "unsupported";
 export type Strategy = "direct_accessibility" | "clipboard_paste";
 export type Reason = "none" | "permission_required" | "target_unavailable" | "unsupported_target" | "executable_target" | "secure_field" | "read_only" | "proof_incomplete" | "target_changed" | "process_exited" | "selection_requires_consent" | "adapter_unqualified" | "clipboard_unsupported" | "clipboard_changed" | "busy" | "cancelled_before_dispatch" | "authorization_rejected" | "already_dispatched" | "text_unsupported" | "dispatch_unconfirmed" | "readback_mismatch" | "recovery_unavailable" | "recovery_changed" | "expired" | "native_unavailable" | "activation_failed";
+export type MeaningError = { "code": "unknown_model" } | { "code": "not_downloaded" } | { "code": "busy" } | { "code": "cancelled" } | { "code": "timeout" } | { "code": "download" } | { "code": "integrity" } | { "code": "disk_space" } | { "code": "disk_full" } | { "code": "unsafe_path" } | { "code": "io" } | { "code": "state" } | { "code": "model", "detail": string };
+export type MeaningModelState = { "state": "not_downloaded" } | { "state": "downloading", completed_bytes: number, total_bytes: number, } | { "state": "downloaded" } | { "state": "loading" } | { "state": "ready" } | { "state": "failed", error: MeaningError, };
+export type MeaningModelStatus = { id: string, name: string, summary: string, license: string, download_bytes: number, memory_bytes: number, 
+/**
+ * The files are on disk and match their manifest.
+ */
+downloaded: boolean, state: MeaningModelState, };
+export type MeaningSnapshot = { 
+/**
+ * The model term matching uses, or `None` when it is off.
+ */
+selected_model_id: string | null, models: Array<MeaningModelStatus>, };
+export type MeaningCommand = { "kind": "status", } | { "kind": "download", id: string, } | { "kind": "select", id: string | null, } | { "kind": "remove", id: string, } | { "kind": "cancel", };
