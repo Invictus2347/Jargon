@@ -20,6 +20,16 @@
     ],
     "non_examples": [
       "our reliability at keeping promises to friends"
+    ],
+    "plain": [
+      "how much downtime can we afford each month",
+      "pick a number for how dependable the api should be",
+      "decide when to stop adding features and fix stability",
+      "we keep arguing about whether the service is good enough, so define a measurable bar and track how much slack we have left each quarter",
+      "product wants new releases every week but ops says things are shaky, so let's agree on a target and a rule that freezes launches once we've burned through our allowed failures",
+      "um sales keeps promising customers nines of availability and engineering has no idea if we hit it, so set up the actual measurement and the allowance for misses over thirty days",
+      "the platform team wants a policy where if the login service fails more than a small agreed amount this month, new feature work pauses until reliability recovers, so write that up with the metrics",
+      "can you help me work out a number for how often our payment flow is allowed to fail, how we count it, and what we do when we've used up the allowance"
     ]
   },
   {
@@ -47,6 +57,13 @@
     ],
     "non_examples": [
       "the slowest runner in the race"
+    ],
+    "plain": [
+      "the slowest requests are really slow",
+      "chart how long the slowest handful of calls take, not the middle of the pack",
+      "so basically the typical response is about fifty milliseconds but every so often somebody gets a multi second wait, and the average hides it, so let's measure and set a limit on that long slow end of the distribution",
+      "our search is quick for most queries but there's a bunch of outliers that take forever, so report on the near worst case so we know what the unlucky users experience",
+      "the checkout page sometimes freezes for a long time for a small group of shoppers, and the mean doesn't show it, so i want the monitoring to focus on those slow stragglers"
     ]
   },
   {
@@ -74,6 +91,16 @@
     ],
     "non_examples": [
       "a canary bird sings in the cage"
+    ],
+    "plain": [
+      "release to a tiny fraction of users first",
+      "put the new build on one server and see what happens",
+      "i don't want to push this to everyone at once, so send it to a small slice of traffic, watch the errors, and widen it if it's calm",
+      "start with one or two machines running the new code, and only continue if the graphs stay healthy",
+      "so basically last release broke things for everybody at the same time, and i want the next one to reach a small group of customers first so we catch problems while they only hit a few people",
+      "um can the pipeline roll out in stages, like ten percent for an hour, then half, then everyone, automatically stopping if the failure rate goes up compared to the previous build",
+      "for the mobile backend, route a small share of live traffic to the updated service, check latency and errors against the old one, and then gradually increase if nothing looks off",
+      "our deploys are all or nothing right now, which is scary, so set up something where a handful of real users test the new version first as an early warning"
     ]
   },
   {
@@ -99,6 +126,14 @@
     ],
     "non_examples": [
       "paint it blue and green"
+    ],
+    "plain": [
+      "have two copies of production and move users from one to the other",
+      "i want a second complete setup built and tested quietly, then we point the traffic at it in one move, and the old one stays around as a fallback",
+      "build the next version in a parallel full stack, test it, then cut everyone over at once",
+      "so basically the way we deploy updates the servers in place and users see errors during it, so instead stand up a whole new identical environment next to the current one and flip the router when it's good",
+      "for the payments service we can't afford any interruption, so set up two matching production environments where one serves users and the other gets the new release, and then trade places",
+      "the deployment plan should avoid upgrading live machines, and rather bring up a fresh complete copy with the new code and move the load balancer to point at it"
     ]
   },
   {
@@ -125,6 +160,16 @@
     ],
     "non_examples": [
       "roll back the clock by an hour in the story"
+    ],
+    "plain": [
+      "if the release goes bad, put the old one back",
+      "need a fast way to return to yesterday's version",
+      "one click to revert production",
+      "keep the previous release ready so we can switch back the moment something looks wrong",
+      "the deploy tool should let me say go back to the version before this one and it just does it",
+      "so basically when a release causes errors we scramble and rebuild stuff by hand, and i want a single command that restores the last working build, including the config that went with it",
+      "i'm nervous about friday's release, so before we ship i want a tested plan for how to get back to the version that was running this morning if anything fails",
+      "the on call person should be able to restore the previous working release without needing the developer who made the change, so document and automate how to do that"
     ]
   },
   {
@@ -151,6 +196,12 @@
     ],
     "non_examples": [
       "infrastructure spending in the budget code"
+    ],
+    "plain": [
+      "right now only dave knows how the production network was clicked together, so write it down as something executable we can store in git",
+      "describe the databases, servers and firewalls in text files so a new region can be created with one command",
+      "um if the whole environment got deleted tomorrow we couldn't recreate it, so write definitions for all of it, networks, machines and permissions, so it can be rebuilt from the repo",
+      "i'd like changes to the infrastructure to go through pull requests like application code does, with a preview of what will change before it's applied"
     ]
   },
   {
@@ -177,6 +228,16 @@
     ],
     "non_examples": [
       "the boat started to drift from the dock"
+    ],
+    "plain": [
+      "production doesn't match what we think we deployed",
+      "someone tweaked the live servers by hand and now nobody knows what's different",
+      "staging works but production fails and i suspect settings were changed manually over time, so build a check that compares them",
+      "i want an alert when a machine's settings no longer match what's in the repository",
+      "so basically an engineer logged in and changed a firewall rule during an incident and never wrote it down, and now the live environment has a hidden difference from our definitions, so we need something that catches those silently changed settings",
+      "um can you set up a scheduled job that compares the running environment with the approved templates and reports every place they've diverged, then either fixes or flags it",
+      "our audit found several machines running settings nobody approved, so we need continuous comparison between what is actually deployed and what's supposed to be there",
+      "two of our five web servers behave differently and we can't figure out why, so figure out how they've slowly become unlike each other and stop it from happening again"
     ]
   },
   {
@@ -202,6 +263,17 @@
     ],
     "non_examples": [
       "a cookbook of steps for baking"
+    ],
+    "plain": [
+      "write down exactly what to do when the database alarm goes off",
+      "a how to for the person on call at 3am",
+      "document the fix steps for this recurring failure",
+      "new engineers panic when the queue backs up, so write a step by step guide they can follow without asking anyone",
+      "every alert should link to a page that says what it means and what to try first",
+      "put the recovery procedure for the cache outage somewhere everyone can find, with the commands to run in order",
+      "um i want a document for each critical alert explaining what it means, how to confirm it's real, who to escalate to, and the exact steps to restore service, so nobody has to improvise",
+      "the overnight person got paged for the payment backlog and had no idea what to do, so write a procedure with screenshots and commands that anyone on the team could follow",
+      "can you turn the knowledge in dave's head about restarting the ingest pipeline into a numbered guide that a tired stranger could follow during an emergency"
     ]
   },
   {
@@ -227,6 +299,14 @@
     ],
     "non_examples": [
       "write up what happened at the wedding"
+    ],
+    "plain": [
+      "we need a document about the incident and what we change",
+      "after friday's failure i want a timeline of events, the root causes, and a list of fixes, written so nobody feels attacked",
+      "make a report on the failure that focuses on how the system let it happen rather than who pressed the button",
+      "so basically yesterday's two hour outage was caused by a bad config push and everyone's tense, so i want a calm, factual write up of the sequence, contributing factors and follow up tasks with owners, without assigning fault to a person",
+      "um leadership is asking for a summary of the payment failures, so draft a document covering impact, detection, response, the underlying causes and the action items, in a tone that doesn't blame the engineer who deployed",
+      "can you help me structure a meeting and a document after our outage, with a timeline, what went well, what went badly, and concrete next steps, and make it clear it's about learning rather than punishing anyone"
     ]
   },
   {
@@ -250,6 +330,13 @@
     ],
     "non_examples": [
       "too many alerts on my phone from games"
+    ],
+    "plain": [
+      "cut down the pointless notifications from our monitoring",
+      "we get hundreds of warnings a day and nobody looks at them anymore, so a real emergency would get lost in the noise",
+      "only wake people up for things that actually hurt customers and quiet the rest",
+      "the pager goes off for brief blips that fix themselves, so tune it to stop interrupting engineers for those",
+      "um our slack alerts channel has thousands of unread messages and people have muted it, so figure out what to delete, merge or downgrade so that what remains is worth acting on"
     ]
   },
   {
@@ -275,6 +362,14 @@
     ],
     "non_examples": [
       "scale the image up when it's busy"
+    ],
+    "plain": [
+      "add more machines when we're busy and drop them when we're not",
+      "the site falls over on sale days, make it grow by itself",
+      "when the queue gets long spin up extra workers, and when it's short get rid of them",
+      "we keep over provisioning for peak, so make the cluster size follow demand automatically",
+      "so basically during product launches the app gets slow because we have a fixed number of servers, and the rest of the month they sit idle, so i want it to expand and shrink according to load on its own",
+      "our bill is huge because we run enough servers for black friday all year, so make the capacity track real demand and cost less on a normal day"
     ]
   },
   {
@@ -301,6 +396,14 @@
     ],
     "non_examples": [
       "do a health check with my doctor"
+    ],
+    "plain": [
+      "the load balancer keeps sending users to a broken instance",
+      "have a url that tells whether the app is okay",
+      "don't route anything to it until it finished starting up",
+      "the container shows as running but the app inside is stuck, so there should be a simple way for the platform to ask if it's actually fine",
+      "so basically new pods get traffic before they've loaded their data and users see errors for the first thirty seconds, so the system needs a way to know when an instance is genuinely prepared",
+      "a bad instance with a dead database connection still looks alive to the balancer and keeps receiving requests, so add an endpoint that checks its dependencies and returns failure if they're down"
     ]
   },
   {
@@ -326,6 +429,15 @@
     ],
     "non_examples": [
       "observe the birds in the garden"
+    ],
+    "plain": [
+      "we have no idea what's going on inside the system when it breaks",
+      "see where a request spent its time across all our services",
+      "when something fails we dig through random log files on five machines, so set up something that lets us find out what happened quickly",
+      "debugging is guesswork because we can't see inside the app while it runs, so capture enough signals to explain odd behavior",
+      "so basically our microservices call each other in long chains and when one is slow we can't tell which, so we need a way to see the whole path and what each hop did with timings and errors",
+      "after the last incident we couldn't explain the behavior because nothing was being recorded in useful detail, so let's instrument the services so that unknown problems can be investigated from the outside",
+      "i want to look at a spike on a graph, click into it, and see the individual slow calls and what they did on every service they touched"
     ]
   },
   {
@@ -349,6 +461,16 @@
     ],
     "non_examples": [
       "time to recover from the flu"
+    ],
+    "plain": [
+      "measure the gap between something breaking and everything working again",
+      "outages last too long, so track the average duration from when it breaks to when customers are fine and make it shorter",
+      "i want a number that shows whether we're getting quicker at fixing incidents over the quarter",
+      "the last three incidents each took over four hours to resolve, so what can we change to restore service faster",
+      "so basically leadership asks if we're improving, and the honest answer is we don't know, so i want to record start and end of each incident, compute the average restoration time, and set a goal to reduce it",
+      "um our detection is okay but the recovery part is slow because people hunt for access and context, so i want ideas to cut the time from the alert to the system being healthy again and a way to see the trend",
+      "for the reliability report, include how quickly we got service working again after each breakage this year, averaged, and compare it against last year so we can show it improving",
+      "can you work out what slows down our response when things break and propose changes so that the typical time until everything is back to normal drops by half"
     ]
   },
   {
@@ -371,6 +493,16 @@
     ],
     "non_examples": [
       "the field work was toil in the sun"
+    ],
+    "plain": [
+      "we waste hours every week doing the same manual server chores",
+      "automate the boring repetitive stuff the ops team does by hand",
+      "stop having engineers copy and paste commands for every release",
+      "ops is drowning in tickets that are all the same fix, so get rid of the busywork with scripts or tools",
+      "so basically our sre team does so much repetitive manual work that they never have time to improve anything, so measure how much of their week it eats and plan to automate the biggest ones",
+      "um creating accounts for new hires involves ten manual steps across four systems and it's the same every time, so make it a self service thing so nobody has to do it by hand anymore",
+      "we want to track how much of the team's time is spent on mundane, manual, repeatable tasks that scale with the size of the system, and then set a limit and automate the worst offenders",
+      "each deploy needs somebody to run through the same list of manual commands, and it doesn't add any lasting value, so replace it with an automated pipeline"
     ]
   },
   {
@@ -397,6 +529,14 @@
     ],
     "non_examples": [
       "break the plates on purpose at the party"
+    ],
+    "plain": [
+      "shut down a random machine in production to see if anything breaks",
+      "i want to practice failures before they happen for real",
+      "deliberately cause problems in a safe way to test our resilience",
+      "add delays and dropped connections between services to check that the system copes",
+      "so basically we claim the app can survive a server dying, but nobody has ever tested it, so set up experiments that cause real faults on purpose, starting small, and watch what happens",
+      "can you design a game day where we purposely take down parts of the system one at a time, define what should still work, and observe whether those assumptions are true"
     ]
   },
   {
@@ -423,6 +563,13 @@
     ],
     "non_examples": [
       "a spike in the volleyball scene"
+    ],
+    "plain": [
+      "notify us if the traffic pattern doesn't look like normal",
+      "i want a warning if signups suddenly fall far below what we'd expect for a tuesday morning",
+      "so basically we can't set a single limit for requests because it varies massively through the day, so instead let it compare against the usual pattern for this time and alert when the number is way outside that range",
+      "um fraud shows up as weird patterns in the payment data, so i want a job that learns the typical behavior and automatically picks out the things that stand apart without us writing a rule for each case",
+      "our metrics have seasonality and growth, and static alarms are either too noisy or too late, so use something smarter that models the expected value and highlights deviations from it"
     ]
   },
   {
@@ -448,6 +595,14 @@
     ],
     "non_examples": [
       "the light switch is in the hallway"
+    ],
+    "plain": [
+      "if the new thing goes wrong we need to shut it down instantly",
+      "a way to disable that part of the app without releasing code",
+      "i want a setting that immediately stops the expensive background job if it starts hammering the database",
+      "um add a control in the admin panel that makes the new checkout flow go back to the old one for everybody immediately, no redeploy, because we're nervous about launch day",
+      "for the ai assistant feature, if it starts saying inappropriate things we need a safe emergency way to disable it across the whole product in seconds, and it should fail closed",
+      "can we wire up a flag that instantly removes the beta upload tool from all users the moment something goes wrong, and make sure it doesn't depend on the thing that might be broken"
     ]
   },
   {
@@ -471,6 +626,15 @@
     ],
     "non_examples": [
       "it's cold outside and the car won't start"
+    ],
+    "plain": [
+      "the first visit after quiet hours is painfully slow",
+      "the function takes forever the first time it runs",
+      "users hit a long delay when nothing has used the service for a while",
+      "our serverless endpoint is quick all day but if nobody calls it for ten minutes the next person waits several seconds, so reduce that wait",
+      "why does the lambda take so long on the very first call after it's been sitting around",
+      "our scale to zero setup saves money but the initial request after an idle period times out for some users because the service has to come alive from nothing, so address that delay",
+      "the ml endpoint takes thirty seconds to answer the first request after a quiet spell because it loads the model into memory, and every following request is quick, so help me fix it"
     ]
   },
   {
@@ -497,6 +661,14 @@
     ],
     "non_examples": [
       "keep a few warm blankets ready for guests"
+    ],
+    "plain": [
+      "keep a few machines already booted so there's no wait",
+      "have spare workers sitting ready for sudden demand",
+      "when a user clicks run we spend a minute starting a new sandbox, so keep a few prepared ones standing by that can be handed out immediately",
+      "the game servers take too long to spin up for a new match, so we should have some prepared ahead of time",
+      "so basically each build job waits for a fresh runner to boot and install things, and developers hate it, so i want idle machines pre initialized and waiting so a job can grab one right away",
+      "um for the notebook product, launching a new environment takes forever because it starts from scratch, so can we maintain a small stock of ready made ones that get assigned to users and then refilled in the background"
     ]
   }
 ]

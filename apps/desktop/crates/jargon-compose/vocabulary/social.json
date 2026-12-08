@@ -23,6 +23,14 @@
     ],
     "non_examples": [
       "the opening line of my cover letter should be warmer"
+    ],
+    "plain": [
+      "make the start of my reel impossible to skip",
+      "people swipe away right away, fix my intro",
+      "I need a punchy way to open this video",
+      "why do viewers leave my youtube shorts almost immediately, what should I say right at the start",
+      "um this clip about saving money is good in the middle but nobody makes it past the opening, so help me come up with a bold first line and a visual to go with it",
+      "I run a small bakery account and I want the first couple of seconds of each video to make people curious enough to stay, what are some options"
     ]
   },
   {
@@ -41,6 +49,14 @@
     ],
     "non_examples": [
       "interrupt the build when the pattern in the log file matches"
+    ],
+    "plain": [
+      "the video feels flat, shake it up every few seconds",
+      "I want a sudden zoom or sound effect in the middle so people don't zone out",
+      "my explainer is one long steady stretch and people stop paying attention, throw in surprising moments to snap them out of it",
+      "what can I do mid video to jolt the audience back when they're about to swipe",
+      "so the middle of my tiktok drags and the numbers dip there, I'd like something unexpected, like a quick cut to a new angle or a loud sound, to reset everyone's attention",
+      "put in an unexpected change at the point where people usually tune out"
     ]
   },
   {
@@ -70,6 +86,14 @@
     ],
     "non_examples": [
       "improve customer retention for our monthly subscription app"
+    ],
+    "plain": [
+      "keep viewers around until the end",
+      "the graph in my analytics falls off a cliff at ten seconds, help me figure out what to change",
+      "I want more people to stay for the whole youtube video instead of leaving after a minute",
+      "what editing choices make folks stick around rather than bail partway through",
+      "so basically I looked at the stats for my last five videos and everyone's gone by about the fourth second, can you suggest how to restructure the script so more of them stay to the finish",
+      "um my podcast clips lose most of the audience in the first half, so look at the script and tell me where it probably loses people and how to fix those spots"
     ]
   },
   {
@@ -91,6 +115,15 @@
     ],
     "non_examples": [
       "track the time spent on the checkout page"
+    ],
+    "plain": [
+      "make people spend longer on my videos",
+      "how do I raise how long viewers stay on average",
+      "I want to increase the total minutes people spend with my channel since that's apparently what gets recommended",
+      "does it matter how much of my short people actually see, and how do I improve it",
+      "so my reels have lots of views but each person only sticks around for like two seconds on a thirty second clip, and I've heard the app ranks on how much of the clip is seen, so what should I change",
+      "um I'm planning my youtube strategy and I'd like to optimize for how long people end up spending on my content overall, not just clicks, what should I focus on",
+      "help me improve the numbers that show how much of each video gets seen"
     ]
   },
   {
@@ -112,6 +145,15 @@
     ],
     "non_examples": [
       "tell the user to confirm the email address on signup"
+    ],
+    "plain": [
+      "end the video by telling them what to do next",
+      "what should I say to get viewers to click the link",
+      "my videos just stop with no ask, so people leave without doing anything, add a clear final request",
+      "write the last few seconds so the audience knows exactly what step to take, like going to my profile or joining the newsletter",
+      "so basically I get a lot of views on my tutorials but almost nobody signs up for my course, can you write a line for the end that points them to the one thing I want them to do",
+      "I want one single clear instruction at the end of every video rather than five different asks, suggest wording for a cooking channel",
+      "add a concluding prompt that nudges viewers to take the next action"
     ]
   },
   {
@@ -143,6 +185,15 @@
     ],
     "non_examples": [
       "burn the disk image onto a usb for the machine"
+    ],
+    "plain": [
+      "put the words on screen as they're spoken",
+      "people watch with sound off, show what I'm saying",
+      "make the subtitles part of the video itself",
+      "the subtitles I upload separately disappear on some platforms, so bake them into the actual footage",
+      "can you style the spoken words so each one pops up on the video as it's said",
+      "for my linkedin clips I need the dialogue shown as text inside the image itself, not as a separate file viewers can turn off",
+      "embed the transcript into the video frames so it can't be hidden"
     ]
   },
   {
@@ -167,6 +218,17 @@
     ],
     "non_examples": [
       "cut out the pause in the song at the end of the playlist"
+    ],
+    "plain": [
+      "remove all the awkward silences from my recording",
+      "tighten up the video so it moves faster",
+      "trim out where I stumble and pause",
+      "I ramble and breathe between sentences, can you clip out all the gaps so it feels snappy",
+      "my talking video has long dead stretches, so chop each sentence to start right when I speak",
+      "so basically I recorded ten minutes in one take and there are tons of um moments and pauses, I'd like the edit to skip straight from one sentence to the next with no gaps so the pace feels energetic",
+      "um I'm making short educational videos and want that fast, no breathing room look where every pause is deleted and the picture just hops forward a little each time",
+      "my podcast video feels slow because of the silence between answers, what's the editing approach to cut right through it and keep the energy up",
+      "snip out every pause so each line comes right after the last"
     ]
   },
   {
@@ -190,6 +252,13 @@
     ],
     "non_examples": [
       "add a roll of cinnamon bread to the bakery menu"
+    ],
+    "plain": [
+      "my video is just my face the whole time, add something to look at",
+      "cover the edits with relevant images",
+      "while I explain how the app works I want screen clips and product shots playing over my voice",
+      "what should I put on screen while the narration goes on so it isn't a static shot",
+      "add secondary visuals that illustrate what's being said"
     ]
   },
   {
@@ -214,6 +283,17 @@
     ],
     "non_examples": [
       "add a review queue to the admin panel"
+    ],
+    "plain": [
+      "make the ad look like a normal person filmed it",
+      "it should feel homemade and real, not polished",
+      "I want this to look like a happy buyer made it on their phone",
+      "our ad looks too slick and people ignore it, make it seem like a casual clip a regular user recorded",
+      "shoot the product demo handheld with natural lighting so it feels like a friend recommending it",
+      "so basically we sell skincare and our studio shots aren't converting, so I want videos that seem like a real customer filming themselves in the bathroom, a bit messy and honest, to build trust",
+      "um instead of a professional shoot let's do something that looks like an everyday person showing off what arrived in the mail, with shaky camera and unscripted talking",
+      "our brand videos feel corporate, so write a script and shot list for something that comes across as genuine and unproduced, like it came from someone's camera roll",
+      "give it an unpolished, authentic look as if a customer posted it"
     ]
   },
   {
@@ -238,6 +318,13 @@
     ],
     "non_examples": [
       "add a talking points slide to the deck"
+    ],
+    "plain": [
+      "how do I frame a video of someone explaining directly to the viewer",
+      "I want a simple video where I sit and look into the lens and tell the story",
+      "set up my lighting and background for a video where I just speak straight at the audience",
+      "so I'm a dentist making educational videos and it'll just be me talking to the lens in my office, no fancy visuals, so help me with the framing, background and how to keep it engaging",
+      "plan a founder update video where the ceo is on screen alone, speaking toward the lens, nothing else going on"
     ]
   },
   {
@@ -262,6 +349,15 @@
     ],
     "non_examples": [
       "make the page layout vertical on the mobile site"
+    ],
+    "plain": [
+      "export it so it isn't letterboxed on mobile",
+      "my landscape video looks tiny on instagram stories",
+      "reframe the clip so it's tall and narrow for phone viewers, with the speaker centered",
+      "I recorded sideways and now there are huge black bars on tiktok, so convert it to the shape that fills the display",
+      "so basically I shot the whole thing in widescreen on my camera and now want to post it on reels and shorts, can you tell me how to crop and reposition so the subject stays in frame on a tall screen",
+      "um I'm setting up my camera for the product videos and want to film in the orientation people use when holding a phone normally, what resolution and framing should I use",
+      "make the video the shape that takes over a whole phone display when held upright"
     ]
   },
   {
@@ -288,6 +384,15 @@
     ],
     "non_examples": [
       "the trend line in the sales chart is going up"
+    ],
+    "plain": [
+      "use whatever song everyone is using right now",
+      "pick audio that's blowing up this week",
+      "find music that's catching on so my post gets pushed",
+      "I want to put a popular clip's audio under my video so the app shows it to more people",
+      "so basically my last few reels flopped with original music, and I noticed accounts that reuse the audio everyone's hopping on get way more views, so how do I find and use that kind of thing for my pottery videos",
+      "um I'd like to jump on what's popular at the moment, so recommend a way to choose audio that's currently going around, and tell me how to make it fit my topic without feeling forced",
+      "my niche is fitness and I want to ride the wave of whatever is hot on the app, so help me find the clip everyone's reusing and plan a video to go with it"
     ]
   },
   {
@@ -312,6 +417,14 @@
     ],
     "non_examples": [
       "the pillars of the bridge need an inspection report"
+    ],
+    "plain": [
+      "what should my account be about, consistently",
+      "I post random stuff and need a few main subjects",
+      "for my fitness brand I want a few steady subjects I always talk about so people know what to expect from me",
+      "how do I organize everything I could post into a small number of recurring categories",
+      "um people don't understand what my page is for because one day it's recipes and the next day it's travel, help me narrow down into a few core themes that all tie to the same audience",
+      "define the small set of subjects my posts should always fall under"
     ]
   },
   {
@@ -336,6 +449,14 @@
     ],
     "non_examples": [
       "how often should i water the plants"
+    ],
+    "plain": [
+      "how many times a week should I put up videos",
+      "I keep disappearing for weeks, help me stay regular",
+      "is it better to put out something every day or a few times a week, and at what hours should it go live",
+      "my account went quiet and the numbers fell, so how often should I come back to publishing",
+      "so basically I'm a one person business and I can only produce about two videos a week, can you set up a simple weekly rhythm for when to put them out and how to stay on it without burning out",
+      "work out how often and when I should publish"
     ]
   },
   {
@@ -363,6 +484,15 @@
     ],
     "non_examples": [
       "resize the thumbnail grid in the photo gallery upload"
+    ],
+    "plain": [
+      "design the picture people see before clicking my video",
+      "the little picture for my cooking video is dull, give me ideas that make people want to click",
+      "I need a face, a few words and bright colors on the still that shows up in search, what layout works",
+      "why do my youtube views stay low even when the title is good, is it the image shown in the feed",
+      "so basically my channel gets shown a lot in recommendations but the click rate is bad, and I suspect the still frame that represents each video is the issue, so how should I design it",
+      "um for tomorrow's upload I want to pick the best frame or make a custom graphic for the front of the video, and it needs to read clearly on a tiny phone screen",
+      "help me redo the preview pictures across my gaming channel so they look consistent and draw clicks, with bold text and expressive faces"
     ]
   },
   {
@@ -393,6 +523,16 @@
     ],
     "non_examples": [
       "close the open loop over the array of files in the script"
+    ],
+    "plain": [
+      "keep people guessing until the last second",
+      "set up a question at the start and answer it at the end",
+      "tease something so they have to watch to find out",
+      "I want to say something is coming later in the video so viewers don't leave before I get to it",
+      "how do I raise a mystery early and only resolve it right at the finish so the audience stays",
+      "don't reveal the surprise upfront, make them stick around to learn what it is",
+      "write the script for a mystery themed short where each scene leaves something unexplained that pushes people to the next part",
+      "leave a question hanging that pulls viewers along until it's answered"
     ]
   },
   {
@@ -421,6 +561,17 @@
     ],
     "non_examples": [
       "plan how to pay off my credit card"
+    ],
+    "plain": [
+      "the ending needs to actually deliver what I promised",
+      "people feel cheated at the end of my videos",
+      "make the finish worth the wait",
+      "I promised a big transformation at the start, so now I need the ending to really show it and satisfy",
+      "my video teased a secret and then fizzled out, how do I conclude so viewers feel it was worth sticking around",
+      "so basically I title my videos with bold claims, and the comments say that they didn't get what the title promised, so let me rewrite the ending to actually give the thing and feel satisfying",
+      "um for my makeover reel I want the final reveal to land with a bang, since the entire video builds up to it, so help me script and time it",
+      "the setup for my science experiment is great, but the result is underwhelming, how can I make the conclusion match the excitement I built",
+      "make sure the conclusion rewards the viewer for what was set up earlier"
     ]
   },
   {
@@ -451,6 +602,13 @@
     ],
     "non_examples": [
       "stitch the panorama photos together"
+    ],
+    "plain": [
+      "I want to react to somebody's tiktok using their footage",
+      "use a piece of someone else's post and then follow it up with my answer",
+      "I disagree with a popular video and want to answer it by showing it and then my take",
+      "um I want to build engagement by responding to what bigger accounts post, mixing their clip with my commentary, what's the best way to set that up and not get in trouble",
+      "I'd like to do a response where I watch someone's video and react live in a split view, tell me how to plan it for my cooking channel"
     ]
   },
   {
@@ -481,6 +639,14 @@
     ],
     "non_examples": [
       "add a carousel component to the homepage hero in react"
+    ],
+    "plain": [
+      "turn my tips into a series of slides on instagram",
+      "I want to explain the five steps in a post where each step is its own picture and people move through them",
+      "how do I lay out a multi image post that gets saved a lot, with a strong first image and a final slide",
+      "so basically I teach photography and want to share a tutorial on instagram as a sequence of screens that people tap through, one idea per screen, so help me plan the slides and the order",
+      "um can you outline a ten slide post for my bakery explaining how sourdough works, with a cover that makes people stop and a last slide that asks them to share",
+      "create a multi page image post that people scroll sideways through"
     ]
   },
   {
@@ -505,6 +671,16 @@
     ],
     "non_examples": [
       "tag the release commit with the version number"
+    ],
+    "plain": [
+      "stop asking people to like my posts, it looks desperate",
+      "will the app punish me for begging in the caption",
+      "my post says like and share or you'll have bad luck, should I remove that",
+      "I keep ending with comment below if you agree, and my reach is dropping, is that why",
+      "how do I get more comments without sounding like I'm pleading for them",
+      "so basically a competitor's posts all say things like comment yes if you want the guide and tag three friends, and they get huge numbers, but I worry the platform penalizes that, so what should I do instead",
+      "um my giveaway rule is to like, follow and share in order to enter, and I'm told that kind of thing hurts visibility, so help me rework it to feel more natural",
+      "edit the caption so that it doesn't beg people for reactions but still invites a real conversation about the topic"
     ]
   },
   {
@@ -529,6 +705,15 @@
     ],
     "non_examples": [
       "proof the documentation for typos before sharing"
+    ],
+    "plain": [
+      "show that lots of people already love it",
+      "people don't trust us yet, add evidence that others do",
+      "how do I show that thousands of customers already bought this without sounding like I'm bragging",
+      "so basically our landing video is just me saying it's great, and no one believes me, so I'd like to weave in snippets of real people raving about it, and numbers like how many have signed up",
+      "um for the app promo I want the video to include a quick montage of five star reviews and a counter showing how many people are using it, to build confidence in strangers",
+      "the course ad has no credibility, so help me layer in student results, their messages, and a number of enrolled people at the right moments",
+      "make viewers trust it by showing others have already vouched for it"
     ]
   },
   {
@@ -557,6 +742,15 @@
     ],
     "non_examples": [
       "write a for loop that counts to ten"
+    ],
+    "plain": [
+      "make the video start over smoothly when it ends",
+      "the end should connect back to the beginning",
+      "I want people to rewatch without noticing it restarted",
+      "how do I structure a short so that when it finishes and replays, it feels like a continuous cycle",
+      "can you plan a clip where the last line sets up the first one so people watch it again and again",
+      "um I'm making a satisfying cooking short and want the final shot to match the first shot exactly, so when it restarts it looks like one endless motion",
+      "for my music visual I want the picture and the beat to come back round perfectly, so that nobody can tell where it begins or ends"
     ]
   },
   {
@@ -589,6 +783,16 @@
     ],
     "non_examples": [
       "summarize part 2 of the novel for my book club"
+    ],
+    "plain": [
+      "split my long story into several posts people follow",
+      "make them want to come back tomorrow for the next one",
+      "plan a run of connected videos on one topic",
+      "I have a big story that's too long for one clip, so break it into chapters and end each with a reason to see the next",
+      "how do I turn a single idea into a multi episode run so followers return every week",
+      "so basically I'm documenting my house renovation and instead of random posts I'd like to make it a numbered run where each video picks up where the last left off, and the end of each one makes viewers want the next",
+      "my longest tiktok got cut off at the time limit, so I need to divide it into pieces and end the first on a moment that makes people look for the rest",
+      "organize my content into continuing installments that keep an audience returning"
     ]
   },
   {
@@ -619,6 +823,13 @@
     ],
     "non_examples": [
       "add a figure caption below the chart in the html"
+    ],
+    "plain": [
+      "what should I say below this photo",
+      "need words and tags to publish with my reel",
+      "come up with the text that goes under my product launch clip, with a strong first line and relevant keywords",
+      "what do I put in the description box when I upload so the right audience sees it",
+      "so basically I have the video done and ready to upload but I always stall at the description, so write a few versions with a hook up front, some searchable words, and a small nudge to follow"
     ]
   },
   {
@@ -646,6 +857,15 @@
     ],
     "non_examples": [
       "repurpose the old kitchen table as a desk"
+    ],
+    "plain": [
+      "take my hour long interview and make little pieces out of it",
+      "turn this blog post into a bunch of posts for different apps",
+      "how do I make one piece of content work across instagram, linkedin and tiktok without recording new things",
+      "I made a long youtube tutorial and now want to slice it into small bits that fit each platform",
+      "um my webinar has great nuggets buried in the hour, so find the standout parts, and tell me how to format each into a quick post for the different networks",
+      "I wrote a long newsletter and want to adapt the main ideas into videos, graphics and threads so I don't start from scratch each time",
+      "reuse one big piece of content into many smaller ones for all my channels"
     ]
   }
 ]

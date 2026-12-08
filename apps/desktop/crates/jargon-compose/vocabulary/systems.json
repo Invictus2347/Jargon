@@ -24,6 +24,15 @@
     ],
     "non_examples": [
       "charge a flat five dollars for the premium plan"
+    ],
+    "plain": [
+      "customer got billed two times for one checkout",
+      "tapping pay twice shouldn't take money twice",
+      "when the app times out and tries again, make sure the same purchase isn't recorded again",
+      "our webhook handler sometimes runs the same signup again and we end up with a doubled account",
+      "I want the api to recognise a repeat of the same call and just hand back the first answer",
+      "so basically mobile networks are flaky, the phone resends the booking request, and now we've got two bookings for one tap, can you stop that from happening on the server side",
+      "how do I let a client safely re-send a request without the server doing the work a second time"
     ]
   },
   {
@@ -44,6 +53,17 @@
     ],
     "non_examples": [
       "two people can edit the document in turn"
+    ],
+    "plain": [
+      "two people hitting save at once breaks the data",
+      "sometimes the seat gets sold to both buyers",
+      "it only breaks occasionally, depends which request lands first, and the final inventory number is off",
+      "two background jobs touch the same row and whichever finishes last wins, which isn't what we want",
+      "why does the score come out different when two players score in the same instant",
+      "so we have a checkout where if two customers grab the last item within a few milliseconds of each other both of them get a confirmation, and I need that fixed properly",
+      "the leaderboard update reads the number, adds one, writes it back, and when lots of players finish together we lose some points, it's not consistent at all",
+      "um this bug is really hard to reproduce, only shows up under load, and it looks like the order things happen in decides whether we get the right balance or a wrong one",
+      "make the stock decrement safe when lots of buyers click buy simultaneously"
     ]
   },
   {
@@ -65,6 +85,16 @@
     ],
     "non_examples": [
       "wait for the user to click the button"
+    ],
+    "plain": [
+      "the app just freezes and never recovers",
+      "two threads are stuck forever on each other's resources",
+      "why does the job hang and never finish",
+      "each service is holding something the other one needs, so nothing moves and we have to restart everything",
+      "transfer between two accounts locks up when two people send money to each other at the same moment",
+      "our worker pool locks up completely sometimes and cpu is at zero, I think they're blocking one another",
+      "so basically process A has the file and wants the printer, process B has the printer and wants the file, and now both just sit there indefinitely, how do we design around that",
+      "during the import the database sessions get stuck, neither one will let go of its rows until the other is done, and nothing times out, I need a real fix not a restart"
     ]
   },
   {
@@ -83,6 +113,14 @@
     ],
     "non_examples": [
       "keep the progress bar visible while it is busy"
+    ],
+    "plain": [
+      "the system is running hot but nothing actually completes",
+      "two clients keep backing off and trying again, forever",
+      "so we have two bots that each give way when they see the other one coming, and in the end they dance back and forth and never get through the door, I'd like to design that out",
+      "the sync agents keep detecting a conflict and each undoes its own change to let the other go first, then they both redo it, and this just repeats all night without finishing",
+      "um our elevator simulation has two cars that both yield whenever they meet, so they keep swapping and neither ever reaches the floor, what's the cleanest way to break that symmetry",
+      "how do I stop tasks from endlessly politely deferring to each other while still staying active"
     ]
   },
   {
@@ -103,6 +141,16 @@
     ],
     "non_examples": [
       "take turns reading the chapters aloud"
+    ],
+    "plain": [
+      "small jobs sit in the queue forever",
+      "the big batch job keeps hogging every worker",
+      "low priority tasks never get picked because high priority ones keep arriving, so they wait indefinitely",
+      "one noisy customer takes all the capacity and everyone else's requests just sit there unprocessed",
+      "why does my background thread never get any cpu time when the main ones are busy",
+      "so we have a scheduler that always takes the most urgent task first, and under heavy traffic the boring ones never get run at all, how should I make it fairer",
+      "um our lock is unfair, the same few writers keep winning it back to back, and the readers waiting in line have been stuck for hours without ever getting in",
+      "make sure every request eventually gets handled even when the system is swamped"
     ]
   },
   {
@@ -122,6 +170,16 @@
     ],
     "non_examples": [
       "nothing bad happens when you click the link"
+    ],
+    "plain": [
+      "prove the system never does wrong and also finishes",
+      "I need two guarantees, nothing broken and eventual progress",
+      "how do I specify bad things can't happen but good things do",
+      "for the protocol I want to state both that it never reaches an invalid state and that every request gets an answer sometime",
+      "is staying correct the same as making progress, because our design does one but I'm not sure about the other",
+      "for the model checking work I need to separate the rules that say no bad state is ever reached from the rules that say a good state will eventually be reached, and phrase them clearly",
+      "um for the elevator controller, we've shown the doors never open while moving, but we haven't shown that every call is eventually served, can you write that up as a pair of properties",
+      "explain the difference between never breaking and always eventually completing for our reliability review"
     ]
   },
   {
@@ -140,6 +198,16 @@
     ],
     "non_examples": [
       "write the latest news in the newsletter"
+    ],
+    "plain": [
+      "after a write completes everyone must see it",
+      "no client should ever read old data after a confirmed update",
+      "I want the distributed map to act like a single variable, so operations look like they happened at one instant in real time",
+      "customers shouldn't be able to read a balance that's older than a transfer someone already got confirmed for",
+      "so basically our key value store sometimes returns an older value after a write was acknowledged, and I want the strongest guarantee where each call seems to take effect at exactly one moment between start and finish",
+      "for the leader lock service the reads have to reflect the most recent acknowledged change no matter which replica answers, otherwise two clients think they hold it",
+      "um we're choosing a consistency level for the config store and I need the one where everything looks instantaneous and ordered, as if there were just one machine, what do we need",
+      "how can I check whether our database ever shows a value older than something already acknowledged"
     ]
   },
   {
@@ -157,6 +225,14 @@
     ],
     "non_examples": [
       "show the results one at a time in the list"
+    ],
+    "plain": [
+      "transactions overlapping shouldn't change the outcome",
+      "we're seeing weird anomalies where two overlapping transactions both read the same thing and both commit, resulting in a state no sequential run could produce",
+      "which isolation setting gives me the guarantee that overlapping transactions can't produce results that sequential execution couldn't",
+      "so basically the booking system lets two staff members read the same free room and both reserve it, and I need the database to guarantee that whatever happens is equivalent to some strict ordering of their actions",
+      "our tests on the ledger showed write skew, each transaction looked fine alone, but together they broke the rule, and I want the strongest isolation level that rules out any such thing",
+      "can you check that these concurrent writes can't produce an outcome impossible in a sequential schedule"
     ]
   },
   {
@@ -178,6 +254,16 @@
     ],
     "non_examples": [
       "copies of the report are stored in the shared folder"
+    ],
+    "plain": [
+      "the copies will agree once things settle down",
+      "it's fine if the numbers are briefly different between servers",
+      "users in europe sometimes see yesterday's profile after an update, but it fixes itself shortly after",
+      "why do my two databases disagree right after a write and then agree a minute later",
+      "so basically I'm designing a shopping cart that has to stay up even during network splits, so different nodes might hold different versions for a while, and they should all end up identical once messages get through",
+      "the search index lags behind the main database by a few seconds and that's acceptable, I just want the design and the user messaging to reflect that everything lines up in the end",
+      "um for the analytics dashboards I don't need exact real time numbers, I'm happy if each node eventually reaches the same total without any coordination, how should I describe that",
+      "how do I handle the window where one server has the new value and another still has the old"
     ]
   },
   {
@@ -198,6 +284,14 @@
     ],
     "non_examples": [
       "save the settings file to the desktop"
+    ],
+    "plain": [
+      "after I post a comment it doesn't show up for me",
+      "the page reloads and my change isn't there yet",
+      "our app writes to the primary but reads from a replica, so people don't see what they just did until later",
+      "so basically users add an item to their wishlist, get redirected to the list page, and it's not there because the read came from a lagging copy, which is confusing for the person who just did it",
+      "um I need to make sure that after a user sends a message they always see it in their own thread, even if the other readers might get it a moment later, how should the reads be routed",
+      "make sure a person always sees their own latest update after saving"
     ]
   },
   {
@@ -221,6 +315,17 @@
     ],
     "non_examples": [
       "it is all or nothing for the grand prize, one winner"
+    ],
+    "plain": [
+      "either everything saves or nothing does",
+      "don't leave the database in a half finished state",
+      "if the second step fails undo the first",
+      "when a transfer fails midway the money has left one account but never arrived in the other, fix that",
+      "how do I make several table updates succeed together or be undone together",
+      "so basically placing an order writes to orders, inventory and payments, and sometimes the last write errors out, leaving us with an order that has no payment record, I'd like it all to be a single unit that reverts completely on any failure",
+      "our import script crashes halfway through and leaves the database with some of the rows added and the rest missing, which makes it really hard to rerun, I want it to be clean either way",
+      "um in the booking flow we reserve the seat and then charge the card, and if the charge fails the seat stays reserved forever, so can we wrap those so they stand or fall together",
+      "make these three writes behave as one indivisible step"
     ]
   },
   {
@@ -240,6 +345,16 @@
     ],
     "non_examples": [
       "add a total row to the table"
+    ],
+    "plain": [
+      "this has to hold true no matter what happens",
+      "stock count should always match the sum of the bins",
+      "add a check after every update that the totals still line up, and fail loudly if they don't",
+      "there's a rule in our system that a user always belongs to exactly one team, and I want that enforced and tested constantly",
+      "how do I write down a rule that must stay true at every step of this state machine",
+      "so basically the ledger entries should always sum to zero, and I want a test that runs after each operation and screams if that ever stops being true, even in weird edge cases",
+      "we keep finding bad data where a child has no parent, and I'd like the code to state the condition that must be always satisfied and verify it after any change to the tree",
+      "um for the inventory module the number reserved plus number available has to equal the total at all times, can you write that down as a property and add a property based test for it"
     ]
   },
   {
@@ -260,6 +375,17 @@
     ],
     "non_examples": [
       "the test passes after the fix"
+    ],
+    "plain": [
+      "this test passes but it never checked anything",
+      "the check is green because the list was empty",
+      "why does my assertion pass on zero results",
+      "every item in the list satisfies the condition, but the list has nothing in it, so the pass means nothing",
+      "our test suite looks great but a bunch of them loop over an empty fixture and never assert a thing",
+      "I think the validation is passing only because no records matched the filter in the first place",
+      "so basically the property test generated no cases because of an overly strict filter, and it reported success, I need a way to catch tests that succeed just because there was nothing to examine",
+      "um can you add a guard to the checker so that if the thing it's supposed to verify doesn't exist or is empty, it complains instead of reporting everything's fine",
+      "how do I avoid a green result that only happens because no examples were ever run"
     ]
   },
   {
@@ -282,6 +408,13 @@
     ],
     "non_examples": [
       "show the order status badge in green"
+    ],
+    "plain": [
+      "an order shouldn't jump from new to delivered",
+      "only certain moves between stages should be allowed",
+      "how do I make sure a subscription can only go from trial to active to cancelled in the right order",
+      "so basically our onboarding has a bunch of boolean flags like isVerified and hasPaid and they get into weird combinations, I want one clear list of stages with a table of which ones can lead to which",
+      "um refactor the game's enemy behavior so it's always in exactly one mode like idle, chase or flee, with defined rules for switching between them instead of a pile of if statements"
     ]
   },
   {
@@ -302,6 +435,15 @@
     ],
     "non_examples": [
       "show a history of every purchase on the profile page"
+    ],
+    "plain": [
+      "keep every change forever and work out the current balance from them",
+      "instead of overwriting the row, record each thing that was done and compute the present state from that list",
+      "we lost why the cart looked like it did, so let's keep a full ledger of actions and rebuild the cart by walking through them",
+      "how can I store only the changes and derive today's state by applying them in order",
+      "so basically I want the app to never update or delete anything, just add new facts like item added, item removed, and then whenever we need the current view we compute it from the whole sequence, which also lets us debug past states",
+      "um we need a way to fix a bug in how totals are computed and then recompute everyone's state from everything that ever happened, so keep all the past actions as the source of truth",
+      "design the data layer so the history is the real data and the current table is just a result of it"
     ]
   },
   {
@@ -323,6 +465,16 @@
     ],
     "non_examples": [
       "show when the file was last changed"
+    ],
+    "plain": [
+      "I need to see who deleted that record",
+      "keep a permanent list of every admin action for compliance",
+      "record every change along with the person and time",
+      "for the security review we need a tamper proof history of who accessed or changed customer data",
+      "how do I add a trail of every permission change that nobody can quietly edit afterwards",
+      "so basically finance wants to look back and see exactly which employee approved each payout and at what time, and the records shouldn't be editable by regular users, so please add that to the system",
+      "after the incident we had no way to tell which support agent changed the customer's email, I want every sensitive action logged with the actor, what changed and a timestamp",
+      "um can you add something so that whenever an admin touches a setting we write down who they are, what they did, and when, in a place where entries can only be added and never changed"
     ]
   },
   {
@@ -344,6 +496,14 @@
     ],
     "non_examples": [
       "send a message to the customer after the order"
+    ],
+    "plain": [
+      "make sure the message goes out if and only if the data was stored",
+      "we keep losing events when the server crashes right after saving",
+      "the database commit succeeds, then the app dies before telling kafka, and downstream services never hear about it",
+      "so basically after we insert an invoice we publish a message to the broker, but occasionally the publish fails after the commit and the rest of the company never finds out, and I'd rather not use a giant distributed transaction",
+      "um we can't have the user row created and the welcome event missing, so record the intent to publish in the same commit and have another process deliver it afterwards",
+      "stop the data change and the notification from ever disagreeing"
     ]
   },
   {
@@ -366,6 +526,13 @@
     ],
     "non_examples": [
       "send the invitation once to each guest"
+    ],
+    "plain": [
+      "the consumer sometimes processes the same message again",
+      "I've been told delivering each message precisely one time is impossible, so what should the receiving side do to be safe",
+      "so basically our subscription service pulls events from a queue, and during deploys the same event shows up again, which means a user gets credited twice, and I need the handler to cope with repeats rather than trying to prevent them",
+      "the vendor says their pipeline never loses anything but might hand over an item more than once, so tell me how to build the consumer so a repeated item doesn't change the result",
+      "um we want each notification to be sent just one time, but the system retries on failure, so I think we have to record which ones we've already handled and skip those, can you design that"
     ]
   },
   {
@@ -388,6 +555,17 @@
     ],
     "non_examples": [
       "the line at the cafe keeps growing at noon"
+    ],
+    "plain": [
+      "the queue keeps growing and memory is climbing",
+      "the sender should slow down when the receiver is swamped",
+      "we're accepting more work than we can process",
+      "I want the consumer to be able to tell the producer to hold off instead of buffering everything without limit",
+      "how do I make the pipeline push back instead of falling over when the input rate goes up",
+      "so basically the log shipper sends way faster than the database can write, the buffer fills until we run out of memory, and I want the writer to tell the sender to ease off or drop extras",
+      "our websocket server keeps pushing messages to slow clients and their outgoing buffers balloon, I need some way to pause sending or throw away stuff once a client can't absorb it",
+      "um when traffic spikes the api takes every request and then everything times out, so I'd like it to reject or delay new work early, rather than accept it all and choke",
+      "make the fast part of the system respect how fast the slow part can go"
     ]
   },
   {
@@ -408,6 +586,17 @@
     ],
     "non_examples": [
       "the herd of cows is moving at the same time"
+    ],
+    "plain": [
+      "when the cache clears everybody hits the database at once",
+      "after the outage every client reconnects in the same second and flattens us",
+      "all the servers wake up and fight for the same job",
+      "the popular page's cached copy expires and thousands of requests rebuild it simultaneously",
+      "every phone's app refreshes at exactly midnight and our backend gets a huge spike all in one instant",
+      "how do I stop a mass of clients from all asking for the same thing at the same moment",
+      "when our homepage cache key times out, a hundred workers all notice at once and all go to the database for the same query, I want only one to do the work while the others wait or get slightly stale data",
+      "um the cron on every machine fires on the hour exactly, and the downstream api gets a wall of traffic then nothing, so we need to fix the simultaneous arrival problem",
+      "prevent a sudden flood of identical requests when something expires"
     ]
   },
   {
@@ -429,6 +618,14 @@
     ],
     "non_examples": [
       "retry the failed upload button on the screen"
+    ],
+    "plain": [
+      "don't have all the clients retry at the same instant",
+      "the retry loop hammers the server too fast",
+      "when the call fails, try again after a pause that gets longer each time, with some randomness",
+      "our sdk retries every second on a fixed schedule and during an incident everyone lines up and makes it worse",
+      "so basically the mobile client retries immediately three times and then gives up, and when the backend has a hiccup thousands of devices do this in sync, so I'd like growing pauses with a random offset so they spread out",
+      "um I want a better way to retry the upload when the network drops, something that gives the other side time to recover and doesn't have every device knocking at the same beat"
     ]
   },
   {
@@ -451,6 +648,15 @@
     ],
     "non_examples": [
       "stop calling me back on the phone"
+    ],
+    "plain": [
+      "stop calling the payment service while it's down",
+      "one flaky dependency is dragging the whole app with it",
+      "quit sending requests to something that keeps erroring",
+      "when the recommendation api is failing, each of our requests waits for the timeout, and the whole site slows to a crawl",
+      "how do I keep a failing downstream from using up all our threads and taking us down too",
+      "so basically the shipping rates provider has outages, and during them every checkout hangs for thirty seconds waiting on it, so I want to detect the failures, short circuit the calls for a cooldown, and then try a few to see if it recovered",
+      "our service calls five others and when one of them goes bad the errors ripple back and everything fails together, I'd like the client to trip and fail immediately once too many calls have gone wrong"
     ]
   },
   {
@@ -473,6 +679,16 @@
     ],
     "non_examples": [
       "the app should still work on my old phone"
+    ],
+    "plain": [
+      "if search is down the rest of the app should keep going",
+      "show a simpler version when something fails",
+      "when the avatar service is unavailable just show initials rather than erroring out the whole profile page",
+      "I want checkout to keep working even when the loyalty points system doesn't respond, just without the points part",
+      "what should the app do for users when one of our backends is unreachable instead of showing a blank screen",
+      "so basically our product page depends on reviews, related items, and stock info from three different services, and right now if any of them hiccups the whole page errors, I want it to render what it can and quietly leave out the missing bits",
+      "um when the ai suggestions endpoint times out we should just show the normal editor with no suggestions, instead of an error dialog that blocks people from typing",
+      "make failures in side features not break the main thing users came to do"
     ]
   },
   {
@@ -492,6 +708,16 @@
     ],
     "non_examples": [
       "add a search box above the list of items"
+    ],
+    "plain": [
+      "the page runs hundreds of database calls to list users",
+      "loading the feed makes a separate lookup for every post",
+      "we fetch the list of orders and then go back to the database once per order to get the customer name",
+      "the profiler shows the same select repeated a few hundred times with different ids, can we get it all in one go",
+      "how do I stop my orm from hitting the database again for each child record",
+      "so basically the admin table takes ages to load because for each of the fifty rows it looks up the related author separately, and I want it to grab all the authors together up front instead",
+      "our graphql resolver fetches the comments for each post individually, so a page of twenty posts makes twenty one calls, I need to gather them and fetch in bulk",
+      "um I noticed the report generator walks over a thousand invoices and does a fresh lookup for every line item inside the loop, can you restructure it to pull everything it needs at once"
     ]
   },
   {
@@ -510,6 +736,12 @@
     ],
     "non_examples": [
       "reuse the same button style everywhere"
+    ],
+    "plain": [
+      "the database says there are too many open links",
+      "keep a fixed set of database sessions and share them",
+      "we're hitting the max on postgres because every lambda invocation connects on its own and never shares anything",
+      "um our app crashes under traffic with errors that the database has reached its client limit, can you set it up so the app maintains a bounded stash of ready connections"
     ]
   },
   {
@@ -529,6 +761,15 @@
     ],
     "non_examples": [
       "it is slow because the image is large"
+    ],
+    "plain": [
+      "will more cores even help here",
+      "the process spends most of its time blocked on the network, so throwing a bigger machine at it won't do anything",
+      "how do I figure out whether the bottleneck is the processor or just waiting for the database and disk",
+      "my script crunches numbers on one core while the others sit empty, is that the problem or is it something else",
+      "so basically the image resizer is crawling and I can't tell if it's because the files take forever to read from storage or because the actual pixel math is heavy, how do I diagnose and decide between threads, async or more processes",
+      "our worker spends ninety percent of its wall time waiting on api responses, and the profile shows almost no actual computation, so I want to rethink the concurrency model to match that",
+      "um before I scale anything I need to know if this job is bottlenecked by waiting on external calls or by raw computation, since the fix for each is completely different"
     ]
   },
   {
@@ -551,6 +792,16 @@
     ],
     "unless": [
       "fly*"
+    ],
+    "plain": [
+      "separate the part that sets the rules from the part that carries the traffic",
+      "the dashboard and the actual proxy should be independent",
+      "if the admin service goes down, the traffic handling should keep running with the last known settings",
+      "I want the component that pushes routing rules to be split from the one that actually forwards packets",
+      "so basically our gateway has the admin ui, the rule editor and the request forwarding all in one process, and a heavy config update once froze every customer's traffic, so I'd like to split the management side from the traffic side",
+      "in the new platform the thing that decides how requests should be routed is separate from the fleet that does the routing, and I want a doc that explains why and what happens when the decider is unavailable",
+      "um we want our feature flag service to keep serving flags even if the dashboard where people edit them is broken, so how do we draw the line between editing and serving",
+      "split deciding and configuring from actually moving the requests"
     ]
   },
   {
@@ -574,6 +825,15 @@
     ],
     "non_examples": [
       "there is a new format for the report title"
+    ],
+    "plain": [
+      "we changed the saved file layout and now old saves won't load",
+      "how do I change the format without breaking existing data",
+      "phones still running last year's app send a different shape of json, and the server has to keep accepting both",
+      "I need a way to mark which layout each stored document was written in so newer code can still read the older ones",
+      "what's the safe way to add a field to the message structure when some consumers haven't been updated yet",
+      "so basically our game save files changed format twice and people who update the game lose their progress because the new loader can't read the old layout, I want a clear marker and upgrade path so every older file still opens",
+      "um the config file format is about to change and we have users in the wild with the old one, so make the loader recognize which kind it is and convert or accept both"
     ]
   },
   {
@@ -596,6 +856,17 @@
     ],
     "non_examples": [
       "save the version number in the footer"
+    ],
+    "plain": [
+      "two people edited the same record and one lost their work",
+      "don't let a save clobber a newer version",
+      "the admin panel lets someone submit an old copy of the form and it quietly wipes out what a colleague just changed",
+      "I want updates to fail if the row is no longer the same as when the user opened it, then tell them to reload",
+      "how do I detect that somebody else saved in between my read and my write without locking the row the whole time",
+      "so basically two support agents open the same ticket, both change the status, and the second save silently replaces the first, I'd like it to notice the ticket moved on and ask the second person to refresh and merge",
+      "our wiki has people overwriting each other's pages because the last one to press save wins, and I don't want to hold exclusive access while they type, just catch the clash at save time",
+      "um add a counter or timestamp to the record that has to match on update, so if it has changed since it was loaded the save is rejected rather than applied blindly",
+      "stop later saves from silently erasing earlier ones"
     ]
   },
   {
@@ -618,6 +889,14 @@
     ],
     "non_examples": [
       "only one person can use the booth at a time"
+    ],
+    "plain": [
+      "make sure only one server runs the nightly job",
+      "if the machine holding the task dies, someone else should take over after a while",
+      "we run three replicas of the cron service and sometimes all of them kick off the same report at midnight",
+      "so basically we have a pool of workers pulling tasks and two of them sometimes grab the same one, and when the one doing it crashes the task stays stuck as in progress forever, so I want claims that automatically expire",
+      "um I need a way for a process to say this thing is mine for the next thirty seconds, renew it while it works, and have it automatically released if it stops checking in",
+      "guarantee a single owner of the resource across many machines, with an automatic timeout"
     ]
   },
   {
@@ -643,6 +922,16 @@
     ],
     "unless": [
       "cafe*"
+    ],
+    "plain": [
+      "the notes app should work on a plane and merge later",
+      "your data should live on your own device primarily",
+      "everything must keep working with no internet and catch up when back online",
+      "people on the subway lose connection and the whole app turns into a spinner, so make the device the main source and sync whenever possible",
+      "how do I build it so the server isn't needed for the app to function",
+      "our field technicians are often in basements with no signal, so the forms must be fully usable there and then upload and reconcile later, with the tablet holding the real data in the meantime",
+      "um let's design the writing app so your documents are files on your machine that you own, there's a sync layer that's optional, and the app never waits on the server to let you type",
+      "make the app instant and offline by default with syncing as an extra"
     ]
   },
   {
@@ -669,6 +958,14 @@
     "unless": [
       "story*",
       "chapter*"
+    ],
+    "plain": [
+      "the onboarding job should continue from where it crashed",
+      "our video pipeline has download, transcode, upload and notify, and when it dies in the middle we have to start over from scratch",
+      "I want a system that remembers which steps already finished, retries only the broken one, and carries on after a deploy",
+      "how do I run a multi day process with waits and failures without writing my own bookkeeping",
+      "we have a cron script that does seven things in sequence and if step five errors we rerun the whole thing and duplicate steps one to four, I want each step recorded so a rerun picks up at the right place",
+      "um is there a tool that will keep the state of a long running multi stage job for me, handle the retries per stage, and not lose anything if the machine goes away halfway"
     ]
   },
   {
@@ -690,6 +987,14 @@
     ],
     "non_examples": [
       "a durable backpack for each room in the hotel"
+    ],
+    "plain": [
+      "one small server per chat room that remembers its own state",
+      "each document gets exactly one owner that handles all its edits",
+      "I want one stateful thing per game lobby that everyone connects to",
+      "for the collaborative whiteboard each board needs a single coordinator that keeps its memory and has all clients talk through it",
+      "um what if each tenant had one long lived unit with its own database attached, and requests for that tenant are always sent to it by id, would that solve our coordination problems",
+      "give every entity a single stateful home that serializes access to it"
     ]
   },
   {
@@ -710,6 +1015,13 @@
     ],
     "non_examples": [
       "make one more copy of the poster"
+    ],
+    "plain": [
+      "what if a user belongs to more than one company later",
+      "design the table so it can hold several addresses per person even though today everyone has exactly one",
+      "how do I avoid baking in the idea that there's just one store, when we plan to open more",
+      "so basically the app was built for just my own team, the settings are global and the data has no owner column, but other companies want it now, so structure it for that from the start",
+      "build it so having several of these later doesn't need a rewrite"
     ]
   },
   {
@@ -728,6 +1040,18 @@
     ],
     "non_examples": [
       "play with building blocks on the rug"
+    ],
+    "plain": [
+      "build a few simple pieces people can combine instead of lots of special features",
+      "rather than one button per use case, give users basic parts to wire together",
+      "keep the core small and let everything be built from it",
+      "we keep adding one off options for every customer request, and I'd rather offer a handful of general parts they can arrange themselves",
+      "make the filters, sorts and groups independent so any combination works without extra code per combination",
+      "how do I design the api so a few simple operations can be chained into whatever the user needs",
+      "so basically our reporting tool has forty hard coded reports and each new request needs a developer, I want a small number of flexible blocks that people can snap together to make their own",
+      "the automation feature has separate triggers for every integration, and it's a mess, so think about a minimal set of generic actions and conditions that cover all those cases when combined",
+      "um I'd like the design system to be a few basic layout and style pieces that nest in each other, not a big catalog of finished components for each screen",
+      "favor small general tools that fit together over bespoke one purpose features"
     ]
   },
   {
@@ -750,6 +1074,15 @@
     ],
     "non_examples": [
       "remove the names from the guest list"
+    ],
+    "plain": [
+      "don't let customer emails end up in our log files",
+      "hide people's names and phone numbers before saving the transcript",
+      "mask sensitive user details in the error reports",
+      "before sending the chat to the analytics vendor I want anything that could identify the person replaced with placeholders",
+      "how do I automatically find and blank out social security numbers in text we collect",
+      "um we want to share a sample of production data with the data science team, but it contains real people, so can you build a pass that blanks the identifying fields while keeping the rest usable",
+      "scrub anything that identifies a real person out of the data before it's stored or shared"
     ]
   }
 ]

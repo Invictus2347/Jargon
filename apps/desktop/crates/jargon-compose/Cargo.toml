@@ -12,6 +12,7 @@ workspace = true
 [dependencies]
 serde.workspace = true
 serde_json.workspace = true
+sha2.workspace = true
 schemars.workspace = true
 ts-rs.workspace = true
 unicode-normalization = "=0.1.25"

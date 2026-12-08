@@ -18,6 +18,15 @@
     ],
     "non_examples": [
       "the steps to the lobby are on the left"
+    ],
+    "plain": [
+      "write down exactly what I click to get the crash",
+      "the checkout page breaks but only if you add two items then go back, write the exact sequence so a developer can see it too",
+      "so basically the game lags when I open the map right after loading a save, can you turn that into a clear list someone else can follow and see the lag themselves",
+      "um the dev team says they can't see my bug, so I need a numbered list from a fresh start that gets anyone to the same broken screen",
+      "cut down my long story about the printing problem into the fewest actions that still cause it",
+      "write the bug report so the engineer can see it break on their own machine",
+      "what are the minimum actions to get the login loop"
     ]
   },
   {
@@ -35,6 +44,16 @@
     ],
     "non_examples": [
       "it should be ready by Friday"
+    ],
+    "plain": [
+      "I clicked save and nothing happened, I thought it would show a message",
+      "describe what the button should do and what it does instead",
+      "so the report says one thing, I was hoping for the dates in order, and what I got was a random jumble, put both sides in the ticket",
+      "um the app is meant to log users out after ten minutes, but it keeps me logged in all day, can you write the issue so it's clear what we wanted and what we're seeing",
+      "the dropdown ought to close when I tap outside but it stays open, make the bug note show the difference",
+      "write the issue with a line for what I wanted to see and a line for what appeared",
+      "what I want is a pdf download but I get a blank page",
+      "it should round to two decimals but shows five"
     ]
   },
   {
@@ -57,6 +76,13 @@
     ],
     "non_examples": [
       "my old phone stopped working after the drop"
+    ],
+    "plain": [
+      "since the last merge the upload button does nothing",
+      "so after we updated the payment library the refunds stopped going through, I need it fixed and something in place so it can't silently break again",
+      "I swear the animation was smooth before the redesign, it's choppy now",
+      "our nightly build passes but a feature that used to work is gone",
+      "the old behavior came back as a bug"
     ]
   },
   {
@@ -81,6 +107,18 @@
     ],
     "non_examples": [
       "the team sometimes fails to ship on Fridays"
+    ],
+    "plain": [
+      "one of our checks passes some days and not others",
+      "the build goes red then green when I just rerun it",
+      "this check breaks every now and then for no reason",
+      "half the time the pipeline fails on the same test and then passes on the second try, I don't think anything's actually broken",
+      "um the ui check for the login screen is unreliable, it timed out yesterday and worked today with no code changes, can you make it stable",
+      "so we keep rerunning the failed job until it goes green, which is annoying, find out why that one check gives different answers each time",
+      "our team ignores red builds now because they assume the failure is just noise, track down the unpredictable ones",
+      "the test only fails when other tests run first and I can't tell why",
+      "make the unreliable check give the same answer every time",
+      "why does this test pass on my laptop and fail on the server sometimes"
     ]
   },
   {
@@ -99,6 +137,16 @@
     ],
     "non_examples": [
       "commit my changes with a short message"
+    ],
+    "plain": [
+      "go back through the history and find what introduced it",
+      "which of last week's changes caused the slowdown",
+      "the app was good in march and bad in may and there are hundreds of changes in between, help me home in on the culprit quickly",
+      "so I know version two worked and version five doesn't, walk through the history in halves until we land on the one that ruined it",
+      "um somebody pushed something that broke the layout but we've had forty pushes since the last good day, how do I track down which one without checking each",
+      "use the old versions to pinpoint when the memory leak started",
+      "check out the middle version, see if it's bad, then go half again, until we know who did it",
+      "who broke it and in which update"
     ]
   },
   {
@@ -122,6 +170,17 @@
     ],
     "non_examples": [
       "tell me the cause of the Roman empire's fall"
+    ],
+    "plain": [
+      "why is this really happening and not just how to hide it",
+      "don't just put a bandage on the crash, figure out what's behind it",
+      "find out what's behind the slow page, not just a quick workaround",
+      "every few days the server runs out of memory and we restart it, I want to know what's actually going wrong underneath",
+      "um we keep fixing the same bug in different places, there must be a deeper reason it keeps coming back, dig into it",
+      "before changing anything, work out the original thing that set off this chain of failures",
+      "why do these orders get duplicated, I want the underlying reason not a patch",
+      "what's the real reason behind this outage",
+      "get to the bottom of why it keeps breaking"
     ]
   },
   {
@@ -144,6 +203,17 @@
     ],
     "non_examples": [
       "my guess is it will rain tomorrow"
+    ],
+    "plain": [
+      "I have a hunch it's the timezone, check that first",
+      "my theory is the database is too slow, can we prove that",
+      "I suspect it's the new library, try to confirm before touching code",
+      "I think the images are what make the page heavy, measure it to see if I'm right before we optimize anything",
+      "so maybe the crash only happens on older phones because of low memory, set up a way to find out if that's the case",
+      "um before you change stuff, list a few possible explanations for the failing upload and how we could rule each one out",
+      "my gut says it's a race between the two requests, can you design a small experiment that would show if that's true",
+      "what could explain this and how would we check each possibility",
+      "guess the cause then test it"
     ]
   },
   {
@@ -166,6 +236,17 @@
     ],
     "non_examples": [
       "clean up the kitchen before guests arrive"
+    ],
+    "plain": [
+      "make the code nicer but don't change anything it does",
+      "tidy up this file, the app must work exactly the same afterwards",
+      "this function is two hundred lines long and a mess, break it into smaller pieces but make sure every output stays identical",
+      "um I want to rename things and move the code around to make it easier to understand, but absolutely nothing the user sees should change",
+      "so the module is hard to read, can you restructure it into cleaner parts and prove that all the existing tests still pass with no differences",
+      "split the giant class into a few small ones without touching what any caller gets back",
+      "rewrite the insides, keep the outside exactly the same",
+      "improve how the code is organized, not what it does",
+      "simplify this logic and keep the same results for all inputs"
     ]
   },
   {
@@ -189,6 +270,15 @@
     ],
     "non_examples": [
       "delete the unused photos from my phone"
+    ],
+    "plain": [
+      "delete the stuff nobody uses anymore",
+      "find functions in here that don't get used",
+      "the project has a ton of old files and helpers that no part of the app touches anymore, find them and take them out safely",
+      "um some branches in this function can't ever be reached because of an earlier check, remove them",
+      "so we've been through three redesigns and I'm sure there's stuff lying around that nothing points at anymore, list it and remove it if it's safe",
+      "get rid of the commented out blocks and the old features that are switched off for good",
+      "find lines that never execute"
     ]
   },
   {
@@ -211,6 +301,16 @@
     ],
     "non_examples": [
       "the flag on the poster should be red"
+    ],
+    "plain": [
+      "let us switch the new checkout on for a few users first",
+      "I want to ship this but be able to hide it instantly if it goes wrong",
+      "so if the new homepage causes trouble I'd like to flip it off from a dashboard instead of pushing a whole new release",
+      "um can we release the beta only to our internal team and some friendly customers, and then everyone later, without separate builds",
+      "put the unfinished dark mode behind a switch so it can be on in staging and off in production",
+      "how do I turn a feature off without waiting for a new version",
+      "enable this for one customer only",
+      "gradual release of the new editor"
     ]
   },
   {
@@ -229,6 +329,13 @@
     ],
     "non_examples": [
       "add a test for the empty input case"
+    ],
+    "plain": [
+      "I only wrote four examples for my date parser, I want something that tries thousands of weird ones and checks a rule that should always be true",
+      "um instead of me picking test cases by hand, can the test generate them and make sure that encoding then decoding always gives back the original",
+      "so the function that merges two lists should never lose items, write a check that throws loads of random lists at it and confirms the count stays right",
+      "find edge cases I haven't thought of by letting the machine try many combinations",
+      "don't pick examples yourself, have it generate them"
     ]
   },
   {
@@ -251,6 +358,14 @@
     ],
     "non_examples": [
       "fuzzy search for contact names"
+    ],
+    "plain": [
+      "try weird broken data on the api to see what crashes",
+      "feed corrupted files to the importer",
+      "our image loader reads files from strangers on the internet and I'm worried about it, throw tons of mangled files at it and watch for crashes",
+      "so the parser has to deal with whatever people send, I want an automated thing that mutates sample inputs endlessly and reports anything that makes it blow up",
+      "stress it with unexpected bytes until it misbehaves",
+      "look for security holes by sending crazy inputs"
     ]
   },
   {
@@ -276,6 +391,15 @@
     ],
     "non_examples": [
       "take a snapshot of the sunset for the album"
+    ],
+    "plain": [
+      "save what it prints now and complain if that ever differs",
+      "keep a copy of today's correct output and compare future runs to it",
+      "lock down the current look of the component so nobody changes it by accident",
+      "the report generator makes a huge text file and it's too long to check by hand, store a known good version and flag any change in later runs",
+      "compare the formatted invoice against a file we approved earlier",
+      "store the approved output and diff against it every time",
+      "catch any accidental change to what the template produces"
     ]
   },
   {
@@ -300,6 +424,13 @@
     ],
     "non_examples": [
       "block the window from opening"
+    ],
+    "plain": [
+      "stop anyone from merging if the tests fail",
+      "make the pull request blocked until the checks are green",
+      "so the build runs but people merge anyway when it's red, can we make the check mandatory so a failing run stops the change from landing",
+      "automatically reject changes that undo a fix",
+      "lock the door so bugs can't return"
     ]
   },
   {
@@ -323,6 +454,15 @@
     ],
     "non_examples": [
       "give me the same cookie recipe every time"
+    ],
+    "plain": [
+      "I want the same answer every time I run it",
+      "the output keeps changing between runs even with the same input",
+      "why does it give me different results today than yesterday with identical data",
+      "um some part of the code uses the current time or random numbers and so my tests can't predict the result, make the thing predictable",
+      "remove anything that depends on when or where it runs so two machines produce identical output",
+      "make the game replay match frame for frame",
+      "results should never vary for the same inputs"
     ]
   },
   {
@@ -341,6 +481,15 @@
     ],
     "non_examples": [
       "remember my password on this device"
+    ],
+    "plain": [
+      "don't calculate the same thing twice, remember the answer",
+      "this slow function gets called again and again with the same numbers, save results",
+      "um my fibonacci function is crazy slow because it works out the same values over and over, can you make it remember",
+      "so the component recalculates an expensive list on every render even when nothing changed, make it reuse the earlier result",
+      "avoid repeating heavy work when the inputs are the same",
+      "stash the result of the lookup so we only compute it once per input",
+      "reuse earlier outcomes for identical calls"
     ]
   },
   {
@@ -364,6 +513,15 @@
     ],
     "non_examples": [
       "the user stops by the store daily"
+    ],
+    "plain": [
+      "the search runs way too many times while I type",
+      "only send the request after the user pauses",
+      "the resize handler runs hundreds of times as I drag the window and the page lags, make it calm down",
+      "um I want the save to wait until they stop editing for a second rather than firing with each letter",
+      "so the scroll listener updates the screen constantly and it's janky, limit how often it can run to a few times a second",
+      "stop the api getting hammered when someone types in the autocomplete box",
+      "cap how frequently that event can trigger"
     ]
   },
   {
@@ -388,6 +546,15 @@
     ],
     "non_examples": [
       "clear the browser cache on my laptop"
+    ],
+    "plain": [
+      "visitors keep seeing last week's prices after I changed them",
+      "when the record is edited, make sure everything holding an old copy gets refreshed",
+      "I changed the image on the server but the browser keeps showing the old one, even after reloading",
+      "um the dashboard numbers don't change after new orders come in until much later, figure out how to make it update at the right moment",
+      "so we store results to be quick but now people see out of date pages, how do we know when to throw the saved ones away",
+      "my edit went through and the database is right but the site shows yesterday's version for hours",
+      "decide how long saved copies should live and what events should wipe them"
     ]
   },
   {
@@ -410,6 +577,14 @@
     ],
     "non_examples": [
       "add a column to the pricing table on the slide"
+    ],
+    "plain": [
+      "split the name column into first and last for the existing rows",
+      "we want to rename a field in our database and keep everything working while some servers still run the old code",
+      "um the app needs a new table and the live data has to be moved into it, and I'd like to be able to undo it if it goes wrong",
+      "alter the database so every product has a price in cents instead of dollars and update what's already stored",
+      "add an index and a required field to a table that already has millions of rows",
+      "update the shape of our stored records"
     ]
   },
   {
@@ -433,6 +608,17 @@
     ],
     "non_examples": [
       "don't break the plate"
+    ],
+    "plain": [
+      "if I rename this function other people's code will stop working, how do I handle it",
+      "we're changing what the api returns and the old apps depend on the old format",
+      "what version number should this release get since it changes how things work",
+      "people use our library and I want to remove a setting, tell me how to warn them and how to number the release",
+      "so we plan to drop support for the old endpoint, write the notes for users and decide how the version should change",
+      "this update isn't compatible with older versions, help me announce it and label it properly",
+      "how do we change a public method without making every user's code fail",
+      "is this change safe for people upgrading",
+      "decide whether this is a small, medium or big release number"
     ]
   },
   {
@@ -455,6 +641,16 @@
     ],
     "non_examples": [
       "pin the map to the wall"
+    ],
+    "plain": [
+      "my teammate gets different results because they have newer packages",
+      "it worked last month and now an update to some library broke our build overnight",
+      "the build on the server picks up whatever the latest packages are, so it differs from mine, make it identical every time",
+      "um I don't want surprise upgrades sneaking in, so write down the exact versions of everything the project uses",
+      "so the app broke after an automatic update to a third party package and nobody changed our code, how do I stop that from happening again",
+      "freeze the libraries at the versions we tested so a new release can't change our behavior",
+      "stop the packages from drifting between installs",
+      "pick fixed versions for all the add ons"
     ]
   },
   {
@@ -478,6 +674,12 @@
     ],
     "non_examples": [
       "narrow the table down to two columns"
+    ],
+    "plain": [
+      "the compiler complains the value might be empty, handle that",
+      "after I check it's a string the editor still treats it like it could be a number",
+      "the object has a kind field and I want each case to give me the right properties",
+      "remove the red underline about possibly undefined values"
     ]
   },
   {
@@ -499,6 +701,13 @@
     ],
     "non_examples": [
       "there are no side effects from the medicine"
+    ],
+    "plain": [
+      "make this helper depend only on what you give it",
+      "the function behaves differently depending on some hidden outside state, fix that",
+      "this utility modifies the list that gets passed in and also writes to a log, rewrite it so it only returns a new value",
+      "um I want a calculation function that is easy to test because it doesn't touch the database or the clock, just numbers in and number out",
+      "same inputs, same output, and nothing else happens"
     ]
   },
   {
@@ -521,6 +730,14 @@
     ],
     "non_examples": [
       "draw a boundary on the map for the park"
+    ],
+    "plain": [
+      "if one widget blows up the whole screen goes white, stop that",
+      "a broken chart on the dashboard takes down the entire page and users see nothing, I want just that one box to show a sorry message",
+      "um when something in the sidebar has a bug I'd like the main content to carry on working and the sidebar to say something went wrong",
+      "so the app shows a blank white screen when a component has a problem, put a safety net around sections so a failure stays local",
+      "wrap each section so a crash in one only shows a retry button there",
+      "contain failures to the piece that caused them"
     ]
   }
 ]

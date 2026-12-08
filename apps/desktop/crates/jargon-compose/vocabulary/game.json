@@ -23,6 +23,17 @@
     "non_examples": [
       "add a jump button to the onboarding screen",
       "jump to the ledger page from the dashboard"
+    ],
+    "plain": [
+      "let me still leap a split second after stepping off a platform",
+      "why do i plummet the instant my feet leave the platform, i can't leap anymore",
+      "so basically my character falls and the leap button does nothing if i'm even a hair late, it feels harsh",
+      "um, i pressed leap just after running off the cliff and nothing happened, can you make that work",
+      "playtesters keep saying they leaped on time but the game says they were already falling; add a few extra frames of mercy after leaving solid ground",
+      "in my platformer the player slides off a block and the leap input gets rejected immediately, which feels broken, so allow it for about a tenth of a second",
+      "i want the hero to be able to bounce up even when they just barely left the floor, like a little grace period",
+      "players complain they die at gaps because the leap button is dead once they pass the lip, fix that lip timing",
+      "when my character steps over the lip of a block the game says airborne right away, and mobile players tap a touch late so they plunge"
     ]
   },
   {
@@ -49,6 +60,14 @@
     ],
     "non_examples": [
       "jump to the next section before landing on the pricing page"
+    ],
+    "plain": [
+      "if i tap leap slightly too early, still do it when i touch down",
+      "my landing swallows the next hop, fix that",
+      "i want the game to hold on to an early leap press for a few frames and then fire it the moment the feet touch the ground",
+      "my speedrunners say they have to time hops perfectly with the floor, can we store the press so it still works if they're a bit eager",
+      "consecutive bunny hops feel stiff because you have to press at the exact frame you land, so loosen that so early presses count",
+      "in the platformer the second hop on a landing never comes out unless i'm frame perfect, like it forgets what i pressed mid-fall"
     ]
   },
   {
@@ -74,6 +93,15 @@
     ],
     "non_examples": [
       "stop the video when the user hits the pause button"
+    ],
+    "plain": [
+      "the sword hits look weak, freeze everything for a split second when it connects",
+      "add a micro pause when attacks land",
+      "whenever the player slashes an enemy, briefly halt the animation of both sides for a heartbeat so the blow has some oomph",
+      "combat feels floaty and weightless so on every successful strike i'd like the whole screen to stall for a few frames, longer for heavy attacks",
+      "the kicks connect but there's no sense of resistance, so stall both fighters' animations for a short moment when contact happens",
+      "make the boss's big slam feel meaty, like time stutters on purpose for a beat right as it connects with the player",
+      "hits in my brawler go straight through with no weight, add a tiny stop in motion at the moment of contact scaled to how strong the attack is"
     ]
   },
   {
@@ -94,6 +122,16 @@
     ],
     "non_examples": [
       "capture the impact of the hit on our weekly active users metric"
+    ],
+    "plain": [
+      "on the finishing blow flash one stark white drawing for a moment",
+      "um, like in those fight anime scenes, when the big hit lands show one inked black and white picture and then continue",
+      "for the ultimate move i want the screen to cut to one stylized graphic image for a split second right when it connects",
+      "on a critical strike swap the normal animation for one high contrast drawn picture held very briefly, then go back to regular motion",
+      "can the heavy attack cut to a single dramatic poster-like picture of the strike for like two frames, inverted colors, so it pops",
+      "i love how some action cartoons replace the animation with a single exaggerated drawing at the exact contact moment, so do that for my finisher",
+      "my slash effect is too smooth; i'd like one weird sharp-angled frame with streaks to interrupt it right at contact",
+      "when the player lands the last hit of the combo flash a stark one-picture burst of lines that holds for a hair longer than a normal frame"
     ]
   },
   {
@@ -116,6 +154,15 @@
     "non_examples": [
       "shake the phone to undo the last edit",
       "use a shaker bottle emoji in the footer"
+    ],
+    "plain": [
+      "make the camera wobble when the bomb goes off",
+      "the explosion needs the whole view to rattle",
+      "um when the boss stomps i want the entire view to tremble a bit and calm down over a second",
+      "can you add a bit of camera jitter for impacts that depends on how severe the event is, and make it decay instead of stopping abruptly",
+      "my shooter's rocket hits don't register visually, so shove the picture around randomly for a few moments and settle, and let me turn it down in settings for people who get queasy",
+      "when the player takes damage the view should kind of vibrate and ease out, small for scratches and big for heavy damage",
+      "the meteor crash needs more oomph so make the whole scene shudder after it lands and then slowly go quiet"
     ]
   },
   {
@@ -140,6 +187,13 @@
     ],
     "non_examples": [
       "the phone camera should show the preview ahead of capture"
+    ],
+    "plain": [
+      "make the view lead the player in the direction they run",
+      "when running right the view should slide so there's more room on the right side of the screen",
+      "in my side scroller the player runs into things they couldn't see yet, so offset the view in the facing direction",
+      "fast players outrun what's visible so let the frame drift ahead of them by a couple of tiles whenever they move quickly",
+      "the hero is always in the middle of the screen which wastes half the view behind them, so bias the frame forward based on speed"
     ]
   },
   {
@@ -165,6 +219,14 @@
     ],
     "non_examples": [
       "make the phone camera follow my face smoothly in the video call"
+    ],
+    "plain": [
+      "make the view trail the player a bit instead of being glued to them",
+      "i want the view to ease toward the player rather than snapping to them every frame",
+      "when the character stops suddenly the view stops dead, which is jarring, so let it drift to a rest",
+      "my platformer view jitters whenever the player moves in small steps; make it follow in a loose, springy way so little movements don't show up",
+      "the follow is locked rigidly on the avatar and it makes me a bit dizzy, give it a relaxed, floaty trail with smooth acceleration",
+      "i keep noticing every tiny stutter in movement because the view copies it exactly, so average it out over a few moments"
     ]
   },
   {
@@ -191,6 +253,15 @@
     ],
     "non_examples": [
       "hold the jump to section link to open the docs in a new tab"
+    ],
+    "plain": [
+      "a quick tap should hop a little and holding should go higher",
+      "let me choose how high i leap by how long i press",
+      "short press small leap, long press big leap",
+      "um right now every leap goes the same height, i'd like the control to depend on how long the button stays down",
+      "for tight platforming i need fine control, so releasing the button mid-air should cut the rise short and holding it should go all the way",
+      "when i lift my finger during the ascent the character should drop sooner, letting me do shallow and tall leaps with the same button",
+      "it feels like the leap is a canned animation; make it responsive so the longer i press the higher the hero soars, up to a max"
     ]
   },
   {
@@ -212,6 +283,16 @@
     ],
     "non_examples": [
       "hang the picture at the top of the wall"
+    ],
+    "plain": [
+      "make the character float for a moment at the top of a leap",
+      "i want a floaty feel when i reach the highest point",
+      "um at the very top of the leap the hero drops like a rock, i want it to linger there a little so i can steer",
+      "reduce gravity for a few frames right when the upward motion turns into falling so the player can adjust position",
+      "the arc is a perfect parabola and it feels sterile, so make the top of the arc flatter and the character feel suspended",
+      "my platformer needs better mid-air control around the highest moment of the hop, maybe lighter gravity there and a bit more horizontal speed",
+      "every leap feels too symmetrical and unnatural, like the character instantly changes direction, so ease the turnaround from rising to falling",
+      "can the character feel a bit weightless for a split second as they top out in the air, then come down faster after?"
     ]
   },
   {
@@ -232,6 +313,13 @@
     ],
     "non_examples": [
       "make the dropdown fall open faster when i hold the arrow"
+    ],
+    "plain": [
+      "i want to plunge faster when i push the stick down",
+      "pressing down while airborne should speed up the descent",
+      "when the character is in the air and the player pushes down, increase gravity so they land sooner",
+      "for speedrunning i want to cut airtime, so while pushing the down direction the avatar should drop noticeably faster than normal",
+      "the floaty descent frustrates experienced players, so let them override it by pressing downward and landing right away"
     ]
   },
   {
@@ -258,6 +346,17 @@
     ],
     "non_examples": [
       "clip the corner of the card with a border radius"
+    ],
+    "plain": [
+      "when i barely clip the edge of a block, slide me past it",
+      "my head hits the corner of the ceiling and i lose the hop",
+      "don't punish me for grazing the edge of a platform",
+      "um in my platformer the character smacks into the tip of a block by a pixel or two and stops dead, can it just shift them over",
+      "if the player almost makes it onto a platform but their foot just touches the edge, push them up and over automatically",
+      "players keep getting stopped by tiny overlaps with the corner of a block above them, so nudge them sideways a few pixels so the move still succeeds",
+      "the collision is too exact, so when the character barely brushes the edge of a tile it should gently slide around it rather than blocking",
+      "narrow gaps are painful because the player's box catches on the rim every time, so add an automatic sidestep for near misses of a few pixels",
+      "i keep failing to get onto a ledge by an eyelash because my feet catch the edge, please make the game help me finish it"
     ]
   },
   {
@@ -282,6 +381,15 @@
     ],
     "non_examples": [
       "make the signup form forgiving about extra spaces"
+    ],
+    "plain": [
+      "my controls feel unfair because the game doesn't cut me any slack",
+      "players blame the game when they miss by a hair, help them out",
+      "um the platformer is hard in a bad way, people die to things they swear they did right, so be a bit more lenient behind the scenes",
+      "i want the game to quietly bend the rules a little in the player's favor so mistakes feel like their fault but rarely",
+      "players mistime tiny things and fail, which makes the game feel punishing instead of challenging, so add some hidden slack to inputs and collisions",
+      "the difficulty isn't the issue, it's that the controls demand perfect pixel precision so it feels harsh and unfair, so build some cushion into everything",
+      "during playtests half the deaths felt unearned to players, so make the character handling more generous without changing the level design"
     ]
   },
   {
@@ -308,6 +416,15 @@
     ],
     "non_examples": [
       "cancel the loading spinner animation when the page is ready"
+    ],
+    "plain": [
+      "i want to bail out of a punch before it finishes",
+      "the recovery after a strike is too long, let me skip it",
+      "players want to chain a dodge into the end of an attack without waiting for the wind-down to play out",
+      "my combat feels clunky because every move has to fully finish before the next starts, so allow the next input to cut the old one short",
+      "i'd like the character to be able to abort the tail end of an action when the player presses roll, but only after the hit has landed",
+      "the sluggish ending of each strike makes the fighting feel heavy in a bad way, so open a window where another action can take over",
+      "the character is stuck finishing a long swing while the enemy hits them, so let the player pull out of that stuck part with a dash"
     ]
   },
   {
@@ -327,6 +444,17 @@
     ],
     "non_examples": [
       "we anticipate a follow up question from the customer"
+    ],
+    "plain": [
+      "the character should crouch before running off and settle after stopping",
+      "make the moves read better with a small wind-up and a settle",
+      "my animation looks stiff, add a little buildup before and recovery after",
+      "before the character jumps they should dip down for a beat, and when they stop they should rock a bit before they're still",
+      "everything in my game starts and ends abruptly, so make the motions begin with a little prep and finish with a gentle settle",
+      "the monster's lunge is too sudden for players to notice, so add a quick lean back before it launches and let its body drift past and wobble back to rest",
+      "my animator says moves look robotic, like they start and stop in a single frame, so add a tiny lead-in and a soft landing at the end of each action",
+      "i'd like the character's arm to swing back before a throw and carry through a bit past the target afterward, to feel natural",
+      "the transitions between idle and walking are too mechanical, so give the character a small lean forward before stepping off and a little overshoot when stopping"
     ]
   },
   {
@@ -352,6 +480,16 @@
     ],
     "non_examples": [
       "stretch the image to fit the section"
+    ],
+    "plain": [
+      "the character should look springy and rubbery as it moves",
+      "deform the ball when it bounces",
+      "um my hero looks rigid like a cardboard cutout, can they get a bit squishier when they hit the ground",
+      "when the character leaps they should look taller and thinner, then fat and short on landing",
+      "i want the bouncing slime to change shape as it moves, flatter on impact and stretched out while it's flying through the air",
+      "my animator says the sprites feel lifeless, so bend their proportions a little on fast movement and impacts, keeping the volume roughly the same",
+      "the coin pickup looks flat, so make it pop and squish a little each time it's collected, like it has some rubber in it",
+      "can the ball elongate along its direction of travel when it's flying quickly and then pancake when it smashes into the wall"
     ]
   },
   {
@@ -374,6 +512,15 @@
     ],
     "non_examples": [
       "write a story where the main character feels flat and tired"
+    ],
+    "plain": [
+      "i want every button press to feel good",
+      "it's functionally fine but boring to touch, spice it up",
+      "um my shooter plays okay but there's no oomph, shooting just doesn't feel rewarding to do",
+      "my puzzle game does everything right but matching tiles feels flat, so i want the little extra pizzazz that makes it addictive",
+      "how do i make collecting a coin or breaking a block feel more rewarding? i think it needs a lot of little polish touches around the core action",
+      "the controls work but the moment-to-moment experience is bland, and i want players to just enjoy poking at things even with no goal",
+      "i want my arcade game to feel crunchy and alive, so every tap should bring back bouncy, noisy, flashy responses that reward the player"
     ]
   },
   {
@@ -393,6 +540,14 @@
     ],
     "non_examples": [
       "add a table of sound and particle counts to the report"
+    ],
+    "plain": [
+      "when the enemy dies play a sound, spawn sparks, flash, and wobble all at once",
+      "um when i collect a gem there's just a number going up, so i want a chime, little bits flying, and a glow all together",
+      "right now a hit only plays a sound, and i want the sound plus dust, a light pulse and a quick motion on the character all at the same instant",
+      "my explosion is only one sprite and feels weak, so build it from many small simultaneous pieces like a boom, smoke, sparks and a bright blink",
+      "each important event should hit the player's senses from several directions, like a visual burst, a punchy noise and some movement, timed together",
+      "i keep adding one effect at a time and it never feels like enough, so how should i combine sound, visuals and motion for single events"
     ]
   },
   {
@@ -413,6 +568,17 @@
     ],
     "non_examples": [
       "warn the user before the subscription renews"
+    ],
+    "plain": [
+      "the boss attacks without any warning, give the player a chance to see it coming",
+      "enemies should show a visible hint before they strike",
+      "make it obvious when the monster is about to lunge",
+      "i want the enemy to rear back or glow for half a second before the big swing so people can react",
+      "the fight feels cheap because damage comes out of nowhere, so give each dangerous move a clear signal beforehand that players can learn to read",
+      "my boss has five different moves and they all look identical until they hit, so make each one visually distinct during the build-up",
+      "playtesters say they can't tell what the archer is doing until the arrow lands, so show a line or flash a moment earlier",
+      "can the ground light up in the area that's about to be hit and then wait a beat, so people have time to move out of the way",
+      "nobody can dodge the dragon's fire because there's no clue, so give it an obvious tell that lasts long enough to react and is unique per attack"
     ]
   },
   {
@@ -433,6 +599,17 @@
     ],
     "non_examples": [
       "help the sales team aim for a higher quota"
+    ],
+    "plain": [
+      "controller players can't hit anything, help them aim",
+      "gently pull the crosshair toward enemies on a gamepad",
+      "make shooting with a thumbstick less frustrating",
+      "um people on console say it's way harder than mouse players, so the game should lightly steer their shots toward targets",
+      "i want the reticle to slow down a little and drift toward an enemy when it passes over them",
+      "thumbsticks are imprecise compared to a mouse, so add something that subtly corrects my aim without making it feel like an auto-win",
+      "my shooter is unplayable on a gamepad because the stick is too coarse, so make the crosshair stick to enemies a bit and let me tweak how strong that is",
+      "i want console players to feel competitive, so slightly bias the view or bullets toward foes near the center of the screen",
+      "the touch controls are fiddly and the enemies are tiny, so nudge the player's direction toward whatever they're roughly pointing at"
     ]
   },
   {
@@ -455,6 +632,15 @@
     ],
     "non_examples": [
       "the dead zone in our cell coverage map needs a label"
+    ],
+    "plain": [
+      "my character creeps around when i'm not touching the stick",
+      "ignore tiny stick movements so nothing moves at rest",
+      "old gamepads make the camera slowly spin by itself",
+      "um when i let go of the controller the player still wanders off to the left a bit, can it ignore small tilts",
+      "my worn out gamepad reports tiny values even when untouched and it makes the menu cursor scroll nonstop, so filter out the little readings",
+      "the character should stand still unless the stick is pushed past a small amount, and then the speed should ramp up smoothly from that point",
+      "i'd like a setting so players can tune how far the stick must move before the game responds, because mine is slightly worn and the camera creeps"
     ]
   },
   {
@@ -475,6 +661,16 @@
     ],
     "non_examples": [
       "write a loop over the array and print each item"
+    ],
+    "plain": [
+      "what's the basic thing the player does over and over, and is it fun",
+      "i need to figure out the main repeated action of my game",
+      "is my game's central cycle enjoyable on its own",
+      "um i have a bunch of features but i don't know what the player actually does minute to minute, help me define the repeating cycle",
+      "my game idea has tons of systems, but i want to boil it down to the small cycle a player repeats that has to be satisfying by itself",
+      "before i build levels and a story i want to make sure the thirty-second sequence of actions a player repeats is engaging, how do i test that",
+      "i want to describe my game in one repeating cycle: act, get a result, get a reward, and want to act again, so help me write it down clearly",
+      "what is the smallest satisfying chunk of play in my roguelike that people will happily do hundreds of times before any upgrades or story exist"
     ]
   },
   {
@@ -495,6 +691,15 @@
     ],
     "non_examples": [
       "run the tests between builds and keep the logs"
+    ],
+    "plain": [
+      "let players keep some upgrades after they die and start over",
+      "what should the player earn between runs to keep coming back",
+      "i want permanent unlocks that carry over after each attempt",
+      "um my roguelike resets everything on death, so how do i give players something lasting to work toward across attempts",
+      "players finish a run and have nothing to show for it, so add a hub where they spend earned currency on lasting improvements",
+      "i want a progression layer outside of the individual attempts so that even a failed attempt makes the next one slightly stronger or different",
+      "people quit after a few deaths because it feels like starting from zero every time, so how can progress be saved across attempts without trivializing them"
     ]
   },
   {
@@ -516,6 +721,15 @@
     ],
     "non_examples": [
       "the exam gets harder over the semester so plan a study schedule"
+    ],
+    "plain": [
+      "the game gets way too hard way too fast in level three",
+      "players say the early levels are boring and then it's suddenly brutal",
+      "um my game has a huge jump in toughness at the third boss and everyone stops playing there, help me smooth it out",
+      "i want the challenge to grow gradually so it never feels like a wall but also never feels trivially easy",
+      "the pacing of how hard things get is all over the place, with one easy level followed by an impossible one and then another easy one, so help me order them properly",
+      "analytics show players quit exactly at level seven, so work out how to rebalance the levels before and after it so the climb feels steady",
+      "my puzzle game keeps hitting players with the hardest puzzles halfway through, which makes the second half feel flat, so how should i lay out the challenge over time"
     ]
   },
   {
@@ -538,6 +752,16 @@
     ],
     "non_examples": [
       "fix the race condition where the boost job runs behind the queue"
+    ],
+    "plain": [
+      "keep players who are far behind in the race from giving up",
+      "give a speed boost to whoever is in last place",
+      "um in my racing game the first place guy just disappears and everyone else is bored, can the game help the stragglers out a bit",
+      "the leader gets so far ahead that the race is decided in the first minute, so let the cars at the back go slightly faster to close the gap",
+      "my kart game needs better tension, so give those lagging behind better items or slightly higher speed, and maybe make the front-runners a touch slower",
+      "in my party game one person snowballs and wins every time, so add a mechanic where losing players get some assistance to stay in the match",
+      "computer opponents should adjust speed depending on how far ahead or behind the human player is, so races are always close and exciting",
+      "how do i stop runaway winners in multiplayer, by making the game quietly help whoever is trailing and slow whoever is far in front"
     ]
   },
   {
@@ -563,6 +787,14 @@
     ],
     "non_examples": [
       "compare the risk and reward of this stock for my portfolio"
+    ],
+    "plain": [
+      "give players a dangerous shortcut that pays off more if they dare",
+      "make the tempting treasure guarded so grabbing it feels like a gamble",
+      "um what if the best loot is next to the toughest enemies so players have to decide whether it's worth it",
+      "my game has no interesting decisions, so add optional hazards where braver choices give better items",
+      "players always take the safe path because there's no reason not to, so put a better prize on the harder route and let them choose",
+      "the shop sells a cursed item that's super powerful but hurts you over time, and i want players to agonize over whether to buy it, so how do i design that"
     ]
   },
   {
@@ -583,6 +815,14 @@
     ],
     "non_examples": [
       "teach me tax filing by doing a worked example"
+    ],
+    "plain": [
+      "i don't want a wall of text, let players figure out the controls by playing",
+      "new players are confused in the first five minutes, fix the opening",
+      "um my game starts with three screens of instructions and everyone skips them, so let people learn the moves by trying them",
+      "people quit before understanding how to play, so show me how to structure a safe, guided start that introduces one new thing at a time",
+      "my onboarding is a pile of tooltips and nobody reads them, so can we replace it with a first area that quietly forces the player to practice each skill",
+      "first impressions matter a lot for my mobile game, so help me structure the first session so that new players understand the rules through playing"
     ]
   },
   {
@@ -603,6 +843,15 @@
     ],
     "non_examples": [
       "add a heads up display to the dashboard"
+    ],
+    "plain": [
+      "show the ammo count on the weapon itself instead of on screen",
+      "i don't want a hud floating over the picture, put the info inside the world",
+      "the character's health should be visible on their suit, not a bar",
+      "um i want my horror game to have no overlays at all, so the information should come from objects the player can see in the scene",
+      "instead of a minimap in the corner, let the player pull out a map item that exists in the game and read it",
+      "my game feels immersive until the health bar appears, so move the stats into things the character would actually see or wear in the world",
+      "all the numbers in my game are flat text pinned to the screen's corners, and i want them to come from the fiction, like a watch on the wrist showing time"
     ]
   },
   {
@@ -628,6 +877,15 @@
     ],
     "non_examples": [
       "add breadcrumbs to the media player page"
+    ],
+    "plain": [
+      "line up coins so players naturally follow them to the exit",
+      "i want the pickups to hint where to go next",
+      "use a trail of collectibles to steer players without arrows",
+      "um players keep getting lost in the cave level, so can the items lead them along the right way without any signs",
+      "place a path of little rewards to pull the player toward the next room so they don't wander aimlessly",
+      "i don't like arrows and markers all over the screen, so use the placement of collectible items to quietly point players the right direction",
+      "the player always goes the wrong way at the fork, so put a line of glowing orbs on the right side so it feels like the obvious choice"
     ]
   },
   {
@@ -653,6 +911,15 @@
     ],
     "non_examples": [
       "document the golden path for deploying a new service"
+    ],
+    "plain": [
+      "players wander off in all directions and miss my best content",
+      "um my level has lots of side areas but i want the main route to be the easiest to notice and follow, how do i lay that out",
+      "i want to subtly steer people along the one path i built the pacing around, using lighting and shapes instead of signs",
+      "playtest videos show people ignoring the main route entirely, so help me make the intended way through the map more visible and inviting than the alternatives",
+      "which level design tricks make players choose the path i planned for them, like lighting, openings and wide corridors, without them feeling forced",
+      "i've built a story-driven map where the key beats have to happen in order, so how should i shape the space so that the expected route is where most players naturally end up",
+      "my tutorial island has too many directions, so work out how to funnel the player along the planned route while still allowing small detours"
     ]
   },
   {
@@ -676,6 +943,15 @@
     ],
     "non_examples": [
       "add a landmark pin to the hotel map"
+    ],
+    "plain": [
+      "put a huge tower in the distance so players know where to head",
+      "players don't know where to go, give them something to aim for in the far distance",
+      "um my open map feels aimless, so add one giant distinctive thing visible from far away to make people want to walk toward it",
+      "a glowing spire or giant tree seen from every corner of the map would make players curious and pull them toward the next area",
+      "in the canyon level players have no clue where to go, so place a massive recognizable structure in the distance that they can see from the start",
+      "i want to guide players across a wide space without markers, so how do i use a striking silhouette in the distance that they will want to visit",
+      "my hub world needs a focal point, so put a conspicuous giant structure visible from everywhere, giving players a goal in sight while they explore"
     ]
   },
   {
@@ -696,6 +972,15 @@
     ],
     "non_examples": [
       "lower the video export frame rate"
+    ],
+    "plain": [
+      "the game plays differently on a slow computer than a fast one",
+      "make the simulation run the same no matter how many frames per second",
+      "um when i turn off vsync the ball flies way farther and everything feels different, so physics shouldn't care about the display speed",
+      "objects fall through floors when the game lags, and i think the simulation depends on how long each frame took",
+      "players with 144 hertz screens move quicker than everyone else, so decouple movement and collisions from how often the screen is redrawn",
+      "my replay system desyncs because the same inputs give slightly different results on each run, so the physics needs to update in constant-sized chunks",
+      "the physics blows up when a frame takes too long, so how do i make updates consistent and deterministic while rendering at whatever speed the device manages"
     ]
   },
   {
@@ -716,6 +1001,13 @@
     ],
     "non_examples": [
       "predict next month's sales with a regression model"
+    ],
+    "plain": [
+      "don't make players wait for the server before their character responds",
+      "movement in my multiplayer game feels delayed by my ping",
+      "um the player presses forward and waits a quarter second before anything moves because it has to ask the server, so move first and sort it out after",
+      "the server is authoritative so cheating is hard, but players hate the sluggish feel, so let their machine guess the result of their movement and correct small differences quietly",
+      "how do i keep the delay of the connection invisible for the person controlling their character while the host still has the final say"
     ]
   },
   {
@@ -737,6 +1029,17 @@
     ],
     "non_examples": [
       "rollback the database migration from last night"
+    ],
+    "plain": [
+      "online fighting matches are unplayable with any delay, how do i fix that",
+      "my fighting game lags online and inputs feel late, make it feel like offline",
+      "i want internet matches that play smoothly even with a slow connection",
+      "instead of waiting for the opponent's input, guess what they'll do, keep playing, and go back and redo the last few frames if the guess was wrong",
+      "two players with a high ping get stutters and delayed controls in my fighting game, so the game should keep running without waiting and correct itself afterward",
+      "competitive players say online feels worse than playing locally because of input lag, so i want a design where my own moves are instant and the opponent's are filled in later",
+      "how do i make peer to peer matches in a frame-perfect game feel responsive by speculating on the other side's inputs and then rewinding when they arrive late",
+      "every time my connection hiccups the whole match freezes until the other player's inputs show up, so i want it to carry on and quietly fix things up afterward",
+      "our brawler needs online play where combos still work at 100 milliseconds, so rewind the simulation and replay it with the correct inputs when late data arrives"
     ]
   },
   {
@@ -758,6 +1061,16 @@
     ],
     "non_examples": [
       "register the new user's shots of espresso in the cafe app"
+    ],
+    "plain": [
+      "my shots clearly hit but the server says they missed",
+      "players with higher ping can't hit anyone in my shooter",
+      "um in my online shooter i aim right at the guy, click, and nothing happens, because the server thinks he moved already",
+      "the server should consider where the target was on the shooter's screen when they fired, not where they are now",
+      "i want the server to rewind other players back in time to when the shot was fired so that whatever the shooter saw counts, within some reasonable limit",
+      "my sniper players keep saying their shots land on screen but do no damage, so how do i make the game fair for people with different ping",
+      "it feels like i have to aim ahead of moving targets in online play depending on latency, which is silly, so the server should check hits against the past positions",
+      "in my multiplayer arena game the hits seem random because each player sees slightly different positions, so decide who got hit by looking at what the shooter was seeing"
     ]
   },
   {
@@ -778,6 +1091,18 @@
     ],
     "non_examples": [
       "time per frame in this animated gif is too slow to export"
+    ],
+    "plain": [
+      "i have only about sixteen milliseconds to do everything each frame, how do i split it up",
+      "my game has to hit sixty frames, where is the time going",
+      "how much time can each system take before the game drops below sixty",
+      "um everything in my game is competing for the same tiny slice of time each frame, and i need to decide how much physics, ai and rendering each get",
+      "i want to set limits for how long rendering, scripts and physics may each take so the whole thing fits within one screen refresh",
+      "my game runs at forty fps and i want sixty, so i need to figure out how many milliseconds i can afford to spend on each part per frame",
+      "how do i allocate the time available each tick between animation, ai, particles and drawing, so that when one system gets greedy i can see it right away",
+      "for the mobile port i must hit thirty frames, so let me plan what each subsystem is allowed to cost per update and measure against those numbers",
+      "we keep adding features and the game slowly got slower, so make a table showing how long each system is permitted to take within a single update at the target rate",
+      "performance is a mess and nobody knows who is responsible, so give every team a maximum number of milliseconds out of the total slice each tick"
     ]
   },
   {
@@ -804,6 +1129,17 @@
     ],
     "non_examples": [
       "the video call stutters when my wifi drops"
+    ],
+    "plain": [
+      "the game freezes for a split second every now and then",
+      "every time i enter a new area there's a brief pause",
+      "um my game is smooth at sixty but every few seconds there's a little freeze, like it's catching its breath, and it's driving me nuts",
+      "the average frame rate looks great in the profiler but players feel random little pauses, so find what is causing the occasional slow frame",
+      "whenever a new enemy spawns or a sound plays for the first time the picture stops for a moment, so how do i find and fix that",
+      "it's not slow, it's uneven, like the motion judders every so often even though the counter says a steady frame rate, so help me track down the cause",
+      "i see a tiny pause when the garbage collector runs and also when assets load, so how do i hunt down these one-off long frames",
+      "players on my forum are saying the game feels jerky for a moment about every ten seconds, so write a plan to catch which frames take far longer than the rest",
+      "loading textures on the fly makes the screen hang briefly in the middle of play, and i want that to stop so movement stays even"
     ]
   },
   {
@@ -825,6 +1161,16 @@
     ],
     "non_examples": [
       "pool the swimming lanes for the booking system"
+    ],
+    "plain": [
+      "spawning hundreds of bullets makes the game slow, reuse them instead of making new ones",
+      "don't keep creating and destroying enemies, keep a stash and recycle",
+      "my particle effects cause memory spikes, make them reusable",
+      "um every time the player shoots i create a brand new object and then delete it, and the game hiccups, so keep a set ready and swap them in and out",
+      "i want a store of pre-made projectiles that get switched off when they're done and switched back on when needed, rather than allocating on the fly",
+      "my bullet hell game spawns thousands of things per second and the memory graph looks like a saw, so keep a fixed supply and hand them out as needed",
+      "the garbage collector keeps kicking in because of all the short-lived things i make during fights, so build everything ahead of time and cycle through them",
+      "i'd like a manager that holds inactive copies of arrows, explosions and coins, and gives me one when i need it and takes it back when it's finished"
     ]
   },
   {
@@ -846,6 +1192,14 @@
     ],
     "non_examples": [
       "add a detail slider to the report settings"
+    ],
+    "plain": [
+      "swap in cheaper versions of things that are a long way from the camera",
+      "my scene is too heavy, reduce the detail on distant stuff",
+      "um the frame rate tanks in the forest because every distant tree is a full high quality model, so use simpler ones when they're far",
+      "objects in the background don't need all their detail since they're tiny on screen, so switch them to lighter versions based on how far away they are",
+      "my open world has thousands of buildings and the machine can't draw them all at full quality, so automatically show lower quality models once they're past a certain distance",
+      "can we generate simpler copies of each mesh and swap them in progressively as the player moves away, so you never notice but the gpu does"
     ]
   }
 ]

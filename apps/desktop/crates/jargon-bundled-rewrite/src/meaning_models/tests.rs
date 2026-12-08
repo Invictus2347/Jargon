@@ -94,7 +94,27 @@ fn synthetic_profile(
                 sha256: leak(sha256(&tokenizer)),
             },
         ],
+        head: synthetic_head(&tokenizer, &weights),
     }
+}
+
+/// A classifier for the synthetic model that never adds a term: every weight
+/// is zero and "no term" has the highest bias. Empty when the model will not load.
+fn synthetic_head(tokenizer: &[u8], weights: &[u8]) -> &'static [u8] {
+    let Ok(model) = StaticModel::from_files(tokenizer, weights) else {
+        return &[];
+    };
+    let classes = compose_meaning::cue_names().len() + 1;
+    let mut bias = vec![0.0; classes];
+    bias[classes - 1] = 10.0;
+    let head = compose_meaning::encode_head(
+        &model,
+        0.5,
+        &bias,
+        &vec![1.0; classes],
+        &vec![0; classes * model.dims()],
+    );
+    Box::leak(head.into_boxed_slice())
 }
 
 type Installs = Arc<Mutex<Vec<Option<String>>>>;
@@ -143,6 +163,20 @@ fn settled(service: &MeaningService, id: &str) -> MeaningModelState {
         }
         std::thread::sleep(Duration::from_millis(10));
     }
+}
+
+/// Each bundled classifier must be trained for its model's table (rows by
+/// dims) and on the current vocabulary. When this fails after a vocabulary
+/// edit, retrain with `eval/jargon/meaning/train_head.py`.
+#[test]
+fn bundled_classifiers_match_their_models_and_the_vocabulary() {
+    for (p, rows, dims) in [
+        (&MEANING_CATALOG[0], 29_528, 256),
+        (&MEANING_CATALOG[1], 63_091, 512),
+    ] {
+        compose_meaning::check_head(p.head, rows, dims).unwrap_or_else(|e| panic!("{}: {e}", p.id));
+    }
+    assert!(compose_meaning::check_head(MEANING_CATALOG[0].head, 63_091, 512).is_err());
 }
 
 #[test]

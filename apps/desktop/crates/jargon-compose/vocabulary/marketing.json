@@ -15,6 +15,15 @@
     ],
     "non_examples": [
       "why should I choose a standing desk over a regular one"
+    ],
+    "plain": [
+      "why would anyone pick our app over the free one",
+      "say what's in it for a shopper who's never heard of this shop",
+      "I need one sentence that makes a bookkeeper see why our invoicing tool beats using excel",
+      "so we're launching a budgeting app for students and I keep rambling about features, I need the single clear reason a student would drop what they use now and pick ours",
+      "our dentist office website just lists services, and honestly I can't tell why a new patient would come to us over the clinic next door, help me write the pitch that settles it",
+      "write the promise at the top of our pricing page that makes a small cafe owner feel this point of sale system is the obvious choice compared with the big brands",
+      "what are we offering that makes switching worth the hassle for a team using trello"
     ]
   },
   {
@@ -32,6 +41,16 @@
     ],
     "non_examples": [
       "what makes a good scheduling app different from a calendar"
+    ],
+    "plain": [
+      "what do we have that nobody else has",
+      "I can't tell how our app stands apart from the five apps that do the same thing",
+      "so basically every competitor says fast and easy, what's the one claim that only we can honestly make",
+      "list what's special about our plumbing business compared with the other ones in town",
+      "find the angle that nobody else in the cold brew space is using for their product page",
+      "we sell phone cases and they all look alike to me, so help me figure out the single thing about ours that a buyer couldn't get anywhere else, then say it plainly",
+      "um our gym has the same machines as every other gym, what's the one thing we do that they can't copy, and put it into the banner",
+      "what's our edge over the rest"
     ]
   },
   {
@@ -50,6 +69,16 @@
     ],
     "non_examples": [
       "the button should be blue and rounded"
+    ],
+    "plain": [
+      "what should the reader click at the end",
+      "the sign up link on our homepage is buried and nobody notices it",
+      "nobody clicks the thing at the bottom of the newsletter, make it obvious what we want them to do",
+      "I want the last line of this blog post to push people to book a demo call",
+      "change the wording on the orange box so people know to press it and get the free trial",
+      "um so on the pricing page people read everything and then just leave, I think they don't know what they're supposed to do next, can you write one clear ask at the bottom",
+      "the email I'm writing ends with like four different links and I feel like readers get confused, can you pick the one thing I want them to do and make that the finish",
+      "our app store description is nice but never asks anyone to download anything, add a closing line that nudges them to install"
     ]
   },
   {
@@ -67,6 +96,17 @@
     ],
     "non_examples": [
       "add smooth scrolling to the table"
+    ],
+    "plain": [
+      "what do people see first when the page opens",
+      "put the offer in the first screen",
+      "the pricing is way down the page and people have to scroll to find it",
+      "make sure the main message shows up on a phone without any swiping down",
+      "on my laptop the first screen of our site is just a big photo, move the useful stuff up there",
+      "I want the signup form in the very first view, not hiding down in the page somewhere",
+      "our store opens with a huge empty banner and you have to swipe down for the product, so people think there's nothing here, can you rearrange so the good stuff is visible straight away",
+      "so basically the top part of the screen is what everyone looks at, and right now ours shows a logo and a menu, what should we put there to make them stay",
+      "um can you check what shows in the first screenful on a small laptop and make sure the sell is in there"
     ]
   },
   {
@@ -91,6 +131,16 @@
     ],
     "non_examples": [
       "the hero character should walk faster"
+    ],
+    "plain": [
+      "redo the big opening part of our homepage",
+      "the first block on the site looks boring",
+      "make the top of the page grab attention with a photo of the product and one button",
+      "I want a large intro area at the top of the site with a short message and a signup button",
+      "our site opens on a wall of text, I'd like a big eye catching start with a picture behind a short line",
+      "so the top of the homepage is a tiny logo and a menu and then nothing, build a bold opening panel with the main promise and one button for the app store",
+      "write the text and layout for the large banner area right at the top of our new portfolio site so a visitor knows who I am straight away",
+      "design the full width opening area for our bakery site"
     ]
   },
   {
@@ -116,6 +166,17 @@
     ],
     "non_examples": [
       "the big line at the top of the log file is a warning"
+    ],
+    "plain": [
+      "write the big line people read first",
+      "the title on our page doesn't say anything",
+      "I need a punchy top line and a short explanation under it",
+      "the title of the ad is clever but nobody knows what we sell, rewrite it and add a short line to explain",
+      "so on the website the big text at the top says welcome and the smaller text says nothing useful, can you rewrite both",
+      "give me five options for the main attention grabbing line on our new coffee subscription page plus the smaller sentence that sits right under it",
+      "um I'm making a poster for our charity run, it needs a big bold line that stops people walking by and a smaller sentence below that gives the date and place",
+      "our email newsletter opens with the company name and then a paragraph, I'd like a strong opening line and then a smaller one that explains what's inside",
+      "rewrite the title text on the pricing page so it's clear"
     ]
   },
   {
@@ -138,6 +199,15 @@
     "non_examples": [
       "show how many users are online right now",
       "quote the price in euros on the invoice"
+    ],
+    "plain": [
+      "show that other people like us",
+      "put some happy reviews on the page",
+      "add a line saying how many people already use the app",
+      "the page feels empty, add star ratings and a couple of kind words from people who bought",
+      "our checkout page makes new buyers nervous, show them that tons of others bought from us and were pleased, maybe reviews or a number",
+      "what could we add to make a stranger feel like it's safe to buy from us",
+      "use some real customer comments near the pricing to build trust"
     ]
   },
   {
@@ -155,6 +225,15 @@
     ],
     "non_examples": [
       "add a match history page to the profile"
+    ],
+    "plain": [
+      "the ad says one thing and the page says another",
+      "people click our ad for free shipping and the page never mentions it",
+      "if the ad promises a discount the page it opens should shout about that same discount",
+      "so the instagram ad says get your first month free and then the site's first thing is a price list, people probably think they clicked the wrong thing, can you line them up",
+      "um I'm writing the page that opens after our search ad about same day delivery, and I want the very first line to repeat the same promise so visitors don't feel tricked",
+      "the colors and wording on the page don't feel like the ad people just saw, can you make the page echo the ad's promise and look",
+      "check that the words in the facebook ad show up again at the top of the page it links to"
     ]
   },
   {
@@ -189,6 +268,14 @@
     ],
     "non_examples": [
       "write two headlines for the article about the flood"
+    ],
+    "plain": [
+      "try two button colors and see which gets more clicks",
+      "I'm not sure which email title is better, can we try both",
+      "send one version to half the people and a different one to the other half",
+      "let's show two different prices to different visitors and see which brings in more money",
+      "half the visitors get the old homepage and half get the new one, then compare how many sign up",
+      "which of these two call to action wordings does better with actual visitors, set up a fair comparison"
     ]
   },
   {
@@ -208,6 +295,16 @@
     ],
     "non_examples": [
       "how many visitors does the site get per day"
+    ],
+    "plain": [
+      "lots of traffic but hardly anyone signs up",
+      "what percent of our shoppers end up purchasing",
+      "I want a bigger slice of the people who land on the site to finish the signup form",
+      "so our ad spend is going up but orders aren't, what can we change on the page so more of the folks coming in end up paying",
+      "um the site is busy, people look at products all day, but only about one in a hundred buys anything and I'd like that number higher, any ideas for the product pages",
+      "track how many of the people who open the free trial page end up creating an account and tell me how to improve it",
+      "too many shoppers drop off before paying, how do we get more of them across the line",
+      "measure how well the page turns browsers into buyers"
     ]
   },
   {
@@ -225,6 +322,15 @@
     ],
     "non_examples": [
       "the page people see after they log in"
+    ],
+    "plain": [
+      "build a single page just for this ad campaign",
+      "I need a page for people clicking our facebook ad",
+      "the ads currently send folks to our homepage which has too much on it, make a separate page for them",
+      "design a stripped down page with no menu that only asks for an email for the summer promo",
+      "so we're running a search campaign for emergency plumbers and I want people to arrive on a page made for exactly that, with a phone number and nothing else to wander off to",
+      "um I'm launching a podcast and have an ad, can you write a one screen page that the ad opens, with a short pitch and a subscribe button and no navigation",
+      "set up the destination page for our new tiktok ad"
     ]
   },
   {
@@ -244,6 +350,17 @@
     ],
     "non_examples": [
       "send a free guide to our existing customers"
+    ],
+    "plain": [
+      "give something free so people hand over their email",
+      "what freebie could we offer to get subscribers",
+      "offer a downloadable pdf in return for an address",
+      "we want to collect emails for our fitness newsletter, what can we give away that people would trade for",
+      "make a free mini course that people get after they put their email in the box",
+      "so our blog gets decent traffic but nobody joins the list, what's a small gift we could dangle in front of the signup form that a freelancer would actually want",
+      "I think we need an incentive on the popup, something valuable and free that makes a stranger type their email, brainstorm a few ideas for accountants",
+      "design a free cheat sheet that we trade for contact info",
+      "an irresistible bonus for joining our mailing list"
     ]
   },
   {
@@ -262,6 +379,14 @@
     ],
     "non_examples": [
       "send one email when someone signs up"
+    ],
+    "plain": [
+      "set up emails that go out on their own after someone joins",
+      "after a person downloads our guide I want a series of messages arriving a few days apart that slowly get them ready to buy",
+      "build the automatic follow up for people who start a free trial so they get a tip on day one, day three and day seven",
+      "so every time someone signs up for the newsletter I'd like a set of scheduled emails that warm them up before they ever see an offer",
+      "I want a timed run of messages that start when a lead fills the form and slowly walk them from curious to ready, including what each one says and when it goes out",
+      "emails that trickle out over time to nudge new leads along"
     ]
   },
   {
@@ -280,6 +405,17 @@
     ],
     "non_examples": [
       "split the list into two columns"
+    ],
+    "plain": [
+      "don't send everyone the same email",
+      "treat new customers differently from old ones in the messages",
+      "break our subscribers into groups and write for each group",
+      "parents and students use our tutoring app for different reasons and I'd like each to hear what matters to them",
+      "people who bought shoes should get shoe emails, not the whole catalog blast",
+      "so our list is a big mix of free users and paying ones and the same newsletter goes to both, how should we divide them up and what should each get",
+      "um I'm thinking we should send the vip customers something different than the folks who bought once, how would you sort the contacts so each bunch gets a fitting note",
+      "our emails get ignored because they're generic, figure out sensible buckets from what people clicked and bought, and write something different for each",
+      "tailor the offer by how much each person has spent"
     ]
   },
   {
@@ -298,6 +434,11 @@
     ],
     "non_examples": [
       "who is the customer in this invoice record"
+    ],
+    "plain": [
+      "um look at our ten best clients and tell me what they have in common, like size, industry, what they struggle with, so we can go find more of them",
+      "make me a made up but realistic person that stands for our typical buyer, with a name, a day in their life and what keeps them up at night",
+      "which kind of company gets the most out of our tool"
     ]
   },
   {
@@ -316,6 +457,15 @@
     ],
     "non_examples": [
       "position the logo in the corner"
+    ],
+    "plain": [
+      "we're the new kid and need to claim our spot against the big names",
+      "people keep comparing us to the market leader and we always lose, find a different spot that's ours alone and where we win",
+      "so there are fifty note taking apps and ours is one of them, what should be the thing in people's heads when they hear our name next to the rest",
+      "um we make running shoes for beginners but the website talks like we're for marathoners, help me decide who we're for and what space we hold so all the copy is consistent",
+      "pick the gap in the market where nobody's standing and plant our flag there for our boutique hotel",
+      "what mental slot do we want to own for customers",
+      "choose how our brand fits in against the competition"
     ]
   },
   {
@@ -332,6 +482,15 @@
     ],
     "non_examples": [
       "one sentence about what the update does"
+    ],
+    "plain": [
+      "write one sentence saying who it's for and why it's better",
+      "a short sentence our whole team can repeat about what we are",
+      "so I want to boil everything down into one sentence that tells a new hire who we help, what we do and what we do better than the other guys",
+      "um can you draft the single sentence we use to explain our company to anyone, it should name the buyer, the category and the reason to pick us",
+      "our team describes the company ten different ways, create the one agreed line with the audience, what the product is and the main edge over the others",
+      "fill in the blank sentence for our brand that goes for this kind of person, our product is this kind of thing that does this unlike that",
+      "one sentence internal pitch for the new meal planner"
     ]
   },
   {
@@ -351,6 +510,16 @@
     ],
     "non_examples": [
       "customers asked about the refund policy"
+    ],
+    "plain": [
+      "add a section that calms people's doubts about the price",
+      "shoppers keep asking if it's worth the money and whether they can cancel, so put honest answers right where they decide",
+      "people are afraid the setup will be a pain, write the reassurance for the page so that stops being a reason to say no",
+      "so I'm writing the sales page for our coaching program and I know folks think it's too expensive and they don't have time, how do I address those without sounding pushy",
+      "um brainstorm every reason a careful buyer might say no to our software and write a short, believable reply to each one so the page answers them first",
+      "the sales call keeps stalling because people say they'll think about it, help me work out what's really holding them back and write responses",
+      "add a few lines that deal with what people worry about when buying online from a store they don't know",
+      "cover the usual reasons customers say no, ahead of time"
     ]
   },
   {
@@ -371,6 +540,15 @@
     ],
     "non_examples": [
       "there are a few items left in the cart"
+    ],
+    "plain": [
+      "only ten seats in the workshop, say that on the page",
+      "add a clock to the sale banner showing when the deal ends",
+      "we have a real limit of twenty spots in the cohort and I want the page to say so without sounding like a cheesy infomercial",
+      "um our handmade candles sell out every batch, how do I tell shoppers that stock is limited and they should grab one now, in a way that's still honest",
+      "write the last day reminder email for our sale that makes it clear the price goes up tomorrow and there's no extension",
+      "nudge shoppers off the fence because the stock is running low",
+      "get visitors to decide now instead of thinking about it forever"
     ]
   },
   {
@@ -387,6 +565,16 @@
     ],
     "non_examples": [
       "I missed out on the meeting notes"
+    ],
+    "plain": [
+      "the early members got a great deal and the rest will wish they had too",
+      "let people see that others are signing up right now so they don't want to be the last to join",
+      "write something that makes them feel everyone's talking about this and they're on the outside",
+      "so for our launch event email I want readers to feel that all their friends and rivals will be there and they'll regret skipping it",
+      "um our community has fifty thousand members and the newsletter should hint at what people who aren't in yet are missing out on, without being gross about it",
+      "write the social post that says other folks are already enjoying this and the window to get in is closing",
+      "play on people's worry about being the only one who didn't join",
+      "stir up that feeling of being left behind in the sale email"
     ]
   },
   {
@@ -405,6 +593,13 @@
     ],
     "non_examples": [
       "show ads to people in Canada only"
+    ],
+    "plain": [
+      "show ads to people who came to our site but didn't buy",
+      "bring visitors back with ads after they leave",
+      "set up ads aimed only at folks who already clicked around the pricing page",
+      "um I want a campaign that only targets the people who got to checkout and quit, with a cheeky message about the thing they forgot in the basket",
+      "make ads that appear again to anyone who visited our blog last month and never signed up for anything"
     ]
   },
   {
@@ -425,6 +620,15 @@
     ],
     "non_examples": [
       "which ad format is cheapest to produce"
+    ],
+    "plain": [
+      "which ad actually made the sale",
+      "where did these buyers come from",
+      "a customer saw an instagram ad, then a google search, then an email and bought, who deserves the credit for that sale",
+      "so basically I want to track each signup back to the thing that brought them in, whether that was the podcast mention or the paid post, so I can put money where it works",
+      "decide how to split credit between the first touch and the last touch",
+      "which of our marketing efforts should be thanked for this month's revenue",
+      "trace conversions back to the starting point"
     ]
   },
   {
@@ -442,6 +646,16 @@
     ],
     "non_examples": [
       "how much does it cost to get a license for the software"
+    ],
+    "plain": [
+      "how much do we spend to win each buyer versus what they pay us in total",
+      "are we paying more for each customer than they're worth",
+      "each signup costs us about forty dollars in ads and I don't know whether they stay long enough to pay that back",
+      "so I want to know if we're losing money on each new subscriber, taking into account advertising cost and how long they keep paying us",
+      "um is it okay that we pay a hundred dollars for every new member if most of them stick around for about a year at ten dollars a month",
+      "work out the payback period of our marketing spend per person and whether the maths works",
+      "what's a buyer worth to us across their whole time with us",
+      "compare the price of getting a new shopper to the money they spend overall"
     ]
   },
   {
@@ -464,6 +678,17 @@
     ],
     "non_examples": [
       "I have never heard of this library"
+    ],
+    "plain": [
+      "write for people who just found us and know nothing",
+      "this one is for shoppers who are close to deciding",
+      "content for readers who are weighing us against other options",
+      "we need a post for folks who don't even know they have this problem yet, so don't mention the product much",
+      "this email goes to people who already tried the demo and are about to pull the trigger",
+      "so the blog gets traffic from strangers but our sales pages are only for people ready to buy, what's missing for people in the middle who are still comparing",
+      "um I need three pieces of content, one for people who have never heard of us, one for people looking at alternatives, and one for people with their wallet out",
+      "which kind of article suits someone who is just starting to research",
+      "map our content to where buyers are in their journey"
     ]
   },
   {
@@ -482,6 +707,13 @@
     ],
     "non_examples": [
       "open the email attachment in the viewer"
+    ],
+    "plain": [
+      "what should I write at the top so people open my email",
+      "hardly anyone opens our newsletter",
+      "write the words that show in the inbox for the sale email",
+      "my mailing list is big but only a few people look at what I send, I think the first thing they see is dull",
+      "um I'm sending the black friday email tomorrow and need the inbox title to stand out among the hundred other promos in someone's mail"
     ]
   },
   {
@@ -500,6 +732,16 @@
     ],
     "non_examples": [
       "add preview text under each video thumbnail"
+    ],
+    "plain": [
+      "write the little preview words after the title in the inbox",
+      "the gray text next to the email title shows junk",
+      "add the short teaser that appears beside the subject",
+      "when people look at the list of emails there's a snippet after our title that just says view in browser, change it to something useful",
+      "so the newsletter title is fine but the grey sentence after it is auto pulled from the first line of the body and says nonsense, write something intentional for that spot",
+      "um for the sale email, write the title plus the little extra sentence that shows beside it in gmail and iphone mail, so they work together and don't repeat each other",
+      "what teaser text should sit right after the title in the inbox preview for our welcome email",
+      "fix the snippet that appears next to the email title"
     ]
   },
   {
@@ -520,6 +762,16 @@
     ],
     "non_examples": [
       "send a follow up to the lead who replied yesterday"
+    ],
+    "plain": [
+      "write to someone who has never heard of me asking for a meeting",
+      "draft a first note to a potential client I found on linkedin",
+      "reach out to a podcast host I don't know about being a guest",
+      "so I found a journalist who covers our industry and I'd like to pitch a story out of nowhere, how should the first note go",
+      "um my sales team sends emails to companies that never asked to hear from us and the replies are nearly zero, rewrite the first email so someone would actually answer",
+      "write a note to a stranger at a big company that doesn't sound like a mass blast and makes a quick call feel low risk",
+      "make my unsolicited message to investors less pushy and more likely to get a response",
+      "first contact message for people on a list I bought"
     ]
   },
   {
@@ -537,6 +789,14 @@
     ],
     "non_examples": [
       "make the logo look like our competitor's"
+    ],
+    "plain": [
+      "make everything we write sound like the same person",
+      "our tone is all over the place between pages",
+      "the website sounds stiff and corporate but our social posts are goofy, pick one personality and keep it everywhere",
+      "um describe our company's personality in a few words and some dos and don'ts for writing, like do we use slang, do we say we or I, how formal are we",
+      "match this announcement to how our brand usually speaks, which is plain, calm and never hypey",
+      "keep the character of our company consistent across emails, ads and the site"
     ]
   },
   {
@@ -554,6 +814,16 @@
     ],
     "non_examples": [
       "list the features in the changelog"
+    ],
+    "plain": [
+      "talk about what it does for the buyer, not what's inside",
+      "our product page is just a list of specs, fix it",
+      "say why the person cares about the battery size, not just the size",
+      "the description says it has a two terabyte drive but nobody knows why they should care, explain what that means for their life",
+      "so right now the site lists everything the app can do, and I'd like each line to tell the user what they get out of it instead",
+      "um the copy for our blender lists wattage and blade count, can you turn those into what a busy parent actually gets, like smoothies in under a minute",
+      "rewrite the bullet points so each one says how it makes the customer's day better instead of describing the gadget",
+      "make the technical details about the person using it"
     ]
   },
   {
@@ -573,6 +843,13 @@
     ],
     "non_examples": [
       "start with the login screen"
+    ],
+    "plain": [
+      "write the ad so people feel the pain before we show the answer",
+      "first remind readers how much time they lose chasing invoices, then make that feel costly, then show our tool as the way out",
+      "so the sales email should begin with the headache the reader has, rub it in a little by saying what it's costing them, and only then bring in what we sell",
+      "um I want a short video script where it begins with someone struggling with messy spreadsheets, shows how bad it gets, and then we come in with the answer",
+      "paint the problem in dark colors before we reveal the solution"
     ]
   },
   {
@@ -591,6 +868,13 @@
     ],
     "non_examples": [
       "pay attention to what the user is interested in"
+    ],
+    "plain": [
+      "I want the email to open with something that catches the eye, then build curiosity, then make the reader really want it, and close by telling them to click",
+      "so the old flyer just says what we sell, rewrite it so it first stops people walking by, then interests them, then creates a want, and then gets them to call",
+      "outline the ad copy in order: first get noticed, then get them interested, then make them want it, and finish with a clear request to buy",
+      "give me copy that follows the four step formula that starts with grabbing eyes and ends with getting a purchase",
+      "walk the reader from noticing us to acting on it"
     ]
   },
   {
@@ -607,6 +891,17 @@
     ],
     "non_examples": [
       "show the image before and after compression"
+    ],
+    "plain": [
+      "show how bad things are now and how great they'd be",
+      "describe life without the product, life with it and how we get there",
+      "paint the current mess, then the dream, then our service as the way across",
+      "for our meal prep service I want to start with the tired night of takeout, then the calm night with dinner ready, then show how we're the link between them",
+      "um the product page should compare their situation today with the situation they'd love to be in, and then present us as the path from here to there",
+      "write a short pitch with three parts: this is your life right now, this is it with the problem gone, and this is how we take you there",
+      "contrast the messy desk today with a tidy workflow tomorrow and put our software in the middle as the way over",
+      "where they are, where they want to be, and how we carry them",
+      "a story of the old way versus the new way ending in our product"
     ]
   },
   {
@@ -626,6 +921,17 @@
     ],
     "non_examples": [
       "strike through the completed todo items"
+    ],
+    "plain": [
+      "show a bigger number first so ours looks like a bargain",
+      "put the premium option on the left so the middle one feels fair",
+      "cross out the old price and show the new one next to it",
+      "I want people to see the really expensive plan before the others so the regular plan seems affordable",
+      "so on the pricing table the cheap plan comes first and the pricey one is last, flip it so the high number is the first thing people see and everything else looks gentle by comparison",
+      "um add a price tag that says it's worth five hundred dollars elsewhere, then show our price of ninety nine, so it feels like we're giving it away",
+      "how should I order the three subscription options so the one I actually want to sell looks like the sensible choice next to the big one",
+      "list the fancy tier first so the standard one feels cheap",
+      "put a big comparison price near ours"
     ]
   },
   {
@@ -644,6 +950,18 @@
     ],
     "non_examples": [
       "cancel the subscription when the user clicks the button"
+    ],
+    "plain": [
+      "write to people who left and ask them to come back",
+      "email former subscribers with a reason to rejoin",
+      "people stopped paying last quarter, what can we send them",
+      "a lot of folks cancelled after the trial ended, draft a note that makes them reconsider without sounding desperate",
+      "so I have a list of users who haven't logged in for months and a few who cancelled their plan, write a message that tempts them to return, maybe with a special deal",
+      "um what could we say to someone who quit our gym membership in march to get them walking back through the door, I'm thinking a friendly check in and an offer",
+      "write a series for ex customers that asks why they left, tells them what's new since then and gives them a small incentive to give us another go",
+      "tempt back the customers who dropped our meal kit with something they'd care about",
+      "reach out to the ones who walked away",
+      "get old subscribers to resubscribe"
     ]
   },
   {
@@ -661,6 +979,16 @@
     ],
     "non_examples": [
       "let users leave a comment after one day"
+    ],
+    "plain": [
+      "most visitors close the tab right away",
+      "why do so many people only see one screen and go",
+      "half of the people landing on the blog read the first paragraph then go away without opening anything else, what's wrong",
+      "the analytics show that folks who arrive from our ad don't stick around or click anything, what should we change so they explore more",
+      "so I check the stats and a huge number of mobile visitors are gone in seconds without tapping a single link, help me work out why and what to fix",
+      "um I want visitors to look at more than just the one page they came in on, they seem to hit our recipe page and immediately disappear",
+      "make the homepage hold people's interest so they keep clicking around",
+      "too many visitors are gone in a few seconds"
     ]
   }
 ]

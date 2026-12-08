@@ -16,6 +16,14 @@
     ],
     "non_examples": [
       "restart the server before the deploy goes out"
+    ],
+    "plain": [
+      "no waiting on the checkbox, just tick it",
+      "when i send a chat message it should show up in the thread straight away even while it's still uploading",
+      "i hate watching the todo sit there until the save finishes, just show it as done and sort it out later if it fails",
+      "can the follow button flip to following the moment you click, and only flip back if something breaks",
+      "um the comment box feels dead after you hit post, the comment should just appear in the list right then and if it fails mark it with a retry",
+      "basically for the booking page, when a guest picks a slot i want it to look confirmed on screen immediately, and undo itself with a message if the booking actually gets rejected"
     ]
   },
   {
@@ -37,6 +45,16 @@
     ],
     "non_examples": [
       "the build is slow, profile the compiler"
+    ],
+    "plain": [
+      "the app feels sluggish even though the numbers look fine",
+      "make waiting less annoying on the report page",
+      "people say checkout drags but the real timing is okay, so do something to make it seem quicker",
+      "the loading screen on our game is slow and boring, make the wait go by faster somehow",
+      "can we trick the eye so the upload doesn't seem like it takes forever, we can't actually speed it up",
+      "i can't make the backend any quicker but the dashboard should seem like it responds quickly when people open it",
+      "um basically our onboarding has a long processing step and people think it's frozen, make that stretch seem shorter without changing how long it really takes",
+      "the transition between screens feels laggy to me, like it's thinking too long, even though i measured it and it's under half a second, fix how it comes across"
     ]
   },
   {
@@ -58,6 +76,13 @@
     ],
     "non_examples": [
       "add a grey border around the profile photo"
+    ],
+    "plain": [
+      "show a faint outline of the page while it loads",
+      "pulsing blocks where the cards will go",
+      "i don't like the spinner in the middle, can we put a ghost version of the profile page there until it's ready",
+      "make the table show fake rows in a soft shimmer so you can see where the data will land",
+      "our mobile app shows a big wheel while loading the chat list, i want it to show blurred outlines of the avatars and message lines instead"
     ]
   },
   {
@@ -77,6 +102,17 @@
     ],
     "non_examples": [
       "write advanced tips for a beginner guitar player"
+    ],
+    "plain": [
+      "keep the extra settings out of sight until needed",
+      "start simple and let people expand for more",
+      "tuck the power user options away",
+      "the form has twenty fields and scares new people, only show the basic ones first with a link to see the rest",
+      "can the export dialog begin with just the main choices, and offer a see more section for the rare ones",
+      "show the simple version by default and let people click to unfold the detailed controls",
+      "so basically the signup page asks for everything up front, i want it to ask for the bare minimum and reveal the optional questions only if the person wants to fill them in",
+      "um on the settings screen there's a wall of toggles, let's put the common ones on top and hide the rarely used ones behind an expander so it doesn't overwhelm folks",
+      "for the pricing calculator show just the two main inputs at first, and reveal the extra sliders after someone clicks to customize, i don't want the whole thing to look complicated"
     ]
   },
   {
@@ -95,6 +131,13 @@
     ],
     "non_examples": [
       "the long road leads to the village"
+    ],
+    "plain": [
+      "rename the tabs so users know what they'll find",
+      "our link text says click here everywhere, so make each one hint at the page it opens",
+      "so basically the footer has links called more and misc and stuff, and nobody ever finds the returns policy, give them names that tell people what they'll get when they click",
+      "um the dashboard has icons with no text and people open three wrong sections before finding reports, add wording or previews so they can tell in advance where each one goes",
+      "on the help center the category titles are cute but unclear, like people don't know whether billing questions go under account or plans, rewrite so the right path is obvious before clicking"
     ]
   },
   {
@@ -113,6 +156,15 @@
     ],
     "non_examples": [
       "first read the legal terms and then sign"
+    ],
+    "plain": [
+      "make the price the biggest thing on the card",
+      "everything looks the same weight, nothing pops",
+      "the headline should read before the subtext",
+      "i want the main action to stand out with the secondary stuff looking quieter",
+      "the checkout summary feels flat, size and weight should guide you from the total down to the fine print",
+      "so basically the pricing table has five plans that all look equally loud, and i want the recommended plan to be the clear leader with the others fading back",
+      "our landing page has a big logo, three banners and a button all fighting each other, sort out what should be loudest and quiet the rest down so visitors know where to start"
     ]
   },
   {
@@ -129,6 +181,16 @@
     ],
     "non_examples": [
       "group the photos by date"
+    ],
+    "plain": [
+      "put the spacing so related fields clump together",
+      "those two buttons look unrelated, move them closer",
+      "separate the sections with more space between them",
+      "the form looks like one long list, so cluster the address fields together and leave a gap before the payment ones",
+      "the label for each input should sit near its own field and not drift toward the one below",
+      "right now the toggles in settings are evenly spaced so you can't tell which ones control the same feature, i want tighter spacing within a set and bigger gaps between sets",
+      "um in the sidebar the icons all float at equal gaps, so can we nudge the ones that do similar things nearer to each other, it'd read more naturally",
+      "the profile page has the avatar, name and bio spread out with no pattern, and i'd like what belongs together to look like a unit, with clear breathing room around each unit"
     ]
   },
   {
@@ -147,6 +209,16 @@
     ],
     "non_examples": [
       "reach out to my landlord about the heating"
+    ],
+    "plain": [
+      "make the most used button huge",
+      "people keep missing the little close icon, so enlarge it and move it somewhere simple to land on",
+      "the menu items are small and spread out, so the mouse has to travel a long way, tighten that up",
+      "on the phone put the important buttons at the bottom corners where your thumb naturally reaches",
+      "so basically the confirm button on this dialog is a small thing way over on the other side of the screen, and i want it big and close to where the pointer already is",
+      "um our toolbar has the delete icon in the far top corner and users complain it takes forever to get there, move the common ones near the middle and make them chunkier",
+      "for the kiosk app, the targets should be large and near the edges so people can slam the mouse to the side and still land on them without careful aiming",
+      "the checkout page has a skinny next button hiding off in a corner, and it should be a fat target that's quick to reach from the form fields"
     ]
   },
   {
@@ -166,6 +238,14 @@
     ],
     "non_examples": [
       "list three options for the venue"
+    ],
+    "plain": [
+      "this screen gives people way too much to pick from",
+      "cut the menu down so it's quicker to choose",
+      "users freeze when they see all the plans",
+      "we list thirty filters on the search page and shoppers stare at it without picking, so trim and group them",
+      "can we shrink the choice list on the settings home to the handful people actually use",
+      "new players get overwhelmed by the character creation screen showing every class, skill and cosmetic at once, so break it into small steps with only a few picks per step"
     ]
   },
   {
@@ -184,6 +264,12 @@
     ],
     "non_examples": [
       "remind me to pick up groceries from the list"
+    ],
+    "plain": [
+      "don't make me memorize the commands, list them",
+      "the tool expects you to remember project codes, so let people choose from their recent ones",
+      "um the search needs people to recall the tag they used last week, can we show suggestions and recent tags in a list so they just recognize it and click",
+      "our reporting page asks for a customer id typed by hand and nobody remembers them, so show a pickable list with names and let people select the right one"
     ]
   },
   {
@@ -202,6 +288,15 @@
     ],
     "non_examples": [
       "it looks like rain tomorrow"
+    ],
+    "plain": [
+      "make the slider obviously something you can grab",
+      "flat text on that screen, nobody knows it's a button",
+      "i can't tell which of these cards i'm supposed to tap, give them the feel of something pressable",
+      "the new toggle looks like a decoration, so style it so people know it flips on and off",
+      "so basically the link in the paragraph is the same color as the text so nobody realizes it's a link, and i want it to clearly read as something you can click",
+      "um our drawing app has these flat gray squares and testers had no idea they were draggable, give them the look and feel of objects you'd pick up",
+      "on the kiosk screen the big colored tiles look like posters, and customers stand there not touching them, so redo the styling so they obviously invite a touch"
     ]
   },
   {
@@ -222,6 +317,15 @@
     ],
     "non_examples": [
       "I can show you the spreadsheet tomorrow"
+    ],
+    "plain": [
+      "show a peek of the next card so they know to swipe",
+      "a small arrow to show there's more to the side",
+      "the carousel looks like it has only one slide, so let a sliver of the next one show at the edge",
+      "put three small lines on the panel edge so people notice it can be pulled up",
+      "people don't realize the table goes further to the right, so add a fade or edge cue",
+      "um the chat list items can be swiped for actions but nobody discovers it, so give a tiny bounce or a visible hint on first view that tells people there's something hidden",
+      "the horizontal row of categories gets cut off at the screen edge on purpose, but people don't pick up that more are off screen, so add a clear cue that it continues"
     ]
   },
   {
@@ -244,6 +348,16 @@
     ],
     "non_examples": [
       "my fridge is empty so plan dinner"
+    ],
+    "plain": [
+      "what does a brand new inbox look like",
+      "design the page for when there's nothing to display",
+      "the blank white screen with no notes looks broken",
+      "right now the projects page is a big void if you haven't made one, so put something helpful there with a call to action",
+      "so basically the saved songs tab shows absolutely nothing when you haven't liked anything, and it should have a picture and a line telling you how to add your first track",
+      "um when a filter excludes everything the table just collapses to a header row, so i want a message saying nothing matches plus a way to clear the filters",
+      "the activity feed on our team app is blank for new workspaces and people think the app is broken, so write what's shown and put a button for inviting teammates",
+      "for the notifications screen, when you're all caught up i want a nice illustration and short text rather than leaving a gap, and it should feel positive"
     ]
   },
   {
@@ -261,6 +375,13 @@
     ],
     "non_examples": [
       "send a message to the team about the launch"
+    ],
+    "plain": [
+      "flash a quick saved notice that goes away by itself",
+      "tell them copied without blocking anything",
+      "after the file uploads show a small notice at the corner of the screen that goes away without anyone clicking",
+      "i want a short confirmation that slides in when you archive an email and then slips off by itself",
+      "don't use a popup for success, just a brief line in the corner that fades after three seconds"
     ]
   },
   {
@@ -279,6 +400,16 @@
     ],
     "non_examples": [
       "put a small box around the heading"
+    ],
+    "plain": [
+      "tap the name and have a little card open beside it",
+      "when i click the info icon show details in a bubble right there",
+      "clicking the color swatch should open a small picker panel hanging off it, and it should close when you click elsewhere",
+      "i want the share options to appear in a little floating card next to the share icon, not a full screen",
+      "show the user's quick profile in a small pointed bubble attached to their avatar when you click it",
+      "so basically in the editor when you select text a small floating panel with formatting buttons should come up right beside the selection without taking over the whole page",
+      "um the filter button on our table should open a tiny window anchored under it with the checkboxes, not shift the whole layout or open a big dialog in the middle",
+      "for the calendar, clicking an event should bring up a small speech bubble style panel next to the event with the time and attendees and an edit link, and clicking outside closes it"
     ]
   },
   {
@@ -296,6 +427,18 @@
     ],
     "non_examples": [
       "hover the mouse over the file and rename it"
+    ],
+    "plain": [
+      "explain the icon when the mouse rests on it",
+      "tiny caption on hover for the toolbar buttons",
+      "say what the button does when you point at it",
+      "the icons in the toolbar are cryptic, so when someone lingers a cursor over one, show its name in a small caption",
+      "can we show the full file name in a little label when the pointer hovers over a cut off one",
+      "keyboard users and mouse users should both get a short description that appears near the control without having to click",
+      "so basically the question mark next to the field should show one sentence of help when you hover over it, and it shouldn't have any buttons or links inside, just text",
+      "um the chart bars have no labels so i'd like the exact number to show up in a small dark box when the mouse is over each bar, and vanish when it moves away",
+      "for the icon only sidebar i want the section name to appear next to the icon after a short delay while the pointer sits on it, just a word or two",
+      "our disabled buttons confuse people, so when someone points at one i want a small note to appear explaining why it's turned off"
     ]
   },
   {
@@ -313,6 +456,16 @@
     ],
     "non_examples": [
       "block out two hours in my calendar for the report"
+    ],
+    "plain": [
+      "freeze everything else until they answer the question",
+      "open a window in the middle that must be dealt with first",
+      "make them confirm before anything else on the page works",
+      "when the session expires, put a box over the app and don't let the user touch anything behind it until they log in",
+      "i want the delete confirmation to take over the screen so nobody can click around while deciding",
+      "so basically on checkout when the card fails we should show a window right in the center that demands an answer, and the rest of the page should be unreachable until they pick retry or cancel",
+      "um for the unsaved changes warning i want something in the middle of the screen that locks the app, so the person can't wander off and lose their work before choosing",
+      "the cookie consent right now is a banner that people ignore, so make it a window that interrupts everything and requires a choice before the site can be used"
     ]
   },
   {
@@ -337,6 +490,12 @@
     ],
     "non_examples": [
       "slide the cursor along the timeline"
+    ],
+    "plain": [
+      "slide the details in from the edge of the screen",
+      "bring the filters up from the bottom",
+      "when you tap an order in the list, have its details slide out over the top while the list stays underneath",
+      "so basically i want the edit form to come in from the right hand side over the current screen, so you can change a record without losing your place in the table behind it"
     ]
   },
   {
@@ -355,6 +514,17 @@
     ],
     "non_examples": [
       "dim the lights in the scene description"
+    ],
+    "plain": [
+      "make everything behind the popup darker",
+      "fade the rest of the screen when the window opens",
+      "the box needs to stand out from the page, shade the page",
+      "when the menu pops open put a see through dark layer over the content below it",
+      "right now the dialog blends into the page, so put a semi transparent black wash behind it",
+      "so basically when the photo viewer opens i want everything else to go dark and muted so your attention goes to the picture, and clicking the dark part should close it",
+      "um the onboarding tour highlights one button, but the rest of the screen is still bright and distracting, so make it dull the surrounding area",
+      "the side drawer slides in but you can't tell it's on top of the page, so add a translucent overlay on the area it covers, partially dark, to separate them",
+      "for the video lightbox i'd like the background to dim down to nearly black but still be slightly visible, so people know the app is still there underneath"
     ]
   },
   {
@@ -377,6 +547,17 @@
     ],
     "non_examples": [
       "add a tab for billing in the settings"
+    ],
+    "plain": [
+      "show which field is active when i press tab",
+      "no visible marker when moving with the keyboard",
+      "you can't see where you are using only the keyboard",
+      "someone removed the blue line around buttons and now keyboard users can't tell which control they're on",
+      "when i hit the tab key the cursor jumps around the page but nothing indicates the current item, fix that",
+      "make sure every clickable thing gets a clear border when it's selected through the keyboard",
+      "so basically our design team turned off the default glow around inputs because it looked ugly, and now people navigating without a mouse are lost, so bring back some visible marker that looks nice",
+      "um the accessibility audit says that when you step through the page with the keyboard there's no sign of where you've landed, so add a clear visible box around the current element",
+      "for the checkout form, i want a visible thick border around whichever field or button currently has the cursor when someone moves through using the keyboard, not just on mouse click"
     ]
   },
   {
@@ -396,6 +577,15 @@
     ],
     "non_examples": [
       "it is hard to clean the kitchen floor"
+    ],
+    "plain": [
+      "my thumb keeps missing the tiny icons",
+      "the clickable region should be bigger than the drawn icon",
+      "the icon looks fine but the spot that actually responds is hardly any bigger than a pixel dot",
+      "so basically on mobile users complain about hitting the wrong thing in the toolbar because the icons are packed together and each one only reacts right on the glyph, so give each more padding that responds to touch",
+      "um the link in the footer is a thin line of text and it's really fiddly to press, can the surrounding space count as part of the button too without changing how it looks",
+      "accessibility says our little round delete icons on the cart are way under the recommended touch size, so grow the invisible area around them to a comfortable fingertip size",
+      "our game's pause button is drawn small in the corner, which is fine visually, but kids keep missing it, so extend the area that reacts around it"
     ]
   },
   {
@@ -416,6 +606,15 @@
     ],
     "non_examples": [
       "make the essay easier to read"
+    ],
+    "plain": [
+      "the words on that banner almost disappear",
+      "pale lettering on a light background, i can barely see it",
+      "make the text stand out more against the color behind it",
+      "the button label is yellow on a white button so people with weaker eyesight can't make it out",
+      "the placeholder text in the fields is so washed out that i missed it entirely, darken it until it's clearly readable",
+      "um in dark mode the secondary labels are a dim blue on near black and they fade away, so tweak either the text or the background so there's a strong enough difference",
+      "can you go through the stylesheet and check every text and background pairing to make sure the lightness difference is big enough for people with low vision"
     ]
   },
   {
@@ -437,6 +636,13 @@
     ],
     "non_examples": [
       "the page loads slowly on mobile"
+    ],
+    "plain": [
+      "stuff moves around while the page is still loading",
+      "i tapped the wrong link because the page rearranged itself",
+      "an ad loads late and shoves the article down, making me lose my place, so keep room for it",
+      "the web font swaps in a second after the page appears and all the lines rewrap and jolt, so make the text not change size or position when that happens",
+      "on mobile the nav and hero keep resizing as stuff streams in, so the content ends up in a different spot after a second, and i want it to be steady from first paint"
     ]
   },
   {
@@ -456,6 +662,15 @@
     ],
     "non_examples": [
       "stop typing in all caps in the email"
+    ],
+    "plain": [
+      "don't hit the api for each letter typed",
+      "wait for a pause before querying",
+      "the live search sends a request for every letter and the server is getting hammered, so hold off until the person stops",
+      "let the search run after the user's fingers rest for a moment instead of on each character",
+      "typing fast in the filter field fires ten calls in a second, so only send one after a short quiet gap",
+      "um our product search is expensive on the backend, so when someone is typing quickly i only want to run it once they've paused, otherwise we get wasted calls and out of order results",
+      "can you fix the search bar so it doesn't trigger a new fetch for each character, wait about half a second after the last input and only then send the request"
     ]
   },
   {
@@ -476,6 +691,12 @@
     ],
     "non_examples": [
       "scroll to the bottom of the document and sign"
+    ],
+    "plain": [
+      "let people reach the bottom and get more automatically",
+      "people can't find their place again after clicking an item and coming back, because the list just kept growing",
+      "so basically the order history loads everything at once and it's slow, so either have it keep fetching as you reach the bottom or let people move through chunks with numbered links, and i need to decide",
+      "for the image gallery, i want more pictures to appear as you go down the page without clicking anything, and the browser back button should still return to the same spot"
     ]
   },
   {
@@ -495,6 +716,15 @@
     ],
     "non_examples": [
       "buy sticky rice for the party"
+    ],
+    "plain": [
+      "keep the menu visible as the page moves down",
+      "nav disappears once i scroll, make it stay",
+      "on long pages people have to scroll all the way back up to get to the menu, so pin it so it's always in view",
+      "so basically on our docs site the navigation scrolls off screen after the first paragraph and readers have to jump back to the top, so let it stay locked to the upper edge as they scroll",
+      "um the action buttons for the form are at the bottom of a very long page, so i want them to stay fixed along the bottom edge so people can always reach save without scrolling",
+      "for the mobile app, the tab strip with categories should remain stuck to the top as the list scrolls beneath it, and maybe get a subtle shadow when content passes behind it",
+      "the invoice screen has the totals at the very top, and once you scroll through line items they're gone, so make that section stay put at the top of the window"
     ]
   },
   {
@@ -512,6 +742,14 @@
     ],
     "non_examples": [
       "leave a trail of crumbs in the story"
+    ],
+    "plain": [
+      "show the path of pages i came through at the top",
+      "a line like home then products then shoes above the title",
+      "when you're five levels deep in the docs there's no way to know what section it's under, so add a row of links that shows the parents",
+      "put a small path at the top of each folder view so people can click any earlier folder in the chain",
+      "so basically on our help center when you open an article there's nowhere to see which category it lives in, and I'd like a little row near the top showing the hierarchy that each part can be clicked to go back up",
+      "um in the file manager part of the app, i want the location to be displayed as a series of clickable segments like projects, then design, then assets, so you can skip back to any parent quickly"
     ]
   },
   {
@@ -531,6 +769,16 @@
     ],
     "non_examples": [
       "validate the budget with finance before submitting"
+    ],
+    "plain": [
+      "tell me the email is wrong while i'm typing it",
+      "flag mistakes next to the box right away",
+      "when someone picks a password that's too short the message should appear beside the box straight away",
+      "the phone number box should turn red with a hint as soon as the format looks off, not at the end",
+      "so basically users fill out the whole signup, hit continue, and then see that their username was taken, which is frustrating, so check it as they go and show the issue beside that field",
+      "um i'd like each input to give feedback after you leave it, like a green tick if it's fine or a short note underneath if it isn't, so people fix things as they go",
+      "our checkout form dumps all the errors at the top after you press pay and people can't tell which field each belongs to, so move the messages to sit right with the offending boxes in real time",
+      "for the booking form, as someone enters a date in the past or a guest count that is too high it should immediately say so beside the field without having to try to send it first"
     ]
   },
   {
@@ -552,6 +800,15 @@
     ],
     "non_examples": [
       "are you sure about the date for the meeting"
+    ],
+    "plain": [
+      "skip the are you sure and let me get it back",
+      "let people reverse a delete for a few seconds",
+      "stop asking questions every time, just let them restore it",
+      "nobody reads the warning box before archiving, so do it straight away and give a short window to bring it back",
+      "i want deleting an email to just happen with a link at the bottom to reverse it, not an extra step",
+      "um the app interrupts people with a confirmation for every little thing like moving a file, and it slows them down, so let it go through and then show a bar with a way to reverse the move",
+      "our admin panel makes users confirm each removal and people click through on autopilot, so change it so actions happen immediately and can be rolled back with one click soon after"
     ]
   },
   {
@@ -572,6 +829,15 @@
     ],
     "non_examples": [
       "red velvet cake recipe"
+    ],
+    "plain": [
+      "the remove account button should look scary and be hard to hit by mistake",
+      "keep the wipe all data option away from the normal buttons",
+      "the erase button sits right next to save and looks identical, so make it stand apart and look serious",
+      "anything that can't be taken back should get its own color and a gap from the harmless buttons",
+      "um in the admin dashboard the purge records and export buttons are the same size and style side by side and someone already lost data, so differentiate them clearly and separate them",
+      "for our photo app the clear library action should have a warning color, be placed apart from safe actions like share and rename, and maybe need an extra deliberate step",
+      "i want anything that permanently wipes stuff to be visually loud, kept away from everyday controls, and worded very plainly about what will be lost"
     ]
   },
   {
@@ -590,6 +856,15 @@
     ],
     "non_examples": [
       "first run the tests and report any failures"
+    ],
+    "plain": [
+      "what should a new user see when they haven't added anything",
+      "the dashboard is bare for first time people, make it welcoming",
+      "the analytics page is lifeless for new customers with no tracked events yet, so explain what will show up and how to start",
+      "so basically on day one the user opens the app and sees blank panels and empty graphs, which is discouraging, so i want a friendly screen that explains the purpose and has a big button to add their first thing",
+      "um for the fitness app, before someone logs any workouts the history screen is a void, so show an encouraging message, maybe a demo chart, and a clear action to log the first session",
+      "our crm opens to an empty table for new teams and people bounce, so can we put an onboarding panel there with a few quick starter steps and an option to import existing contacts",
+      "the finance tracker has nothing to show until a bank is connected, so what a first time user sees should teach them what the app does and prompt them to connect an account"
     ]
   },
   {
@@ -608,6 +883,17 @@
     ],
     "non_examples": [
       "cut the intro short and keep the rest"
+    ],
+    "plain": [
+      "if the title is too long shorten it with three little dots",
+      "stop long names from breaking the layout",
+      "the filenames in the sidebar wrap onto three lines and wreck the spacing, so chop them and show that there's more",
+      "make the card descriptions stop after two lines and show that the rest is hidden",
+      "usernames that are really long push the buttons off the screen, so cut them to fit",
+      "so basically in the table the email column stretches out when someone has a long address, and i want it to stay a fixed width and show a trailing mark instead of growing",
+      "um on mobile the song titles run into the play button, so limit each title to one line and put dots at the end, and maybe show the full thing when you hold it",
+      "the breadcrumb path and tab labels overflow on small windows, so cut off what doesn't fit and signal that it's been shortened so the layout stays tidy",
+      "our notification list previews the whole message, which makes some rows enormous, so show just the beginning that fits and end with a mark so people know it's been clipped"
     ]
   },
   {
@@ -627,6 +913,17 @@
     ],
     "non_examples": [
       "stack the boxes in the garage"
+    ],
+    "plain": [
+      "make the page rearrange itself on a narrow screen",
+      "what happens to the sidebar on a tablet",
+      "the layout breaks at certain widths, fix it",
+      "on small screens the three columns should become a single stack, and the menu should collapse",
+      "at what window widths should the design switch from desktop style to phone style",
+      "the site looks fine on my laptop but on a phone everything is squished, so make it reflow properly at smaller sizes",
+      "so basically between about 700 and 900 pixels wide our page looks awkward because it's neither the mobile nor desktop version, so define the widths where the layout changes and make it clean at each",
+      "um the pricing cards sit in a row on desktop but overflow on a tablet, so decide the widths where they should drop to two per row and then one per row",
+      "for the email template i want it to look right on wide screens and narrow ones, switching to a simpler stacked arrangement once the width is below a certain point"
     ]
   },
   {
@@ -647,6 +944,16 @@
     ],
     "non_examples": [
       "the app is top notch"
+    ],
+    "plain": [
+      "the bottom bar is hidden by the swipe line on newer iphones",
+      "text is getting clipped by the screen corners",
+      "my floating button sits under the curved edge and the home bar on the latest phones, so give it more space",
+      "the video player controls are cut off on landscape because of the sensor housing, so inset them",
+      "the full screen game ui overlaps the status bar at the top, so keep buttons in the area that's actually usable",
+      "so basically on the newest iphones our tab bar is overlapped by that thin bar at the bottom of the screen and people can barely tap the icons, so pad it so everything stays in the region the system says is clear",
+      "um when the phone is turned sideways the left side of the screen has the camera cutout covering the first menu item, so the layout needs to respect the insets on each edge",
+      "on android with gesture navigation our bottom button is under the system bar, so make sure interactive items are placed away from those reserved zones"
     ]
   },
   {
@@ -666,6 +973,13 @@
     ],
     "non_examples": [
       "the same color shirts for everyone"
+    ],
+    "plain": [
+      "i want to change the brand blue once and have it update everywhere",
+      "right now there are fifteen slightly different grays across the stylesheets, so consolidate them into named values",
+      "the dark theme means duplicating every color by hand, so define named variables that swap in one place",
+      "so basically each component picks its own padding and radius and it's chaos, so i want a small set of named values for those that everyone uses and that we can tune from one file",
+      "can you create a consistent scale for margins and text sizes with names like small and medium and large, and replace the random numbers in the components with those names"
     ]
   },
   {
@@ -685,6 +999,15 @@
     ],
     "non_examples": [
       "float down the river in the story"
+    ],
+    "plain": [
+      "show a tiny live meter floating over my desktop",
+      "when dictation is running i want a small always visible indicator in the corner that doesn't steal the keyboard",
+      "a little widget that sits above whatever window i'm in and shows the battery or recording state",
+      "so basically while the app is listening there's no sign of it unless you switch to it, so i want a tiny panel that hovers over other windows showing it's active but doesn't interrupt typing",
+      "um for streaming i want a small transparent counter showing viewers and chat that floats over the game, it should stay visible but never grab the mouse or keyboard",
+      "the screen capture tool should show a little floating pill with the elapsed time on top of every other window so the person knows it's recording, and clicking through it should still work",
+      "in the racing game show speed, lap and position as small elements drawn over the track view, not as a separate screen"
     ]
   },
   {
@@ -706,6 +1029,13 @@
     ],
     "non_examples": [
       "remind me to take the pill at noon"
+    ],
+    "plain": [
+      "make the tags oval with totally round sides",
+      "buttons like a long stadium shape",
+      "the status labels are boxy, give them smooth round ends like a medicine tablet",
+      "i want the search field to be a long bar whose ends curve into half circles",
+      "for the toggle and the progress bar i want the same style, a long horizontal shape with the ends fully rounded like a stadium track, so it all looks consistent"
     ]
   },
   {
@@ -723,6 +1053,12 @@
     ],
     "non_examples": [
       "pick one of three options for dinner"
+    ],
+    "plain": [
+      "let them choose daily, weekly or monthly with one tap",
+      "i want a single row of buttons stuck together where exactly one is lit up at a time",
+      "so basically on the stats page we need a quick way to flip the chart between week, month and year, and it should look like one connected bar with the active choice highlighted",
+      "the filter for all, unread and starred is currently three separate buttons and it looks messy, so combine them into a single strip where the chosen one is highlighted"
     ]
   },
   {
@@ -740,6 +1076,15 @@
     ],
     "non_examples": [
       "the command line tool prints help"
+    ],
+    "plain": [
+      "a box i can summon from the keyboard and type what i want to do",
+      "let power users jump anywhere by typing",
+      "one search field to run any action without the menus",
+      "can the app have a quick typing launcher so i don't have to hunt through the menus for settings",
+      "pressing a shortcut should open a text box that finds pages, actions and files all in one",
+      "um like how some editors let you press a shortcut, type part of a name and instantly do things like switch theme or open a file, i want that for our admin tool",
+      "our users are mostly keyboard people and hate reaching for the mouse, so add a single entry point they can pop open anywhere to search commands, jump to screens and trigger things"
     ]
   },
   {
@@ -757,6 +1102,16 @@
     ],
     "non_examples": [
       "give directions to the airport"
+    ],
+    "plain": [
+      "visitors can't tell which page they're on",
+      "the app is confusing and people feel lost in it",
+      "the navigation doesn't show which menu item is active, so users forget where they are after clicking around",
+      "make it clear which part of the site you're in and how to get to the other parts",
+      "testers wandered in circles inside the settings area because nothing marked their position or the way out",
+      "so basically the app has several levels and when people dive into a sub page they can't tell where in the structure they've ended up, so i want clear cues for current location and for how to get back out",
+      "um in our big hospital map app visitors keep getting disoriented, so i want a persistent you are here indicator and the names of the area they're in, along with signs pointing to major destinations",
+      "new employees say the internal portal feels like a maze, so we need consistent headings, a highlighted current area and obvious paths to the main sections so nobody gets turned around"
     ]
   }
 ]

@@ -16,6 +16,14 @@
     ],
     "non_examples": [
       "fade the song out at the end of the track"
+    ],
+    "plain": [
+      "the toast shouldn't just snap onto the screen",
+      "dialogs show up way too abruptly",
+      "the notification chip should slide on when it's added and slide off when it's removed",
+      "right now the dropdown just snaps into existence and then blinks out, it feels cheap",
+      "can new chat messages ease onto the screen instead of already being there suddenly",
+      "so basically in our admin dashboard when you delete a row the confirmation banner just disappears with no transition, and when it shows up it kind of jumps in too, I want both ends to feel smooth"
     ]
   },
   {
@@ -35,6 +43,15 @@
     ],
     "non_examples": [
       "the bounce rate on the landing page is high"
+    ],
+    "plain": [
+      "make it feel more physical, less robotic",
+      "the drawer should settle with some life",
+      "give the drop an elastic wobble at the end",
+      "i want the sheet to feel like it has weight and settles with a bit of wobble instead of a flat slide",
+      "can the toggle knob move like it's on a tiny elastic band, with a little give at the end",
+      "the dock icons should react like they're on elastic when the mouse moves across them",
+      "so on our iOS app the modal slides up with a plain straight movement and it feels dead, I'd like it to feel physical, like it has mass and wobbles to rest naturally"
     ]
   },
   {
@@ -53,6 +70,13 @@
     ],
     "non_examples": [
       "ease the transition for new staff into the team"
+    ],
+    "plain": [
+      "the movement feels too mechanical and constant",
+      "pace shouldn't be identical the whole way",
+      "the slide goes at one constant pace and looks robotic, give it more natural acceleration",
+      "can we change how the velocity varies over the course of the transition, it feels flat",
+      "so the modal on our checkout page moves in at one steady pace from start to finish and it feels like a PowerPoint, I want the pace to vary so it accelerates and decelerates in a more natural way"
     ]
   },
   {
@@ -71,6 +95,15 @@
     ],
     "non_examples": [
       "slow cook the beef until tender"
+    ],
+    "plain": [
+      "make the panel come in fast then stop softly",
+      "it stops dead when it lands, fix that",
+      "elements entering the viewport feel like they hit a wall, make them brake smoothly at the end",
+      "the dropdown should start quickly and taper off as it reaches its final position",
+      "new items coming onto the screen should start with energy and calm down as they land",
+      "um so in our mobile app the bottom sheet comes up and then just halts abruptly at the top, and it feels harsh, I'd like it to rush in and then gradually taper off as it lands where it's supposed to be",
+      "on the dashboard the widgets load into their spots with a hard stop, like they smash into the grid, make them come in briskly and then wind down softly into position"
     ]
   },
   {
@@ -92,6 +125,17 @@
     ],
     "non_examples": [
       "do these tasks one after another"
+    ],
+    "plain": [
+      "make the list items come in sequentially",
+      "cascade the menu entries in",
+      "don't load all the cards at the same instant",
+      "when the page loads the product tiles all show up at the same instant, make them trickle in with a tiny gap between each",
+      "the nav links should appear in a wave, left to right, rather than all together",
+      "can the search results enter in a cascading way where each starts slightly after the last one",
+      "I want a wave of entrances through the grid of icons, each a few milliseconds behind its neighbor",
+      "um in the onboarding checklist all the steps appear in one big blob when the screen opens, can we have them come in sequentially like dominoes so it feels deliberate and not dumped on you",
+      "the leaderboard in our game shows all twenty rows instantly at the start of the round and it's overwhelming, make the rows reveal top to bottom with a little lag between each"
     ]
   },
   {
@@ -112,6 +156,13 @@
     ],
     "non_examples": [
       "reorder the chapters of the report"
+    ],
+    "plain": [
+      "rows jump around when I sort",
+      "after deleting an item the remaining ones snap upward, I want them to flow into their new places",
+      "when the sidebar collapses the main content jumps wider, it should widen gradually",
+      "so in our photo gallery when you change the filter, the photos that remain instantly jump to new positions and it's disorienting, I want each one to travel to where it belongs instead of teleporting",
+      "in the settings page when you open a section the sections below get pushed down with a snap, I'd rather they move down in a continuous way and the container resize gently"
     ]
   },
   {
@@ -131,6 +182,15 @@
     ],
     "non_examples": [
       "resize the thumbnail to 200 pixels"
+    ],
+    "plain": [
+      "photo should zoom from the grid into fullscreen",
+      "tapping a song cover should carry it to the player",
+      "when I open a recipe from the list, the picture in the list should seem to travel up and become the big hero image on the next screen",
+      "the mini player cover art should seem to lift into the full player view as it opens",
+      "make the card in the feed feel continuous with the article page it opens, same box moving across",
+      "so basically on our real estate app you tap a listing and it cuts to the details page, which feels disconnected, I want the listing image to visibly carry over and settle as the header of the new screen",
+      "um in the music app the album art in the queue just disappears and a different big one appears on the now playing page, can the same artwork look like it's flying from one place to the other so it feels like one thing"
     ]
   },
   {
@@ -151,6 +211,16 @@
     ],
     "non_examples": [
       "cancel my gym membership"
+    ],
+    "plain": [
+      "the menu locks up if I click too fast",
+      "let me reverse it halfway through",
+      "it ignores taps until it finishes moving",
+      "the drawer finishes its whole slide before reacting to my second tap, which feels sluggish",
+      "rapid toggling of the accordion makes it glitch or jump, it should just smoothly reverse from wherever it is",
+      "I should be able to change my mind during the swipe and have it go back without a snap",
+      "um the hamburger menu feels broken, if you double tap it quickly it either does nothing or the panel flashes to the end state, I want every press to take effect immediately and move from wherever it currently is",
+      "in the game's ability bar the cooldown sweep can't be redirected once it begins, so when I cancel the spell it just keeps running to the end and then snaps, make it respond the instant I act"
     ]
   },
   {
@@ -171,6 +241,14 @@
     ],
     "non_examples": [
       "scale the recipe up for twelve guests"
+    ],
+    "plain": [
+      "popover should appear near what opened it",
+      "dropdown zooms from the center, wrong spot",
+      "when I press the plus button the action sheet ought to blossom out from that exact button",
+      "the dialog zooms in from nowhere, it'd feel more connected if it began at the spot where I tapped",
+      "so basically our profile menu opens by scaling from its own center and it looks like it's floating in from the void, I want it to begin tiny at the avatar that triggered it and swell outward from there",
+      "um the emoji picker appears in the middle of its box and expands, but the picker is attached to the smiley button in the corner, so it should start at that corner and spread toward the rest of the screen"
     ]
   },
   {
@@ -188,6 +266,14 @@
     ],
     "non_examples": [
       "we went past the budget and came back to approve it"
+    ],
+    "plain": [
+      "the end position should be exceeded slightly",
+      "let the slider handle snap beyond and back",
+      "the numbers feel too exact, can it swing a little too far before settling on the final value",
+      "I want the scroll to top button to jump a bit higher than the top and then drop back",
+      "um the progress ring fills to exactly the target and it feels flat, what if it filled beyond the target for a split second and returned, so it feels playful, like the level-up screen in a game",
+      "the confirm checkmark appears at its final size straight away, I want it to grow bigger than it needs to be and then relax down to its real size, so it feels satisfying"
     ]
   },
   {
@@ -208,6 +294,14 @@
     ],
     "non_examples": [
       "pull the report back before the deadline"
+    ],
+    "plain": [
+      "the character should crouch before leaping",
+      "before the card flies away it ought to lean back a touch so it looks like it's getting ready",
+      "I want a small preparatory motion before the big one so the viewer can tell what's about to happen",
+      "the rocket icon needs a little dip downward before it shoots up the screen",
+      "so in our mobile game the hero's attack just happens with no lead-in and it looks abrupt, I'd like him to rear back a bit and then swing so players read the hit coming",
+      "um the send button in our email app just whooshes out, it would feel better if it drew back a little first, like pulling a slingshot, and then went whoosh"
     ]
   },
   {
@@ -234,6 +328,16 @@
     ],
     "non_examples": [
       "follow through on the plan with the team"
+    ],
+    "plain": [
+      "the hair should still be swaying when the character halts",
+      "tail keeps swishing after the body is still",
+      "the flag should flutter a moment longer",
+      "can the hanging sign swing a little after the wind drops instead of freezing immediately",
+      "the loose parts like the straps and the cape should carry on moving a bit after the main body has settled",
+      "so in our platformer the fox just freezes completely when you let go of the stick, and the tail and ears freeze at the same moment, which looks stiff, I want the extras to continue a little and relax",
+      "um the card in the UI slides to a stop and the little ribbon on its corner stops at exactly the same time, it feels rigid, I want the ribbon to lag and flutter for another beat",
+      "when the delivery truck brakes in our animation the antenna and the cargo net should keep rocking forward for a moment before they settle, right now everything stops in a single frame"
     ]
   },
   {
@@ -251,6 +355,15 @@
     ],
     "non_examples": [
       "stretch before squash practice"
+    ],
+    "plain": [
+      "the ball should look like rubber",
+      "flatten the blob when it hits the ground",
+      "make the jelly mascot feel squishy and elastic",
+      "can the logo deform a bit when it drops so it feels like it has weight and softness",
+      "the character's body should compress as it hits the floor and elongate as it zips through the air",
+      "so for our kids' app the little bouncing fruit mascot keeps its exact shape the whole time, which looks like a sticker, I'd like it to get fat on landing and tall and skinny at the top of the jump",
+      "um the loading ball animation doesn't convey any weight, it's just a circle moving up and down, give it some pliability so it flattens when it touches down and stretches when it's moving fast"
     ]
   },
   {
@@ -274,6 +387,16 @@
     ],
     "non_examples": [
       "write a small animation script for the intro"
+    ],
+    "plain": [
+      "a small touch of motion when you favorite something",
+      "make the heart pop when it's liked",
+      "the checkbox should feel satisfying to check",
+      "the subscribe button needs a bit of personality when you press it, like a short flourish",
+      "can the notification bell do a quick wiggle when there's something new, nothing big",
+      "so in our habit tracker app when you tick off a habit nothing really happens, and I'd like a short delightful burst on that one checkmark so it feels rewarding without being a big production",
+      "um the copy button just changes its label to copied, and I think we can make it nicer with a brief morph of the icon into a check, it's just a tiny moment but I think people would love it",
+      "we want the dark mode switch to feel fun, like the sun and moon swap places with a quick spin the moment you flip it, just for that one control and only when it's used"
     ]
   },
   {
@@ -297,6 +420,14 @@
     ],
     "non_examples": [
       "press the shrink button on the printer"
+    ],
+    "plain": [
+      "buttons feel dead when you click them",
+      "the button should react while my finger is down",
+      "make cards look pressed in when held",
+      "the app icons on our launcher grid should get a bit smaller and dimmer while the finger is on them",
+      "so in our banking app the buttons give no response when you touch them and people double tap because they think it didn't work, I want an instant tactile looking reaction as soon as the finger lands on it",
+      "um the cards on the home screen feel like pictures instead of buttons, when you put a finger on one it should visibly compress a little and then spring back as soon as you lift off"
     ]
   },
   {
@@ -319,6 +450,15 @@
     ],
     "non_examples": [
       "hover over the file and lift it into the folder"
+    ],
+    "plain": [
+      "make the tiles feel raised under the cursor",
+      "a bigger shadow when the pointer touches it",
+      "the product thumbnails look flat, make them seem to levitate a bit when the cursor is on top",
+      "I want the team member cards to elevate off the page the moment the mouse arrives",
+      "so on our marketing site everything is static when you mouse over it, and I'd like the feature cards to feel like they come up off the page toward you, maybe just a few pixels with a shadow growing underneath",
+      "um the dashboard widgets don't give any hint that they're clickable, so what if when your cursor is over one it looks like it's physically lifting off the background, subtle, like a couple pixels, and the shadow spreads",
+      "for the app store style grid on our site, each app tile should seem to rise toward the viewer while the cursor is resting on it, and go back down once the cursor leaves"
     ]
   },
   {
@@ -336,6 +476,16 @@
     ],
     "non_examples": [
       "scroll the background color picker to the left"
+    ],
+    "plain": [
+      "the background should trail behind when scrolling",
+      "give the hero section some depth",
+      "make the mountains drift slower than the trees",
+      "I want the hero image to feel deep, with the clouds moving less than the title",
+      "the landing page is flat, can we make different layers shift by different amounts as the page moves",
+      "the forest illustration should have the back trees barely move and the front ones move a lot while you scroll down",
+      "so for our travel site's homepage I'd like a sense of depth where the sky, the hills and the foreground each move by a different amount as the visitor scrolls, like looking out the window of a train",
+      "um the game's title screen is a bunch of static layers stacked up, make it feel like a diorama where the stuff in back shifts less and the stuff in front shifts more when the mouse or the page moves"
     ]
   },
   {
@@ -356,6 +506,18 @@
     ],
     "non_examples": [
       "scroll down to the pricing section"
+    ],
+    "plain": [
+      "the header gets smaller gradually while scrolling down",
+      "progress bar tied to how far I've read",
+      "make the logo fade out slowly as the page moves",
+      "a thin bar at the top of the article that gets longer the further down the reader goes",
+      "the hero image should get smaller bit by bit with the scroll position, not all at once",
+      "the nav bar background should become more opaque in proportion to how far down the page you are",
+      "scrubbing back up should play everything in reverse, the animation should follow my scroll wheel exactly",
+      "so on our story page I want the big title to shrink and slide into the corner continuously as the reader scrolls, and if they scroll back up it should return, it should follow their position frame by frame",
+      "um for the product tour I'd like a timeline where the illustration progresses directly with your scroll, like if you stop halfway it freezes halfway, and going backward rewinds it",
+      "the sticky sidebar number should count its circle ring filling based on how much of the chapter you've scrolled through, so it matches your position exactly and moves with the wheel"
     ]
   },
   {
@@ -377,6 +539,16 @@
     ],
     "non_examples": [
       "scroll into view the form with an error"
+    ],
+    "plain": [
+      "make the cards slide up once they're on screen",
+      "play the intro as the user gets to that section",
+      "each block of the landing page should animate once when the visitor first sees it",
+      "nothing happens on the page until the user gets there, then the images should slide in one time",
+      "I want the testimonials to come alive the first time they enter the viewport and then stay put",
+      "so on our about page everything is already sitting there when you scroll down, and it's boring, I'd like each section to play its entrance only once, at the moment it shows up in the window",
+      "um the timeline on our company history page should reveal each milestone when you get to it, not before, so by the time someone sees it, it plays, and then it doesn't repeat if they scroll away",
+      "for the feature list on our product page I want the icons to pop when the reader arrives at that part of the page, so it feels like the page is responding to them, but only the first time"
     ]
   },
   {
@@ -396,6 +568,16 @@
     ],
     "non_examples": [
       "motion sensor lights for the garage"
+    ],
+    "plain": [
+      "some users get dizzy from all the swooshing",
+      "tone down the movement for people who get queasy",
+      "people with inner ear problems get sick when the page zooms and slides around, give them a calmer version",
+      "honor the operating system preference that asks apps to calm down the animations",
+      "the parallax and big slides should become simple fades for anyone who asked their device for less animation",
+      "an accessibility option so the app doesn't throw things across the screen for people who find that nauseating",
+      "so we got a complaint from a user with a vestibular condition, I mean they said the full-screen transitions in our app make them feel ill, can we detect their device preference and swap the big movement for gentle dissolves",
+      "for the accessibility audit we need the carousel and the animated hero to behave differently when a person has turned on the setting in their system that cuts down animation, basically static or just a quick fade"
     ]
   },
   {
@@ -416,6 +598,16 @@
     ],
     "non_examples": [
       "same timing for both meetings"
+    ],
+    "plain": [
+      "stop using random timings everywhere",
+      "make animation speed consistent across the app",
+      "I want a small set of named speeds, like quick, medium and slow, that every animation picks from",
+      "the designers want a shared timing system so a tooltip and a modal don't each invent their own speed",
+      "define the standard transition lengths once and have all the components reference those instead of hard-coding",
+      "so our codebase has like forty different animation times, 180ms here, 220ms there, and it feels inconsistent, I'd like a short list of standard lengths in the theme that everything uses so we can tweak them in one place",
+      "um in the design system doc we have colors and spacing as shared variables but nothing for how long things take, can we add a handful of named time values for animations that all teams reuse",
+      "the app feels like it was built by ten different people because some things move in a flash and some drag, let's pick a few standard lengths for quick, normal and slow and apply them everywhere"
     ]
   },
   {
@@ -433,6 +625,15 @@
     ],
     "non_examples": [
       "coordinate the schedule with the caterer"
+    ],
+    "plain": [
+      "make the animated elements work together",
+      "sequence the logo, then title, then buttons",
+      "the splash screen has five things moving independently and it looks chaotic, they need to be timed relative to each other",
+      "I want the elements to hand off to one another, so one finishes and the next starts as part of a designed sequence",
+      "can the header, image, and call to action move as one coordinated performance when the page opens",
+      "so in our onboarding the illustration, the headline, the subtext and the button all animate but at random timings that fight each other, I want a deliberate order with overlaps so it reads as one designed moment",
+      "for the app launch trailer the logo, particles, and tagline need to relate to each other in time and space, like a little piece of theater where each has a cue, rather than just all playing at once"
     ]
   },
   {
@@ -452,6 +653,16 @@
     ],
     "non_examples": [
       "fade out the music at the end"
+    ],
+    "plain": [
+      "swap the picture without a hard cut",
+      "the old image should blend into the new one",
+      "make the icon change look smooth",
+      "when the album art changes on skip, the old cover should dissolve while the new cover appears in its place",
+      "the profile photo flashes when it updates, can the old one gradually become the new one",
+      "so our slideshow on the homepage just cuts from one photo to the next with a harsh flash, and I'd like each photo to melt into the following one with both visible in the middle of the change",
+      "um when you switch between dark and light icon sets in our toolbar the icons just replace in one frame, can the old icon gradually disappear as the new one gradually shows up at the same time",
+      "in the weather app when the condition changes from sunny to cloudy the background image changes instantly, I'd like the sunny one to melt away while the cloudy one comes through underneath"
     ]
   },
   {
@@ -471,6 +682,17 @@
     ],
     "non_examples": [
       "count the number of rows in the table"
+    ],
+    "plain": [
+      "the total should roll up to the new value",
+      "revenue figure should run from old to new",
+      "when the dashboard refreshes the visitor figure should climb to the new value instead of just replacing itself",
+      "the balance changes instantly when a payment comes in, I want it to roll through the values on the way",
+      "can the points display spin up from zero to your total when the results screen opens",
+      "I want the price to cycle through the digits to the new amount when you change the plan",
+      "so in our fitness app the calorie total just switches from one number to another and it's boring, I'd like the digits to run quickly through the values between so it feels like a counter climbing",
+      "um on the donation page when the progress goal updates the dollar amount changes in one blink, it would be nice if it rolled from the old amount to the new one, quick like half a second, so it feels alive",
+      "the end of round screen in our game shows the final points immediately, I want them to spin upward from nothing to the final number with a satisfying count while the player watches"
     ]
   },
   {
@@ -491,6 +713,15 @@
     ],
     "non_examples": [
       "add a gradient to the hero background"
+    ],
+    "plain": [
+      "show grey boxes while the content loads",
+      "placeholder shapes with a moving glow",
+      "loading state should look like the page layout",
+      "while the feed is loading, show blank gray blocks where the posts will be with a light that moves across",
+      "the card grid shows nothing until the data arrives, put ghost cards there with a subtle animated gleam",
+      "um for the chat app's message list I want faded bars in the shape of message bubbles with a soft gleam passing over them repeatedly while we fetch, so the layout doesn't jump when the real messages arrive",
+      "the article page is empty while loading, what if we draw rough gray stand-ins for the title, the image and the paragraphs, and have a bright band glide over them on a loop"
     ]
   },
   {
@@ -511,6 +742,14 @@
     ],
     "non_examples": [
       "report the progress of the project to the team"
+    ],
+    "plain": [
+      "show how much is left to upload",
+      "users can't tell whether the file is almost done or just started, show them where it stands",
+      "the export dialog should tell people how much of the job is finished, not just that it's working",
+      "so in our video editor the render shows a spinning wheel and people have no idea if it's ten seconds or ten minutes, we do know how many frames are done, so show that as a filled bar with a number",
+      "um when you migrate your data in our app there's just an endless animation, but the backend reports how many records are done so I want the interface to reflect that, like a bar and the count of finished items",
+      "the game's patch download shows a rotating icon and nothing else, I want a meter that moves from empty to full according to the bytes received so players know when to come back"
     ]
   },
   {
@@ -532,6 +771,15 @@
     ],
     "non_examples": [
       "the fridge vibrates and makes noise"
+    ],
+    "plain": [
+      "make the phone buzz when it works",
+      "a tiny physical tick when they flip the switch",
+      "the picker wheel should click in your fingers as it passes each option",
+      "when there's an error the phone should shake slightly in your hand, a different feel than success",
+      "so in our meditation app when the breathing timer hits the end I want a soft pulse you can feel through the phone, not a sound, since people have their volume off",
+      "um the swipe to delete gesture feels disconnected and I'd love a small tap you can feel at the moment the threshold is crossed, kind of like the iPhone's own interactions",
+      "for the slot machine style spinner in our casino-like game the device should rumble in a rhythm while it spins and thump when it lands, so players feel it in their hands"
     ]
   },
   {
@@ -548,6 +796,16 @@
     ],
     "non_examples": [
       "go back to the first frame of the video"
+    ],
+    "plain": [
+      "make the icon grow and then return in a loop",
+      "define the animation step by step with timing points",
+      "pulse the dot between small and big forever",
+      "I need a looping animation where it starts normal, gets bigger halfway, and ends back at normal",
+      "set the exact positions the box should be at one quarter, half and three quarters of the way through",
+      "the badge should go from transparent to solid to transparent again over two seconds",
+      "so for the logo intro I have a precise plan, at zero seconds it's small and rotated, at half a second it's full size and straight, at one second it moves right, can you write that out as timed stops",
+      "um the notification bell should ring by tilting left, then right, then left again, then back to straight, each step at a specific moment in a total of a second, and repeat every five seconds"
     ]
   },
   {
@@ -567,6 +825,12 @@
     ],
     "non_examples": [
       "follow up with the client by Friday"
+    ],
+    "plain": [
+      "the card needs to move exactly with the touch",
+      "make the slider handle track the pointer",
+      "the swipe to dismiss should show the card moving under the finger, not wait until I release",
+      "um the bottom sheet in our map app opens with a fixed animation when you swipe up, but I want it to be directly controlled, so you can hold it halfway and it stays, and when you release it decides where to go"
     ]
   },
   {
@@ -586,6 +850,17 @@
     ],
     "non_examples": [
       "the chat feels laggy when the server is down"
+    ],
+    "plain": [
+      "everything stutters on my old phone",
+      "scrolling the animated page feels rough",
+      "the sliding menu hitches and skips on older laptops, the movement isn't smooth",
+      "I'm seeing frames dropped whenever the carousel moves, can you make the motion run at a steady sixty",
+      "the accordion jerks when it opens because it's recalculating the page layout each frame",
+      "the page has a bunch of motion and the browser struggles, it's not fluid on mid range Android phones",
+      "so on our marketing site the hero animation looks great on my MacBook but on a client's older PC it's stuttery and uneven, and I suspect we're animating things that force the browser to re-layout every frame",
+      "um in our web app the sidebar open animation hiccups a lot, it feels like it freezes for a few frames in the middle, and I think it's because we animate the width, so I want to make it smooth on weak hardware",
+      "the confetti effect at the end of our game makes the whole page lag and the motion skips, we need it to stay fluid even on a budget tablet"
     ]
   },
   {
@@ -604,6 +879,18 @@
     ],
     "non_examples": [
       "the team has momentum after the launch"
+    ],
+    "plain": [
+      "the list should keep drifting after I let go",
+      "flicking should carry on and slow down naturally",
+      "it stops dead the moment my finger lifts",
+      "when I fling the carousel it should continue moving for a while and gradually come to rest",
+      "the dial on our app freezes the second you release it, it should coast like a real wheel",
+      "I want the image to be tossable, so a fast flick sends it sliding further than a slow one",
+      "the timeline scrubber should carry on moving after a quick swipe, and decelerate to a halt like on iOS",
+      "so in our map view when you swipe, the map stops right where your finger leaves, which feels stiff, I want it to keep gliding in the direction of the swipe and ease to a stop depending on how fast the swipe was",
+      "um the custom scroll view we built stops instantly at the end of a drag and everyone says it feels cheap, compared to native lists that carry on and slow down over a second or so, can we make that happen",
+      "in our card game when you throw a card across the table it should travel on its own after release with the speed you threw it and gradually lose speed until it stops"
     ]
   },
   {
@@ -623,6 +910,16 @@
     ],
     "non_examples": [
       "write a transition sentence between the two paragraphs"
+    ],
+    "plain": [
+      "navigating shouldn't be a hard cut",
+      "the new view should slide in when you tap a link",
+      "when I click a nav link the whole page just flashes white and loads, can the change between views feel continuous",
+      "going from the list to the settings should have some movement so it feels connected",
+      "the back button should reverse the movement used going forward, so it feels like navigating in a space",
+      "so in our single page app clicking around between sections is totally abrupt, the content just swaps instantly, and I'd like a visual handoff so the user understands they've moved somewhere new",
+      "um our mobile app has these separate screens like home, search and profile, and tapping the tabs just cuts, I want some movement or dissolve as one gives way to another so it doesn't feel jarring",
+      "for the portfolio site we want it so that when someone clicks to another project the whole screen smoothly hands off to the next one, like a curtain or a slide, instead of a jarring reload"
     ]
   },
   {
@@ -641,6 +938,15 @@
     ],
     "non_examples": [
       "the ripple effect of the price change on the market"
+    ],
+    "plain": [
+      "a wave should spread from where I press",
+      "make the button respond like material design",
+      "show a spreading wash where the finger lands",
+      "when you press a list item a soft circular wash should radiate out from the exact touch point",
+      "I want touches on the card to produce a growing translucent disc centered on the fingertip",
+      "so our Android app buttons feel flat, there's no visual confirmation of where you touched, and I want that effect where a lighter circle starts at the touch location and swells to cover the whole button then disappears",
+      "on the keypad screen each digit should show a circle that grows from the exact spot of the touch and fades out, so every press has a visible origin and feels responsive"
     ]
   }
 ]

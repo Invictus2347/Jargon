@@ -1,30 +1,878 @@
 [
-  {"term":"user story","means":"a short statement of who wants what and why, from the user's point of view","when":["user~stor*","as~a want* so~that","story~form"],"examples":["write this as a user story","as a manager i want to see overdue tasks so that i can follow up","describe each feature in story form"],"non_examples":["tell me a story about a user who lost a wallet"],"unless":["bedtime"]},
-  {"term":"acceptance criteria","means":"testable conditions that must hold for the work to count as done","when":["acceptance~criteria","definition~of~done","what~counts~as~done","how~we~know~it~s~done","done~when"],"examples":["what counts as done for this feature","it is done when a user can reset their password by email","list how we know it's done"],"non_examples":["what time does the store close"]},
-  {"term":"jobs to be done","means":"framing demand as the job a person hires a product to do","when":["jobs~to~be~done","job~to~be~done","jtbd","trying~to~get~done","hir* product"],"unless":["manager*","designer*","engineer*","recruit*"],"examples":["what are customers really trying to get done when they open the app","what job are they hiring this product to do","frame this as jobs to be done"],"non_examples":["we are hiring a product manager"]},
-  {"term":"scope and non-goals","means":"an explicit statement of what is in scope and what is deliberately left out","when":["out~of~scope","what~s~in~and~out","non~goals","not~in~this~version","leave* out~for~now","scope~creep","what~we~re~not~doing"],"examples":["list what's in and out for this release","say what we're not doing in the first version","leave the admin screens out for now"],"non_examples":["what is in the fridge right now"]},
-  {"term":"MVP","means":"minimum viable product, the smallest version that can test the core idea with real users","when":["mvp","minimum~viable","smallest~version","smallest~testable~version","thinnest~slice","simplest~version~that"],"examples":["what is the smallest version we can put in front of users","the thinnest slice that still tests the idea","scope an mvp for the booking feature"],"non_examples":["who was the mvp of the game last night"],"unless":["game*","season*","player*"]},
-  {"term":"PRD","means":"product requirements document: problem, users, scope and requirements for a feature","when":["prd","product~requirement*","feature~spec*","feature~doc*","requirements~doc*","product~spec*","doc* engineers build*"],"examples":["draft a product requirements document for search","a feature spec for notifications","write up the feature in a doc engineers can build from"],"non_examples":["write a spec for the payments api"]},
-  {"term":"prioritization (RICE)","means":"ranking work by reach, impact, confidence and effort so the highest value goes first","when":["rice~scor*","scor* with~rice","reach~impact~confidence","prioriti* feature*","prioriti* backlog","prioriti* roadmap","prioriti* ideas","what~to~build~first","impact~versus~effort","impact~vs~effort","bang~for~the~buck","stack~rank*"],"examples":["decide what to build first, ranked by impact versus effort","prioritize the backlog","score these ideas with rice"],"non_examples":["prioritize my chores for the weekend"]},
-  {"term":"roadmap","means":"the planned sequence of product work over time, usually grouped by theme or horizon","when":["roadmap*","now~next~later","what~ships~when","release~plan*","feature* timeline*"],"examples":["lay out what ships when over the next two quarters","now next later view of the product","a release plan for the year"],"non_examples":["a plan for my vacation in june"]},
-  {"term":"success metric","means":"the measurable outcome that shows whether the work achieved its goal","when":["success~metric*","how~we~know~it~worked","how~will~we~know~it~worked","how~will~we~know worked","measure~success","success~look~like","what~success~means","kpi*","okr*"],"examples":["how will we know this worked","what does success look like for the launch","pick a kpi for the feature"],"non_examples":["how will we know when to leave for the airport"]},
-  {"term":"guardrail metric","means":"a metric that must not worsen while you optimize the main one","when":["guardrail~metric*","must~not~get~worse","without~hurting retention*","without~hurting conversion*","without~hurting revenue*","without~hurting engagement*"],"examples":["grow signups without hurting retention","retention must not get worse while we test this","add a guardrail metric for support tickets"],"non_examples":["grow my plants without hurting the roots"]},
-  {"term":"activation","means":"the point where a new user first completes the key action that shows real use","when":["activation~rate*","activated~users","activation~metric*","sign* up~but~never","never~get~started"],"examples":["lots of people sign up but never use the product","what is our activation rate","new users never get started after signing up"],"non_examples":["how do i activate my phone"]},
-  {"term":"aha moment","means":"the moment a new user first realizes the product's value","when":["aha~moment*","when~it~clicks","when~users~get~it","moment~it~clicks","realiz* the~value"],"examples":["the moment users first realize the value of the product","find the aha moment","what is it that makes it click for new users, when it clicks"],"non_examples":["what is the value of this house"]},
-  {"term":"time to value","means":"how long it takes a new user to first get real value from the product","when":["time~to~value","ttv","first~value","time* see~value","time* get~value","quick* get~value","quick* see~value","fast* get~value","fast* see~value"],"examples":["how quickly do new users get value from the app","cut the time it takes new users to see value","reduce time to value"],"non_examples":["what is the value of my car"]},
-  {"term":"onboarding","means":"the guided first experience that takes a new user to their first success","when":["onboarding","new~users get~started","walk* new~users","first~time~experience","first~run~experience","welcome~flow","first~five~minutes","new~user* first~time"],"examples":["walk new users through the setup","design the first five minutes","what a new user sees the first time they open it"],"non_examples":["the first time i went to paris was in may"]},
-  {"term":"feature adoption","means":"the share of users who discover and regularly use a given feature","when":["feature~adoption","adoption~rate*","feature~usage","nobody~uses","no~one~uses","not~using~the~new~feature","how~many~people use* new","who~uses~the~feature"],"examples":["nobody uses the new export feature, why","how many people actually use the new dashboard","track feature adoption"],"non_examples":["how many people live in texas"]},
-  {"term":"dogfooding","means":"the team using its own product internally before and after release","when":["dogfood*","use~it~ourselves","use~our~own~product","use~it~internally","try~it~internally","team~use~it~first"],"examples":["let our own team use it first before customers","dogfood this internally","we should use our own product every day"],"non_examples":["we should buy dog food for the shelter"]},
-  {"term":"beta / staged rollout","means":"releasing gradually to a growing share of users to catch problems early","when":["staged~rollout*","gradual~rollout*","phased~rollout*","roll* out~gradually","feature~flag*","canary*","closed~beta","open~beta","beta~test*","small~group~first","percent~of~users~first","early~access"],"examples":["release it to ten percent of users first and widen it","roll it out to a small group first","put it behind a feature flag"],"non_examples":["release the album to everyone at once"]},
-  {"term":"feedback loop","means":"a regular cycle of collecting user input, acting on it and checking the result","when":["feedback~loop*","close~the~loop","collect* feedback","gather* feedback","user~interviews","customer~interviews","learn* from~customers","learn* from~users"],"examples":["set up a way to keep learning from customers after launch","gather user feedback every week","how do we close the loop with users who asked for it"],"non_examples":["give me feedback on my essay"]},
-  {"term":"north star","means":"the one guiding outcome or metric the whole team aligns around","when":["north~star*","guiding~metric*","one~metric~for~the~whole~team","company~wide~metric*"],"unless":["sky","constellation*"],"examples":["define our north star","a guiding metric for the company","one metric for the whole team to rally around"],"non_examples":["find the north star in the night sky"]},
-  {"term":"persona","means":"a concrete archetype of a target user, with goals and context, used to focus decisions","when":["persona*","who~is~this~for","target~user*","target~customer*","ideal~customer*","ideal~user*","typical~user*","user~archetype*","customer~profile*"],"unless":["chatbot*","assistant*","bot"],"examples":["who is this for exactly","describe our ideal customer","write up two personas for the app"],"non_examples":["who is this email from"]},
-  {"term":"problem statement","means":"a concise description of the user problem and why it matters, before any solution","when":["problem~statement*","what~problem~are~we~solving","problem~we~re solving","define~the~problem","frame~the~problem","state~the~problem","pain~point*","why~are~we~building~this"],"examples":["before building, say what problem we're actually solving","write a problem statement","list the pain points of new users"],"non_examples":["state the date of the meeting"]},
-  {"term":"opportunity solution tree","means":"a tree linking a desired outcome to opportunities and then candidate solutions","when":["opportunity~solution~tree*","opportunities~and~solutions","outcome~opportunit*","goal* into~opportunit*","ideas~tree","tree~of~ideas","map* ideas goal*"],"examples":["map the ideas back to the goal so we can see why each one matters","break the goal into opportunities and then solutions","draw an opportunity solution tree"],"non_examples":["map the route from home to work"]},
-  {"term":"one-way vs two-way door","means":"hard-to-reverse decisions deserve care; easily reversible ones can be made fast","when":["one~way~door*","two~way~door*","reversible decision*","irreversible decision*","decision* hard~to~undo","decision* hard~to~reverse","decision* easy~to~reverse","decision* easy~to~undo","decision* back~out","no~going~back"],"examples":["is this decision easy to reverse if it goes badly","can we back out of this decision later","treat it as a two-way door"],"non_examples":["is this jacket reversible"]},
-  {"term":"backlog","means":"the ordered list of work and ideas waiting to be done","when":["backlog*","work~waiting","parking~lot","queue~of~ideas","feature~requests~list","pile~of~feature~requests"],"examples":["organize the pile of feature requests into a backlog","keep the later ideas in a parking lot","keep a queue of ideas we might do later"],"non_examples":["empty the dishwasher before dinner"]},
-  {"term":"A/B test","means":"a controlled experiment showing two versions to different users to compare an outcome","when":["a~b~test*","which~version* work* better","which~version* perform* better","which~one~converts","test* two~versions","try* two~versions","two~versions~with~real~users"],"unless":["windows","python","node","ios","android","macos"],"examples":["test which version of the headline works better with real users","try two versions on live traffic and see which converts","an a/b test for the empty state"],"non_examples":["which version of windows should i install"]},
-  {"term":"go-to-market plan","means":"the plan for how a product reaches and wins its target customers at launch","when":["go~to~market","gtm","launch~plan*"],"examples":["write a go to market plan for the new tier","what is the launch plan for next month","gtm for the new feature"],"non_examples":["plan a birthday party launch of my new puppy"],"unless":["puppy","party"]},
-  {"term":"product-market fit","means":"evidence that a product satisfies real demand in a defined market","when":["product~market~fit","pmf","people~actually~want~this","anyone~actually~want*"],"examples":["do people actually want this or are we guessing","check product market fit","does anyone actually want this feature"],"non_examples":["does this shirt fit me"]},
-  {"term":"usability testing","means":"watching real users attempt tasks to find where they get confused or stuck","when":["usability~test*","watch* users try*","watch* people try*","watch* people~use","watch* users~use"],"examples":["watch five people try to check out and note where they get stuck","run a usability test on the signup","watch users use the prototype"],"non_examples":["watch a movie with my friends"]}
+  {
+    "term": "user story",
+    "means": "a short statement of who wants what and why, from the user's point of view",
+    "when": [
+      "user~stor*",
+      "as~a want* so~that",
+      "story~form"
+    ],
+    "examples": [
+      "write this as a user story",
+      "as a manager i want to see overdue tasks so that i can follow up",
+      "describe each feature in story form"
+    ],
+    "non_examples": [
+      "tell me a story about a user who lost a wallet"
+    ],
+    "unless": [
+      "bedtime"
+    ],
+    "plain": [
+      "write this feature as something a customer would say they want",
+      "turn this idea into a one-liner from the customer's side",
+      "describe what the shopper wants and why",
+      "put this request in the format that says a type of person wants an action so they get a benefit",
+      "so basically the engineers keep getting vague tasks, so rewrite each of these as what the person using the app wants to do and the reason",
+      "our backlog items are all technical, like add endpoint and update table, and I want them rephrased so that each reflects what a real person wants to accomplish and why it matters to them",
+      "um for the new onboarding flow, I need cards written from the viewpoint of a new customer, saying what they want to do and what value they expect",
+      "take this feature description about bulk editing and express it from the perspective of a busy admin who wants to save time"
+    ]
+  },
+  {
+    "term": "acceptance criteria",
+    "means": "testable conditions that must hold for the work to count as done",
+    "when": [
+      "acceptance~criteria",
+      "definition~of~done",
+      "what~counts~as~done",
+      "how~we~know~it~s~done",
+      "done~when"
+    ],
+    "examples": [
+      "what counts as done for this feature",
+      "it is done when a user can reset their password by email",
+      "list how we know it's done"
+    ],
+    "non_examples": [
+      "what time does the store close"
+    ],
+    "plain": [
+      "how do we know this feature is finished",
+      "list the checks that must pass before we ship",
+      "what has to be true for this to be accepted",
+      "for the new login screen, write out the conditions the QA team should verify before they sign off",
+      "our devs keep saying they're finished and then it's not what product wanted, so spell out exactly what must work",
+      "so basically I need a checklist for the refund feature of things that need to be true so I can sign it off",
+      "I'm handing the search improvements to the team and I want to say precisely what they have to demonstrate, like speed targets and edge cases that must behave correctly, before I'll call it complete",
+      "write the pass or fail conditions for the password reset ticket so nobody argues later",
+      "what are the exact requirements that decide if the checkout redesign is okay to approve"
+    ]
+  },
+  {
+    "term": "jobs to be done",
+    "means": "framing demand as the job a person hires a product to do",
+    "when": [
+      "jobs~to~be~done",
+      "job~to~be~done",
+      "jtbd",
+      "trying~to~get~done",
+      "hir* product"
+    ],
+    "unless": [
+      "manager*",
+      "designer*",
+      "engineer*",
+      "recruit*"
+    ],
+    "examples": [
+      "what are customers really trying to get done when they open the app",
+      "what job are they hiring this product to do",
+      "frame this as jobs to be done"
+    ],
+    "non_examples": [
+      "we are hiring a product manager"
+    ],
+    "plain": [
+      "why do people actually use our app",
+      "what are customers really after when they buy this",
+      "what problem is the user solving by choosing us over a spreadsheet",
+      "I keep looking at features and demographics, but I want to understand what progress people are trying to make in their life when they use our meal kit",
+      "forget what they say they want, what outcome are people really paying our app to deliver for them",
+      "so basically we think our competitor is other fitness apps but maybe the real alternative is just going for a walk, so what are people really using this for",
+      "um I'm interviewing customers of our budgeting app next week and I want to understand the motivation behind switching, so help me frame the questions around what they were trying to accomplish",
+      "describe our product in terms of the progress someone wants, not in terms of its features"
+    ]
+  },
+  {
+    "term": "scope and non-goals",
+    "means": "an explicit statement of what is in scope and what is deliberately left out",
+    "when": [
+      "out~of~scope",
+      "what~s~in~and~out",
+      "non~goals",
+      "not~in~this~version",
+      "leave* out~for~now",
+      "scope~creep",
+      "what~we~re~not~doing"
+    ],
+    "examples": [
+      "list what's in and out for this release",
+      "say what we're not doing in the first version",
+      "leave the admin screens out for now"
+    ],
+    "non_examples": [
+      "what is in the fridge right now"
+    ],
+    "plain": [
+      "the team keeps adding extras, set the boundaries",
+      "for the new settings page I want a clear statement of what we'll build and what we explicitly won't build this time",
+      "stakeholders keep asking for more stuff, so help me write what's covered and what's off the table so we can say no politely",
+      "so basically the project keeps growing and I need to draw a line, listing the things included and the things we've agreed to leave for later",
+      "um our sprint goal is getting fuzzy because people keep sneaking in nice-to-haves, so write the boundaries of the work including what we agreed not to do",
+      "can you help me define the edges of this project and say which things are on purpose not included"
+    ]
+  },
+  {
+    "term": "MVP",
+    "means": "minimum viable product, the smallest version that can test the core idea with real users",
+    "when": [
+      "mvp",
+      "minimum~viable",
+      "smallest~version",
+      "smallest~testable~version",
+      "thinnest~slice",
+      "simplest~version~that"
+    ],
+    "examples": [
+      "what is the smallest version we can put in front of users",
+      "the thinnest slice that still tests the idea",
+      "scope an mvp for the booking feature"
+    ],
+    "non_examples": [
+      "who was the mvp of the game last night"
+    ],
+    "unless": [
+      "game*",
+      "season*",
+      "player*"
+    ],
+    "plain": [
+      "what's the least we could build to find out if people want this",
+      "strip this down to the first version we can test",
+      "we have a huge idea for a marketplace app, but I want the cheapest version that still lets us learn if anyone will use it",
+      "which features can we cut so that we can put something real in front of customers within a month",
+      "um our PM wants everything in version one, but I think we should ship the rough core and learn, so what's the barest core that'd still be useful to early users",
+      "what's the first thing we can ship to prove customers want this without building the whole product"
+    ]
+  },
+  {
+    "term": "PRD",
+    "means": "product requirements document: problem, users, scope and requirements for a feature",
+    "when": [
+      "prd",
+      "product~requirement*",
+      "feature~spec*",
+      "feature~doc*",
+      "requirements~doc*",
+      "product~spec*",
+      "doc* engineers build*"
+    ],
+    "examples": [
+      "draft a product requirements document for search",
+      "a feature spec for notifications",
+      "write up the feature in a doc engineers can build from"
+    ],
+    "non_examples": [
+      "write a spec for the payments api"
+    ],
+    "plain": [
+      "we're adding team accounts to the app and I need a proper document that explains the background, who it's for and everything the build needs to include",
+      "can you draft the long-form brief for the notifications overhaul that the whole team can refer to",
+      "I'm starting a big project on improving search and need a formal write-up covering the motivation, who we're building for, and what each part should do, to send to engineering",
+      "um leadership wants a document for the new subscription tier, with the context, user needs, and all the things the thing must do, can you draft it",
+      "start the document that engineering will use as their source of truth for the mobile app redesign",
+      "write the brief that describes the problem, target users, and detailed behavior for our referral program"
+    ]
+  },
+  {
+    "term": "prioritization (RICE)",
+    "means": "ranking work by reach, impact, confidence and effort so the highest value goes first",
+    "when": [
+      "rice~scor*",
+      "scor* with~rice",
+      "reach~impact~confidence",
+      "prioriti* feature*",
+      "prioriti* backlog",
+      "prioriti* roadmap",
+      "prioriti* ideas",
+      "what~to~build~first",
+      "impact~versus~effort",
+      "impact~vs~effort",
+      "bang~for~the~buck",
+      "stack~rank*"
+    ],
+    "examples": [
+      "decide what to build first, ranked by impact versus effort",
+      "prioritize the backlog",
+      "score these ideas with rice"
+    ],
+    "non_examples": [
+      "prioritize my chores for the weekend"
+    ],
+    "plain": [
+      "we have too many ideas, help me decide which ones go first",
+      "rank these requests by how much they'd help versus how hard they are",
+      "I have fifteen features that customers asked for and no way to choose, so score them by how many people they affect, how much they'd matter, how sure we are and what they cost",
+      "so basically the CEO says everything is urgent, can you make a ranked list that weighs benefit against the work involved",
+      "I'm a PM with a long list of requests from sales, support and engineering, and I want a way to sort them by expected value so we put the best ones at the top and can defend why the others wait",
+      "um we have a bunch of bug fixes and new ideas and limited developers, so which ones give the most return for the effort, ranked in a table",
+      "put these projects in order by how many users they reach and how much work they take",
+      "help me figure out the order to tackle these ten tickets so we get the biggest win first"
+    ]
+  },
+  {
+    "term": "roadmap",
+    "means": "the planned sequence of product work over time, usually grouped by theme or horizon",
+    "when": [
+      "roadmap*",
+      "now~next~later",
+      "what~ships~when",
+      "release~plan*",
+      "feature* timeline*"
+    ],
+    "examples": [
+      "lay out what ships when over the next two quarters",
+      "now next later view of the product",
+      "a release plan for the year"
+    ],
+    "non_examples": [
+      "a plan for my vacation in june"
+    ],
+    "plain": [
+      "lay out what we're building over the next few months",
+      "show customers what's coming and roughly when",
+      "map the plan for the year",
+      "I need a visual of the big initiatives for the next three quarters that I can show to the exec team and sales",
+      "can you put together the sequence of work we plan to do this half grouped by theme without promising exact dates",
+      "so basically sales keeps asking what's coming and I don't have anything to show them, so make a rough timeline of upcoming themes",
+      "we're planning the next year for our mobile app and I need a plan that shows what's happening now, what's coming up soon, and what's farther out, so stakeholders understand direction without feeling locked into dates",
+      "put together a public-facing view of our upcoming features for the customer newsletter",
+      "organize these planned projects by when we expect to work on them"
+    ]
+  },
+  {
+    "term": "success metric",
+    "means": "the measurable outcome that shows whether the work achieved its goal",
+    "when": [
+      "success~metric*",
+      "how~we~know~it~worked",
+      "how~will~we~know~it~worked",
+      "how~will~we~know worked",
+      "measure~success",
+      "success~look~like",
+      "what~success~means",
+      "kpi*",
+      "okr*"
+    ],
+    "examples": [
+      "how will we know this worked",
+      "what does success look like for the launch",
+      "pick a kpi for the feature"
+    ],
+    "non_examples": [
+      "how will we know when to leave for the airport"
+    ],
+    "plain": [
+      "how will we tell if this change actually helped",
+      "what number should we watch to see if it worked",
+      "define what winning looks like for this launch",
+      "before we build the referral program, I want to pick the figure we'll check afterwards to decide if it was a good idea",
+      "what should we measure after release to prove the redesign made things better",
+      "so basically we shipped without ever saying what good looks like, so help me decide what result we expect and how we'll track it",
+      "the exec team wants to know what outcome we're aiming for with the new onboarding, so propose a measurable target and how we'd check it a month after launch, in terms the whole team can agree on",
+      "um I'm writing the plan for our new search feature and need to say what outcome would count as a win, preferably something concrete like a percentage change",
+      "pick the figures that will tell us whether this project paid off",
+      "what should we track to decide if the pricing change was worth it"
+    ]
+  },
+  {
+    "term": "guardrail metric",
+    "means": "a metric that must not worsen while you optimize the main one",
+    "when": [
+      "guardrail~metric*",
+      "must~not~get~worse",
+      "without~hurting retention*",
+      "without~hurting conversion*",
+      "without~hurting revenue*",
+      "without~hurting engagement*"
+    ],
+    "examples": [
+      "grow signups without hurting retention",
+      "retention must not get worse while we test this",
+      "add a guardrail metric for support tickets"
+    ],
+    "non_examples": [
+      "grow my plants without hurting the roots"
+    ],
+    "plain": [
+      "grow signups but don't let retention drop",
+      "we want more clicks without annoying users or hurting sales",
+      "what numbers should we make sure don't get worse while we push this one",
+      "improve load speed by caching, but I need to know what to monitor so we don't accidentally break accuracy",
+      "we're running a campaign to get more free trials and I want to name the other numbers, like churn and support tickets, that we'll watch closely so if they dip we stop even if trials go up",
+      "um sales wants to discount heavily to hit quota, but I want to protect our margin and refund rate, so what should we set as lines that we won't cross",
+      "list the secondary figures we watch so that optimizing the main number doesn't cause harm somewhere else"
+    ]
+  },
+  {
+    "term": "activation",
+    "means": "the point where a new user first completes the key action that shows real use",
+    "when": [
+      "activation~rate*",
+      "activated~users",
+      "activation~metric*",
+      "sign* up~but~never",
+      "never~get~started"
+    ],
+    "examples": [
+      "lots of people sign up but never use the product",
+      "what is our activation rate",
+      "new users never get started after signing up"
+    ],
+    "non_examples": [
+      "how do i activate my phone"
+    ],
+    "plain": [
+      "lots of people install it and then never do anything",
+      "users register but don't actually try the main thing",
+      "we get a ton of downloads but most folks open the app once and never come back to do the core action, so what should we measure and fix",
+      "so basically people create accounts and stop there, so define the point at which a new person counts as truly started using it",
+      "our trial signups look great but only a small slice ever creates their first project, so help me work out what milestone to count and how to get more people past it",
+      "what's the first meaningful step a new customer needs to take in our invoicing tool, and how do we raise the share who take it",
+      "so many registrations and so little real usage, what should we do about it"
+    ]
+  },
+  {
+    "term": "aha moment",
+    "means": "the moment a new user first realizes the product's value",
+    "when": [
+      "aha~moment*",
+      "when~it~clicks",
+      "when~users~get~it",
+      "moment~it~clicks",
+      "realiz* the~value"
+    ],
+    "examples": [
+      "the moment users first realize the value of the product",
+      "find the aha moment",
+      "what is it that makes it click for new users, when it clicks"
+    ],
+    "non_examples": [
+      "what is the value of this house"
+    ],
+    "plain": [
+      "when do new users first see why this is great",
+      "find the point where people go oh, this is useful",
+      "what makes a new customer get excited about the product",
+      "our best customers all seem to have done something early that made it click for them, how do I find out what that was",
+      "so basically we need to know the first thing that makes a new person say wow, this is what I needed, and then make sure everyone gets there",
+      "um what's the first thing someone does in our photo app where they suddenly understand why it's better than what they used before",
+      "figure out the early experience that makes a new user feel the benefit for the first time",
+      "help me write interview questions that uncover when customers first felt the product was worth it"
+    ]
+  },
+  {
+    "term": "time to value",
+    "means": "how long it takes a new user to first get real value from the product",
+    "when": [
+      "time~to~value",
+      "ttv",
+      "first~value",
+      "time* see~value",
+      "time* get~value",
+      "quick* get~value",
+      "quick* see~value",
+      "fast* get~value",
+      "fast* see~value"
+    ],
+    "examples": [
+      "how quickly do new users get value from the app",
+      "cut the time it takes new users to see value",
+      "reduce time to value"
+    ],
+    "non_examples": [
+      "what is the value of my car"
+    ],
+    "plain": [
+      "how long until a new user gets something useful out of it",
+      "make people see a benefit within minutes of signing up",
+      "so basically customers say the software is great, but it takes forever to get set up and show results, so how do we make the payoff arrive faster"
+    ]
+  },
+  {
+    "term": "onboarding",
+    "means": "the guided first experience that takes a new user to their first success",
+    "when": [
+      "onboarding",
+      "new~users get~started",
+      "walk* new~users",
+      "first~time~experience",
+      "first~run~experience",
+      "welcome~flow",
+      "first~five~minutes",
+      "new~user* first~time"
+    ],
+    "examples": [
+      "walk new users through the setup",
+      "design the first five minutes",
+      "what a new user sees the first time they open it"
+    ],
+    "non_examples": [
+      "the first time i went to paris was in may"
+    ],
+    "plain": [
+      "guide people through their first day with the app",
+      "new customers are lost when they sign up",
+      "make the start of using the product less confusing",
+      "so basically customers say they didn't know how to start, so plan the screens and messages that take them from creating an account to doing something useful",
+      "our project management app has a steep learning curve, and the first session is where we lose people, so redesign those opening minutes with prompts, templates and checklists that lead to a first success",
+      "um I need an email sequence and some in-app tips for brand new users in their first week so they know what to do and don't give up",
+      "what should a first time user see after creating an account in our budgeting app",
+      "help new people feel oriented and get to their first win in our game's first level"
+    ]
+  },
+  {
+    "term": "feature adoption",
+    "means": "the share of users who discover and regularly use a given feature",
+    "when": [
+      "feature~adoption",
+      "adoption~rate*",
+      "feature~usage",
+      "nobody~uses",
+      "no~one~uses",
+      "not~using~the~new~feature",
+      "how~many~people use* new",
+      "who~uses~the~feature"
+    ],
+    "examples": [
+      "nobody uses the new export feature, why",
+      "how many people actually use the new dashboard",
+      "track feature adoption"
+    ],
+    "non_examples": [
+      "how many people live in texas"
+    ],
+    "plain": [
+      "we built it but nobody touches it",
+      "why aren't people using the thing we just released",
+      "we released a sharing feature two months ago and the numbers show almost nobody has clicked it, so figure out why",
+      "I want to track what share of our users have discovered and keep coming back to the new calendar view",
+      "we spent a quarter building advanced filters and only a few percent of people ever opened them, so help me work out if they didn't find it, didn't need it, or couldn't figure it out",
+      "um what should we measure to understand whether people are picking up the dark mode we launched, and what would help more people try it",
+      "figure out who's actually using the new reporting page and who isn't"
+    ]
+  },
+  {
+    "term": "dogfooding",
+    "means": "the team using its own product internally before and after release",
+    "when": [
+      "dogfood*",
+      "use~it~ourselves",
+      "use~our~own~product",
+      "use~it~internally",
+      "try~it~internally",
+      "team~use~it~first"
+    ],
+    "examples": [
+      "let our own team use it first before customers",
+      "dogfood this internally",
+      "we should use our own product every day"
+    ],
+    "non_examples": [
+      "we should buy dog food for the shelter"
+    ],
+    "plain": [
+      "let the staff try it before customers do",
+      "we should use our own app for our own work first",
+      "before the big launch I want everyone at the company to rely on the new tool in their regular jobs so we find the rough edges",
+      "can you set up a plan for our team to work in our own product for two weeks and report what annoys them",
+      "so basically we build a project management tool but we manage our own projects in a different one, which seems wrong, so help me plan switching to ours",
+      "the new release is almost ready, and I'd rather find the embarrassing bugs ourselves than let customers hit them, so organize an internal trial where people from every department use it for real and file feedback",
+      "get our own people to be the first real users of the beta build"
+    ]
+  },
+  {
+    "term": "beta / staged rollout",
+    "means": "releasing gradually to a growing share of users to catch problems early",
+    "when": [
+      "staged~rollout*",
+      "gradual~rollout*",
+      "phased~rollout*",
+      "roll* out~gradually",
+      "feature~flag*",
+      "canary*",
+      "closed~beta",
+      "open~beta",
+      "beta~test*",
+      "small~group~first",
+      "percent~of~users~first",
+      "early~access"
+    ],
+    "examples": [
+      "release it to ten percent of users first and widen it",
+      "roll it out to a small group first",
+      "put it behind a feature flag"
+    ],
+    "non_examples": [
+      "release the album to everyone at once"
+    ],
+    "plain": [
+      "release to a few people first and then open it up",
+      "only turn it on for some customers for now",
+      "I don't want to push the new checkout to all users at once, so plan how to expose it to a small slice and widen it step by step",
+      "set it up so a handful of volunteers get the new version before the rest of our customers",
+      "so basically last time we broke everything for everyone, so this time let's turn it on for a few people and watch what happens",
+      "we're about to launch a big redesign and I'm nervous, so plan a gradual launch where we start with a tiny group of users, watch for errors, and expand it over a few weeks if everything looks healthy",
+      "um I want a list of steps for letting some people try the unfinished version of our app and give us feedback before the public release",
+      "how do we expose a new feature to a limited audience at first and be able to pull it back fast"
+    ]
+  },
+  {
+    "term": "feedback loop",
+    "means": "a regular cycle of collecting user input, acting on it and checking the result",
+    "when": [
+      "feedback~loop*",
+      "close~the~loop",
+      "collect* feedback",
+      "gather* feedback",
+      "user~interviews",
+      "customer~interviews",
+      "learn* from~customers",
+      "learn* from~users"
+    ],
+    "examples": [
+      "set up a way to keep learning from customers after launch",
+      "gather user feedback every week",
+      "how do we close the loop with users who asked for it"
+    ],
+    "non_examples": [
+      "give me feedback on my essay"
+    ],
+    "plain": [
+      "how do we keep hearing from users and act on it",
+      "we ship stuff and never find out if it was good",
+      "I want a regular process where we ask people what's working, change things based on it, and then check back with them",
+      "our team launches features and moves on without ever talking to the people who use them, so build a habit for that",
+      "we don't have a way to continuously hear from users after launch, so design a recurring system with surveys, calls and in-app prompts that routes what we learn into our planning and tells people when we've acted on it",
+      "um what's a lightweight way for a small team to keep talking to customers every week and make sure it changes what we build",
+      "design how we regularly collect what people say, decide what to do, and tell them what we did"
+    ]
+  },
+  {
+    "term": "north star",
+    "means": "the one guiding outcome or metric the whole team aligns around",
+    "when": [
+      "north~star*",
+      "guiding~metric*",
+      "one~metric~for~the~whole~team",
+      "company~wide~metric*"
+    ],
+    "unless": [
+      "sky",
+      "constellation*"
+    ],
+    "examples": [
+      "define our north star",
+      "a guiding metric for the company",
+      "one metric for the whole team to rally around"
+    ],
+    "non_examples": [
+      "find the north star in the night sky"
+    ],
+    "plain": [
+      "every team has its own goal and they conflict, so what's the one outcome that we can all line up behind",
+      "I want one measure that captures whether customers are getting real value and that every department can influence",
+      "so basically we're a startup and our priorities keep changing, so help me choose the one thing that tells us if we're winning overall",
+      "um for a music streaming app, is it time listened or number of subscribers that best reflects how we're doing as a whole, help me choose the one top-level number",
+      "define the one big thing that all of our projects should ladder up to",
+      "what's the main outcome that everyone from engineering to support should keep in mind each day"
+    ]
+  },
+  {
+    "term": "persona",
+    "means": "a concrete archetype of a target user, with goals and context, used to focus decisions",
+    "when": [
+      "persona*",
+      "who~is~this~for",
+      "target~user*",
+      "target~customer*",
+      "ideal~customer*",
+      "ideal~user*",
+      "typical~user*",
+      "user~archetype*",
+      "customer~profile*"
+    ],
+    "unless": [
+      "chatbot*",
+      "assistant*",
+      "bot"
+    ],
+    "examples": [
+      "who is this for exactly",
+      "describe our ideal customer",
+      "write up two personas for the app"
+    ],
+    "non_examples": [
+      "who is this email from"
+    ],
+    "plain": [
+      "describe exactly the kind of customer we're building this for",
+      "I need a profile of our typical buyer",
+      "the team keeps designing for everyone, so write up a made-up but realistic person who represents our main audience, with their goals and frustrations",
+      "can you create a short description of the person who would use our meal planning app, including what they do all day and what they're trying to achieve",
+      "so basically we argue about features because we have different people in mind, so describe one specific person we can all picture",
+      "um sketch the person who'd be our ideal first customer, with age, job, daily problems and how they'd find us",
+      "give me a representative character of our audience that the designers can keep in mind",
+      "who exactly is the app for and what are they like"
+    ]
+  },
+  {
+    "term": "problem statement",
+    "means": "a concise description of the user problem and why it matters, before any solution",
+    "when": [
+      "problem~statement*",
+      "what~problem~are~we~solving",
+      "problem~we~re solving",
+      "define~the~problem",
+      "frame~the~problem",
+      "state~the~problem",
+      "pain~point*",
+      "why~are~we~building~this"
+    ],
+    "examples": [
+      "before building, say what problem we're actually solving",
+      "write a problem statement",
+      "list the pain points of new users"
+    ],
+    "non_examples": [
+      "state the date of the meeting"
+    ],
+    "plain": [
+      "before we build anything, say what's actually wrong for users",
+      "I want to state the user's difficulty clearly and why it matters",
+      "we keep jumping to solutions, so can you write a short paragraph describing the difficulty people face and the cost of leaving it unsolved",
+      "can you help me say exactly what pain customers experience with our checkout, without proposing a fix yet",
+      "so basically the team can't agree on why we're doing this project, so write one clear description of who's struggling, with what, and why it matters",
+      "stakeholders want a new dashboard but nobody has said what they actually need, so help me write out what trouble the audience has and what it costs them, before we discuss any design",
+      "um I need a short paragraph for the top of the project brief that explains the core difficulty for our users and not what we plan to build",
+      "why are we building this, what is the pain behind it"
+    ]
+  },
+  {
+    "term": "opportunity solution tree",
+    "means": "a tree linking a desired outcome to opportunities and then candidate solutions",
+    "when": [
+      "opportunity~solution~tree*",
+      "opportunities~and~solutions",
+      "outcome~opportunit*",
+      "goal* into~opportunit*",
+      "ideas~tree",
+      "tree~of~ideas",
+      "map* ideas goal*"
+    ],
+    "examples": [
+      "map the ideas back to the goal so we can see why each one matters",
+      "break the goal into opportunities and then solutions",
+      "draw an opportunity solution tree"
+    ],
+    "non_examples": [
+      "map the route from home to work"
+    ],
+    "plain": [
+      "show how each idea connects to what customers need and our target",
+      "draw how the goal breaks into chances and then possible fixes",
+      "I have a lot of feature ideas floating around, and I want to see how they tie back to the user needs and the outcome we care about",
+      "um I want a visual that shows our goal at the top, then the unmet needs we found in interviews, then experiments under those needs",
+      "organize this pile of ideas into a branching structure from the outcome we want to the problems and then the solutions",
+      "help us see which of our projects actually lead to the outcome and which are random"
+    ]
+  },
+  {
+    "term": "one-way vs two-way door",
+    "means": "hard-to-reverse decisions deserve care; easily reversible ones can be made fast",
+    "when": [
+      "one~way~door*",
+      "two~way~door*",
+      "reversible decision*",
+      "irreversible decision*",
+      "decision* hard~to~undo",
+      "decision* hard~to~reverse",
+      "decision* easy~to~reverse",
+      "decision* easy~to~undo",
+      "decision* back~out",
+      "no~going~back"
+    ],
+    "examples": [
+      "is this decision easy to reverse if it goes badly",
+      "can we back out of this decision later",
+      "treat it as a two-way door"
+    ],
+    "non_examples": [
+      "is this jacket reversible"
+    ],
+    "plain": [
+      "can we easily undo this if it goes wrong",
+      "which of these choices are hard to take back",
+      "we're choosing a database vendor and I'm worried we'll be stuck with it forever, so how do I think about how costly it'd be to switch later",
+      "should we spend a week debating the button color or just pick one, since we can change it anytime",
+      "um the team is slow at everything because every decision gets a full meeting, so help me identify which choices are cheap to reverse and can just be made quickly",
+      "if we pick this pricing model and it flops, can we go back, or is it locked in",
+      "tell me how much risk there is in committing to this architecture compared to a small experiment"
+    ]
+  },
+  {
+    "term": "backlog",
+    "means": "the ordered list of work and ideas waiting to be done",
+    "when": [
+      "backlog*",
+      "work~waiting",
+      "parking~lot",
+      "queue~of~ideas",
+      "feature~requests~list",
+      "pile~of~feature~requests"
+    ],
+    "examples": [
+      "organize the pile of feature requests into a backlog",
+      "keep the later ideas in a parking lot",
+      "keep a queue of ideas we might do later"
+    ],
+    "non_examples": [
+      "empty the dishwasher before dinner"
+    ],
+    "plain": [
+      "sort out all these ideas people have sent us",
+      "organize the huge list of tasks into something useful",
+      "we have hundreds of tickets waiting, can you clean them up",
+      "customers have emailed requests for months and they're in a doc somewhere, so group and order them so we can pick what to do next",
+      "I need a tidy ranked list of everything the team might work on, with duplicates merged and each item clearly described",
+      "so basically our task board is a mess of old half-written items, so help me clean it up and put it in the order we should tackle them",
+      "I inherited a project with about two hundred open tickets of varying quality, many duplicates and some obsolete, and I want to consolidate, rewrite the vague ones, and sort them so the next sprint can draw from the top",
+      "um engineers keep adding ideas to a shared doc and it's become a dumping ground, so turn it into an ordered list of upcoming work",
+      "how should we manage the long list of things we want to do someday"
+    ]
+  },
+  {
+    "term": "A/B test",
+    "means": "a controlled experiment showing two versions to different users to compare an outcome",
+    "when": [
+      "a~b~test*",
+      "which~version* work* better",
+      "which~version* perform* better",
+      "which~one~converts",
+      "test* two~versions",
+      "try* two~versions",
+      "two~versions~with~real~users"
+    ],
+    "unless": [
+      "windows",
+      "python",
+      "node",
+      "ios",
+      "android",
+      "macos"
+    ],
+    "examples": [
+      "test which version of the headline works better with real users",
+      "try two versions on live traffic and see which converts",
+      "an a/b test for the empty state"
+    ],
+    "non_examples": [
+      "which version of windows should i install"
+    ],
+    "plain": [
+      "which headline gets more people to click, let's find out",
+      "show half the visitors one design and half another",
+      "compare two versions of the signup page with real traffic",
+      "I'm not sure whether the green or the blue button does better, so set up a way to try both on different visitors and see which wins",
+      "can you plan an experiment to see if a shorter form leads to more completed signups than the long one",
+      "so basically we've been arguing about which copy is better, and I'd rather let customers decide, so how do we split traffic and measure the outcome",
+      "um I want to try two different email subject lines on our list and see which gets more opens, how should I set that up fairly",
+      "randomly give users either the old onboarding or the new one and see which leads to more people sticking around",
+      "help me figure out if the new layout actually improves things or if it's just noise"
+    ]
+  },
+  {
+    "term": "go-to-market plan",
+    "means": "the plan for how a product reaches and wins its target customers at launch",
+    "when": [
+      "go~to~market",
+      "gtm",
+      "launch~plan*"
+    ],
+    "examples": [
+      "write a go to market plan for the new tier",
+      "what is the launch plan for next month",
+      "gtm for the new feature"
+    ],
+    "non_examples": [
+      "plan a birthday party launch of my new puppy"
+    ],
+    "unless": [
+      "puppy",
+      "party"
+    ],
+    "plain": [
+      "how do we get this product in front of customers when it launches",
+      "plan how we'll sell and promote the new tier",
+      "we're about to release a new feature for small businesses and I need a plan for who to target, how to reach them, what to say and how to sell it",
+      "can you outline the steps for the launch, including pricing, channels and messaging, so sales and marketing are aligned",
+      "so basically the product is nearly built but no one has decided how we tell people about it or who we sell to first, so lay that out",
+      "we're a small team launching an invoicing app next quarter and need a plan covering the first customers we'll go after, what we'll charge, how we'll reach them through marketing and partnerships, and how we'll measure the first months",
+      "put together the approach for reaching, pricing and selling to the people we're aiming at"
+    ]
+  },
+  {
+    "term": "product-market fit",
+    "means": "evidence that a product satisfies real demand in a defined market",
+    "when": [
+      "product~market~fit",
+      "pmf",
+      "people~actually~want~this",
+      "anyone~actually~want*"
+    ],
+    "examples": [
+      "do people actually want this or are we guessing",
+      "check product market fit",
+      "does anyone actually want this feature"
+    ],
+    "non_examples": [
+      "does this shirt fit me"
+    ],
+    "plain": [
+      "how can we tell if there's real demand for our product",
+      "we have some users but I'm not sure they'd care if it disappeared, so how do I check whether we've found something people truly need",
+      "what signs would tell us that our product is a real fit for a group of customers and not just a nice idea",
+      "so basically growth is slow and I'm starting to worry, so how do I know if the problem is marketing or if the thing itself isn't wanted",
+      "we've worked on this app for a year and users say it's nice but they don't recommend it or pay for it, so what should I look at to tell if there's real demand",
+      "um I'm thinking of surveying users on how disappointed they'd be if they could no longer use the product, is that useful for figuring out if we're onto something",
+      "what evidence should we look for that a market is pulling our product instead of us pushing it"
+    ]
+  },
+  {
+    "term": "usability testing",
+    "means": "watching real users attempt tasks to find where they get confused or stuck",
+    "when": [
+      "usability~test*",
+      "watch* users try*",
+      "watch* people try*",
+      "watch* people~use",
+      "watch* users~use"
+    ],
+    "examples": [
+      "watch five people try to check out and note where they get stuck",
+      "run a usability test on the signup",
+      "watch users use the prototype"
+    ],
+    "non_examples": [
+      "watch a movie with my friends"
+    ],
+    "plain": [
+      "sit with a few customers and see how they use the new screen",
+      "I want to observe real people struggling with our signup",
+      "we redesigned the booking flow and I want to learn where people hesitate or get confused, so plan sessions where a few users try it while we watch",
+      "I have a clickable prototype of the new checkout and want to have five people try to buy something while thinking aloud, so help me plan the tasks, what to ask, and how to record the problems we spot",
+      "um we need a quick, cheap way to learn if a stranger can figure out our app without help, what should I do"
+    ]
+  }
 ]

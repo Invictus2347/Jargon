@@ -17,6 +17,8 @@ pub enum ModelError {
     Tokenizer(String),
     /// `model.safetensors` does not hold one f32 `embeddings` matrix matching the vocabulary.
     Weights(String),
+    /// The classifier is not one trained for this model and the bundled vocabulary.
+    Head(String),
 }
 
 impl fmt::Display for ModelError {
@@ -24,6 +26,7 @@ impl fmt::Display for ModelError {
         match self {
             Self::Tokenizer(why) => write!(f, "meaning model tokenizer rejected: {why}"),
             Self::Weights(why) => write!(f, "meaning model weights rejected: {why}"),
+            Self::Head(why) => write!(f, "meaning model classifier rejected: {why}"),
         }
     }
 }
@@ -191,6 +194,11 @@ impl StaticModel {
 
     pub fn dims(&self) -> usize {
         self.dims
+    }
+
+    /// Rows in the embedding table: one per token in the vocabulary.
+    pub fn vocab_size(&self) -> usize {
+        self.scales.len()
     }
 
     fn wordpiece(&self, word: &str, out: &mut Vec<u32>) {

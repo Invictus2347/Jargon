@@ -39,6 +39,9 @@ pub struct MeaningProfile {
     /// Approximate resident size once loaded (int8 rows).
     pub memory_bytes: u64,
     pub files: [MeaningFile; 2],
+    /// The classifier trained for this model on the bundled vocabulary, made
+    /// by `eval/jargon/meaning/train_head.py`. Bundled with the app.
+    pub head: &'static [u8],
 }
 
 impl MeaningProfile {
@@ -60,7 +63,7 @@ pub const MEANING_CATALOG: [MeaningProfile; 2] = [
     MeaningProfile {
         id: MEANING_SMALL_ID,
         name: "Small",
-        summary: "Quick to download. Catches most rephrasings",
+        summary: "Quick to download. Recognizes some rephrased terms",
         revision: 1,
         source_revision: "bf8b056651a2c21b8d2565580b8569da283cab23",
         license: "MIT",
@@ -79,11 +82,12 @@ pub const MEANING_CATALOG: [MeaningProfile; 2] = [
                 sha256: "e67e803f624fb4d67dea1c730d06e1067e1b14d830e2c2202569e3ef0f70bb50",
             },
         ],
+        head: include_bytes!("meaning_heads/potion-base-8m-v1.jmh"),
     },
     MeaningProfile {
         id: MEANING_LARGE_ID,
         name: "Large",
-        summary: "Larger vocabulary. Closer matches on rarer terms",
+        summary: "Recognizes more rephrased terms than Small",
         revision: 1,
         source_revision: "1e5a03f8eeb2c98b928fbbd846f22f816360919f",
         license: "MIT",
@@ -102,6 +106,7 @@ pub const MEANING_CATALOG: [MeaningProfile; 2] = [
                 sha256: "7d75cbc54318138807c401b0f0c9721117c628b39de8e8e0edb6cb17e0ee7d18",
             },
         ],
+        head: include_bytes!("meaning_heads/potion-base-32m-v1.jmh"),
     },
 ];
 
@@ -359,7 +364,7 @@ fn load_index(dir: &Path, p: &MeaningProfile) -> Result<MeaningIndex> {
     let weights = read(WEIGHTS)?;
     let model = StaticModel::from_files(&tokenizer, &weights)
         .map_err(|e| MeaningError::Model(e.to_string()))?;
-    Ok(MeaningIndex::new(p.id, model))
+    MeaningIndex::new(p.id, model, p.head).map_err(|e| MeaningError::Model(e.to_string()))
 }
 
 fn global_installer() -> Installer {

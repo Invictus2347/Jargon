@@ -34,6 +34,13 @@
     ],
     "non_examples": [
       "explain why typos happen in handwriting"
+    ],
+    "plain": [
+      "check this email for misspellings before I send it",
+      "go through my resume and fix anything that's misspelled, but do not rephrase a single line",
+      "this is the final version of our newsletter and legal already approved the language so please don't change any sentences, only hunt down accidental character mistakes and missing full stops",
+      "my boss said the report is done and the wording is locked, so I want a final sweep for doubled words, wrong letters and punctuation that's off",
+      "the release notes go out in ten minutes, look for fat finger mistakes only, nothing about style"
     ]
   },
   {
@@ -71,6 +78,13 @@
     ],
     "non_examples": [
       "teach me the rules of punctuation in French"
+    ],
+    "plain": [
+      "clean up the grammar in this but keep it sounding like me",
+      "make my spelling and punctuation match throughout",
+      "can you tidy this chapter so the verb tenses, commas and spellings are all correct and consistent while still using my own words",
+      "this is a grant application that my team wrote by committee, so some of it says color and some says colour, and some commas are missing, please make it all correct and uniform but keep the way we phrased things",
+      "um I wrote this whole help center page myself and I like how it reads, I just want the mechanics cleaned up, like agreement errors and punctuation and consistent number formats"
     ]
   },
   {
@@ -108,6 +122,16 @@
     ],
     "non_examples": [
       "the sentences table has a flow column"
+    ],
+    "plain": [
+      "make this paragraph read more smoothly",
+      "my wording feels clunky, can you improve it",
+      "some of these sentences are confusing to read twice, please make each one clearer and more graceful",
+      "so basically my arguments are fine but the prose is clumsy, I want each line to sound better and be easier to follow",
+      "I finished the draft of my memoir chapter and the story is where I want it, but the sentences feel choppy and repetitive in places, so work through them one by one and improve the rhythm and word choices",
+      "um this product page has all the right info, it's just that the sentences sound heavy and stiff, can you go line by line and make them sharper and more natural without adding new content",
+      "here's my cover letter, the content is right but a lot of sentences are awkward or a bit vague, so rework each one for clarity and rhythm and keep the substance",
+      "this speech has the right ideas, but some sentences trip over themselves, so help me smooth every line"
     ]
   },
   {
@@ -146,6 +170,16 @@
     ],
     "non_examples": [
       "reorganize the shelf of drafts in the studio"
+    ],
+    "plain": [
+      "tell me if this draft actually works as a whole",
+      "is my book missing something important",
+      "the order of my chapters feels off, thoughts",
+      "so basically I need an honest critique of how this proposal is organized and whether the case is convincing, not line fixes",
+      "I've finished the first version of my novel and I'm worried the middle is thin and the ending doesn't pay off, so give me high level feedback on what to cut, add or move around",
+      "um we have a long internal strategy memo and I can't tell if it makes its case, so read it as a whole and tell me what's missing, what's out of order and where the logic has holes",
+      "I wrote my thesis intro and don't want any word-level tweaks yet, I want to know whether the structure supports what I'm claiming and what big pieces are lacking",
+      "here's my newsletter series draft, are the pieces in a sensible order and does the overall thing make sense, what would you rework at the big level"
     ]
   },
   {
@@ -183,6 +217,14 @@
     ],
     "non_examples": [
       "the first paragraph of the contract lists the parties"
+    ],
+    "plain": [
+      "how should I start this article so people read on",
+      "my story begins boring, fix the start",
+      "I'm writing about the town's new library for the school paper, can you write how it should begin to draw readers in",
+      "the first few lines of my feature on a local bakery are flat, make the beginning more gripping",
+      "so basically I have all the facts for my story about the bridge closing, now I just need a strong start that makes people want to read the rest",
+      "our blog post on the data breach opens with a dry summary, give me a punchier way to start the piece in journalist style"
     ]
   },
   {
@@ -220,6 +262,13 @@
     ],
     "non_examples": [
       "write a paragraph about almonds and their uses"
+    ],
+    "plain": [
+      "add a paragraph explaining why this story matters right now",
+      "where do I say what the piece is really about",
+      "so basically the reader finishes the intro and wonders what the story is for, so draft the part that spells out the angle and the stakes",
+      "I'm writing a long piece about school lunch debt and I have a great scene at the start, but nowhere do I tell readers the main takeaway and why it's timely, so write that explaining paragraph for me",
+      "um my profile of the closing factory jumps from the opening scene straight into quotes, can you add a short paragraph that tells people the news and why now"
     ]
   },
   {
@@ -257,6 +306,14 @@
     ],
     "non_examples": [
       "what my father argues about at dinner"
+    ],
+    "plain": [
+      "I've written three pages on social media and teens but I can't articulate my position, can you give me one clear sentence that says what I'm claiming",
+      "so what's the single claim my history paper makes, write it as one crisp sentence I can put at the end of my intro",
+      "um I'm starting my college essay on why cities should ban cars downtown and I want one strong line that tells the reader exactly what I'll prove",
+      "here are my notes on remote work and productivity, they go in a few directions, so can you work out the one declarative sentence the entire paper would defend and put it at the end of the first paragraph",
+      "my teacher said my paper wanders and doesn't make a point, so help me write the line that says what I'm trying to prove and that every section supports",
+      "can you read my draft on school uniforms and tell me the main claim in one sentence, because I honestly can't tell"
     ]
   },
   {
@@ -293,6 +350,17 @@
     ],
     "non_examples": [
       "indent the first sentence of the introduction"
+    ],
+    "plain": [
+      "each paragraph should say its point up front",
+      "start every paragraph with the main idea",
+      "my paragraphs ramble before getting to the point",
+      "in my essay the paragraphs bury their point in the middle, so put a clear opening sentence on each that tells what it's about",
+      "I want readers to skim just the beginnings of my paragraphs and still follow the argument, can you fix that",
+      "so basically my paragraphs start with examples and the reader doesn't know why, so rewrite the openers so each one announces its idea",
+      "this blog post has long paragraphs that wander between three ideas, so split them if you need to and make the first sentence of every one state the single point it covers before the details",
+      "I'm editing a policy paper where every paragraph opens with a statistic and the point only shows up at the end, so reorder the beginnings so the takeaway comes first",
+      "go through my cover letter and make sure that every paragraph's opening line previews what the paragraph covers"
     ]
   },
   {
@@ -331,6 +399,12 @@
     ],
     "non_examples": [
       "number the paragraphs in the appendix"
+    ],
+    "plain": [
+      "the jump from section two to three feels abrupt",
+      "it reads like separate chunks, join them",
+      "so basically each part of my talk is good alone but they feel stacked up with nothing joining them, can you add the connective tissue",
+      "I'm combining three blog posts into one long guide and when you read it straight through, it lurches from topic to topic, so write the small bridging bits that make it feel continuous"
     ]
   },
   {
@@ -368,6 +442,16 @@
     ],
     "non_examples": [
       "show the total instead of the average on the report"
+    ],
+    "plain": [
+      "don't say he was angry, make me see it",
+      "make this scene less like a summary and more vivid",
+      "describe the fear through what she does",
+      "instead of writing that the character is poor, I'd like small concrete things in the scene that make the reader figure it out",
+      "so basically I keep writing that people are happy or sad, and my writing group says it's flat, so rewrite this bit using actions and sensory stuff",
+      "this paragraph just reports that the grandfather was kind and tired and proud, and I want readers to draw that conclusion on their own from what he does and what's around him, so rework it",
+      "um in my product story for the website I say the customers loved it, but I want it to come alive with a real moment, like what someone actually did when they opened the box",
+      "I wrote a scene where a guy is nervous before an interview, and it literally says he was nervous three times, so replace that with behavior the reader can pick up on"
     ]
   },
   {
@@ -406,6 +490,13 @@
     ],
     "non_examples": [
       "the tone is too passive aggressive"
+    ],
+    "plain": [
+      "who did what is unclear, fix it",
+      "mistakes were made, rewrite so someone owns it",
+      "rewrite these lines so the person or thing doing the action comes first and it reads with more energy",
+      "I'm applying for a job and my resume bullets say responsibilities were handled and reports were completed, can you rewrite them so I'm the one doing the things",
+      "the whole readme reads as if nobody is doing anything, like the file is read and then the data is processed, fix it to name who or what acts"
     ]
   },
   {
@@ -443,6 +534,15 @@
     ],
     "non_examples": [
       "put the bullets in a numbered list"
+    ],
+    "plain": [
+      "my bullets all look different, make them match",
+      "the list items don't read evenly",
+      "the bullets in my resume start with different kinds of words, so rewrite them so they all follow the same pattern",
+      "in my skills section some lines are full sentences and others are fragments, so make them uniform in shape",
+      "I have a list of benefits on the landing page and the wording is all over the place, like some say you will save and others say faster results, so rewrite them so they're built the same way",
+      "the agenda has items like discussing budget, review of timeline, and to plan hiring, and it looks sloppy, so put them all in the same grammatical pattern",
+      "the steps in this how-to guide are written inconsistently, some commands and some descriptions, so make each step follow the same format"
     ]
   },
   {
@@ -481,6 +581,17 @@
     ],
     "non_examples": [
       "the file has too many lines of fluff text in the placeholder"
+    ],
+    "plain": [
+      "this is way too long, shorten it",
+      "can you say this in half the words",
+      "get rid of the padding and repetition",
+      "my intro paragraph takes forever to say anything, please compress it so it says the same thing quicker",
+      "so basically this email is three paragraphs for what could be two lines, can you boil it down without losing the ask",
+      "our terms page has a ton of unnecessary words like in order to and at this point in time, and long sentences that circle around the point, so slim it down and keep the meaning intact",
+      "um the report has to fit on one page but right now it's a page and a half full of padding and redundancy, so strip it down so it's lean but still says everything important",
+      "I wrote this product description and it drags on with the same idea said three ways, so trim the repetition and get to the point faster",
+      "make this readme leaner, like I think half the sentences could just go"
     ]
   },
   {
@@ -518,6 +629,17 @@
     ],
     "non_examples": [
       "the survey says people are unsure about prices"
+    ],
+    "plain": [
+      "take out the maybe, kind of, sort of stuff",
+      "be more confident in how this is worded",
+      "my email says I think and perhaps in every sentence, so rewrite it so I sound like I stand behind what I'm saying",
+      "this proposal keeps softening every claim with it seems and could possibly, make it sound firmer where I'm actually sure",
+      "so basically I qualify everything I say in the report, like it might be somewhat helpful, and my manager says I undersell my ideas, so firm it up",
+      "um in my cover letter I wrote that I feel I could potentially be a decent fit, which is terrible, so rewrite it to say what I bring plainly while leaving any truly uncertain claims alone",
+      "I'm sending a pitch to investors and my draft is full of we hope to and we believe it may, so cut the wobbly language where the facts are solid but keep any caveats that are honest",
+      "the docs say this function should usually probably return a value, but it always does, so remove the softening",
+      "my essay reads timid, every claim has an escape hatch attached, please strip those out and let the claims stand"
     ]
   },
   {
@@ -543,6 +665,17 @@
     ],
     "non_examples": [
       "keep my voice recording under a minute"
+    ],
+    "plain": [
+      "make it sound more serious but still like me",
+      "I want this apology to be gentle without losing my style",
+      "keep my personality but adjust the mood for this audience",
+      "my usual writing is jokey, but this email is for a funeral home client, so dial down the mood but keep it feeling like I wrote it",
+      "rewrite my announcement so it's warmer for this sad news, but the person speaking should still be recognizably me",
+      "so basically our brand is playful and a bit cheeky, but this error page is about lost data, so help me stay in character but not be breezy",
+      "I'm writing a message to my newsletter subscribers about a delay and I don't want to lose how I normally sound, my quirky style, but I need it to feel more apologetic for today",
+      "um the company has a distinct way of speaking that people recognize, and now we're announcing layoffs, so how do we keep that identity while making it appropriately somber",
+      "I always write casual and punchy but this letter goes to a judge, so change how it comes across without making it unrecognizable as mine"
     ]
   },
   {
@@ -584,6 +717,14 @@
     ],
     "non_examples": [
       "make the text to speech voice sound more human"
+    ],
+    "plain": [
+      "it feels too corporate and cold",
+      "can you make this customer reply less canned, like it's from a friendly person and not a script",
+      "so basically the copy is technically correct but nobody talks like this, so make it flow like normal speech with ordinary words",
+      "I pasted a text that has a very machine-written feel with repeated structures and big stiff words, so rework it so it has natural rhythm, shorter phrases and everyday wording that a person would use",
+      "um our onboarding emails sound like they came from a legal department, can you rewrite one so it feels warm and conversational, like someone from the team is writing",
+      "the chatbot replies feel scripted and weird, so rewrite them so they sound like a helpful human with relaxed phrasing"
     ]
   },
   {
@@ -631,6 +772,15 @@
     ],
     "non_examples": [
       "the third person on the list is Dana"
+    ],
+    "plain": [
+      "tell it as if I'm the one experiencing it",
+      "who is narrating this and can we change it",
+      "my chapter is written with I did this and I felt that, but I think it would work better if it were told about the character from outside",
+      "can you retell this scene through the eyes of the little brother instead of the mom",
+      "I wrote the whole short story with a narrator who speaks about everyone as they, and now I want it to feel more intimate, with the main character telling us directly, can you convert the first page and keep the events the same",
+      "the scene where the two friends argue is told by someone watching, but I want to experience it as the one who's being yelled at",
+      "my memoir intro uses we for the whole family, switch it so it's just me speaking, singular"
     ]
   },
   {
@@ -667,6 +817,16 @@
     ],
     "non_examples": [
       "tense muscles after a workout"
+    ],
+    "plain": [
+      "my story keeps flipping between now and before, fix it",
+      "make all the verbs happen at the same time",
+      "some sentences say was and others say is",
+      "in my chapter the narration goes from walked to walks and back, so make it all one time frame",
+      "so basically I wrote my cover letter's experience section with some jobs as did and some as do, and it reads inconsistent, please align them properly",
+      "um this case study says the team launched the product, and then the team is testing it, and then they interviewed users, it's a mess, fix the time frame",
+      "the readme describes what the app does in present and then suddenly says what it did, please make it all steady",
+      "go through my blog post and make sure the verbs all stay in the same time frame the whole way through"
     ]
   },
   {
@@ -703,6 +863,13 @@
     ],
     "non_examples": [
       "list the pyramid in order of height"
+    ],
+    "plain": [
+      "put the big news first and the extra stuff after",
+      "write it like a wire story, biggest facts up top",
+      "so basically I want a short news article where if somebody stops reading after two sentences, they still know the main thing that happened",
+      "our company blog covers events by starting with the history and building to the point, but the editor wants the headline facts first, then who and why, then context, and finally the minor details at the very bottom, so rework this announcement that way",
+      "the status update starts with all the background and gets to the outage on the last line, flip it so what matters most leads and the rest trails off"
     ]
   },
   {
@@ -740,6 +907,13 @@
     ],
     "non_examples": [
       "summarize the meeting in the footer"
+    ],
+    "plain": [
+      "give busy people the short version at the beginning",
+      "nobody will read all this, add the gist first",
+      "this is a twelve page report and my director only has two minutes, so write a brief overview to put at the front",
+      "I wrote a really long Slack update for the whole company about the new policy, and I know most people will only read the first few lines, so write a short upfront summary that captures what changes and when",
+      "um the research paper is dense, can you write a short blurb to sit before everything that gives the conclusion and key numbers for executives"
     ]
   },
   {
@@ -778,6 +952,15 @@
     ],
     "non_examples": [
       "the bottom line of the table has the totals"
+    ],
+    "plain": [
+      "start with the answer, explain afterwards",
+      "this email buries the request at the bottom",
+      "my message to the VP builds a long backstory before asking for the money, so restructure it so the decision I need comes first",
+      "I want the recommendation in the opening sentence and then the reasons below it, rework this memo that way",
+      "I'm writing to our leadership team about the vendor switch, and instead of walking through the history first I want them to see my recommendation and the deadline immediately, followed by the justification",
+      "um my status update to the client makes them read four paragraphs before they find out we're late, so rewrite it so the headline result is in the very first sentence",
+      "write this request so the first thing the reader sees is what I'm asking them to do and by when"
     ]
   },
   {
@@ -818,6 +1001,16 @@
     ],
     "non_examples": [
       "the reader device grabs the card on insertion"
+    ],
+    "plain": [
+      "my intro is dull, give me a better opening",
+      "start this video script with something attention-grabbing",
+      "I'm writing a blog post on saving money and the first sentence is so boring, so suggest a few openings that would make people stay",
+      "the newsletter has a weak start and open rates are bad, so write a first line that makes someone curious enough to continue",
+      "so basically my essay opens with the dictionary definition of leadership and I know that's dull, so give me something that catches the reader immediately",
+      "I'm posting a long thread about burnout and the first post decides whether anyone sticks around, so write an opening that creates a bit of curiosity or tension without sounding like clickbait",
+      "um the first ten seconds of my youtube video script are just me saying hello and what the video is about, can you replace that with something that stops people from clicking away",
+      "my speech starts with thank you for having me, please make the first sentence something the audience will lean in for"
     ]
   },
   {
@@ -856,6 +1049,16 @@
     ],
     "non_examples": [
       "the ending credits should scroll slowly"
+    ],
+    "plain": [
+      "my ending falls flat, give it a better finish",
+      "end the piece on something memorable",
+      "I want the final line of my article to leave readers thinking, right now it just ends with a summary of what I said",
+      "can you write a closing sentence for my speech that people will remember when they walk out",
+      "so basically my essay conclusion repeats my intro and fizzles out, so suggest a few punchy final lines that wrap it up with some weight",
+      "um my blog posts always end with thanks for reading and subscribe, which is lame, so what's a better way to close that leaves a lasting impression",
+      "the wedding toast needs a final line that gets a laugh and a lump in the throat at the same time, can you write some choices",
+      "give me a final paragraph for this op-ed that sticks in people's minds after they put it down"
     ]
   },
   {
@@ -893,6 +1096,15 @@
     ],
     "non_examples": [
       "the bridge has a long arc over the river"
+    ],
+    "plain": [
+      "structure this like it has a start, a turning point and an ending",
+      "make the plot feel like it's going somewhere",
+      "my short story is just a series of events with no real tension that grows, can you reshape it so it escalates and then pays off",
+      "I'm telling a customer success story in a case study and want it to follow the shape of a good tale, with a problem, struggle and win",
+      "I'm writing a founder story for the about page and it reads like a timeline of dates, but I want it to feel like a journey with obstacles that get bigger and a payoff at the end, so restructure it that way",
+      "my game's intro cutscene script has nothing driving it forward, can you reorganize the beats so that it escalates to a big moment and then calms down",
+      "turn my list of life events into a speech that builds toward one big emotional moment and then lands"
     ]
   },
   {
@@ -935,6 +1147,15 @@
     ],
     "non_examples": [
       "the chapter list drag handle is too slow"
+    ],
+    "plain": [
+      "the second half of my novel feels slow",
+      "this chapter races through the important part",
+      "speed up the boring scenes and linger on the big ones",
+      "readers say they got bored in the middle of my script, so tighten the parts that drag and give breathing room where it matters",
+      "so basically the fight scene should feel fast and breathless, but my sentences are long and slow, so rework it so it moves quickly",
+      "I wrote a thriller and the beta readers said the first act takes forever to get going and the ending comes out of nowhere, so go through and tell me where to compress and where to expand",
+      "um the podcast script has a long stretch of explaining in the middle that's going to lose people, can you restructure so the energy doesn't sag and still gives room for the emotional bits"
     ]
   },
   {
@@ -977,6 +1198,15 @@
     ],
     "non_examples": [
       "the dialogue said window should close on escape"
+    ],
+    "plain": [
+      "everyone keeps saying things the same way in my story",
+      "my characters' lines get confusing, I can't tell who speaks",
+      "I use the same word after every quote and it reads repetitive, can you suggest ways to handle that more naturally",
+      "so basically there are three people talking in this scene and the reader gets lost, so add something so we always know whose line it is",
+      "my writing group said my dialogue scenes are either confusing about who's talking or full of fancy words after the quotes that call attention to themselves, so clean it up so it's clear but invisible",
+      "um I have a long back and forth between a detective and a witness and it's all quotation marks with nothing around them, so help me attach small cues and actions so the reader can follow along",
+      "in my screenplay turned prose, the lines of conversation are just stacked, can you work in who's speaking and what they're doing between the quotes"
     ]
   },
   {
@@ -1014,6 +1244,15 @@
     ],
     "non_examples": [
       "what grade level is this student in"
+    ],
+    "plain": [
+      "can a ninth grader understand this",
+      "make this easier for kids to read",
+      "is this too hard for the average person",
+      "my instructions for patients are full of long words, so make them understandable for someone with a basic education",
+      "um I'm writing a children's science book for eight year olds and I need to make sure the sentences and vocabulary aren't over their heads, can you review a page and adjust",
+      "the onboarding text in our app assumes a lot of vocabulary, rewrite it so most people could get it on a first read",
+      "how difficult is my essay for the audience and what would make it simpler"
     ]
   },
   {
@@ -1053,6 +1292,14 @@
     ],
     "non_examples": [
       "the jargon file lists the hacker slang"
+    ],
+    "plain": [
+      "rewrite this so a regular person gets it",
+      "take this contract clause and say it in everyday words, short sentences, with the important point first",
+      "the government form instructions I'm working on are dense and full of official wording, and people keep calling for help, so rewrite them so that anyone could follow along on the first try",
+      "um this medical letter says things like contraindicated and adverse sequelae, can you turn it into words a patient would use and put the main thing first",
+      "our privacy notice reads like a lawyer wrote it, which it did, so make it clear and short enough that people would read it",
+      "make the bank's fee explanation understandable for someone who doesn't know finance"
     ]
   },
   {
@@ -1093,6 +1340,17 @@
     ],
     "non_examples": [
       "apply the dark style to the sidebar"
+    ],
+    "plain": [
+      "write this the way the Associated Press would",
+      "make it follow our company's writing rules",
+      "format the citations like the usual academic standard",
+      "our brand has a document of rules for how we write, so go through this blog post and make it conform to it",
+      "can you make the numbers, titles and abbreviations in this article match how newspapers do it",
+      "so basically I'm submitting a paper to a journal that has specific formatting and citation requirements, so rewrite my references and headings to follow those conventions",
+      "um we have a set of writing conventions for our docs, like how we describe buttons and when to use contractions, and I want this new page edited to follow them all",
+      "my dissertation has to follow a particular citation and formatting manual and my advisor is picky, so get my footnotes and headings right",
+      "set up a short list of writing rules for our team so everyone writes things the same way going forward"
     ]
   },
   {
@@ -1134,6 +1392,15 @@
     ],
     "non_examples": [
       "capitalize the first letter of the string"
+    ],
+    "plain": [
+      "we always write numbers one way, apply that here",
+      "make the capital letters in headings match across all pages",
+      "pick one spelling and use it everywhere in the doc",
+      "can you make sure the dates, numbers and titles are written the same way in every section of the handbook",
+      "um in our support docs, sometimes it's email and sometimes e-mail, sometimes percent and sometimes the symbol, so go through and standardize to what we've been using",
+      "the annual report has inconsistent abbreviations and capitalization, so make it match what the company usually does",
+      "help me write a one pager of our team's decisions about spelling, caps and numbers so new writers stay consistent"
     ]
   },
   {
@@ -1171,6 +1438,16 @@
     ],
     "non_examples": [
       "split the csv on every comma"
+    ],
+    "plain": [
+      "put the extra comma in my lists of three",
+      "put a comma before the final item in a list",
+      "I want lists written with that extra comma at the end",
+      "my editor wants every list of three or more things to have a comma right ahead of the last item, so go through the post and fix it",
+      "in the sentence I invited my parents, Taylor Swift and Batman, it sounds like my parents are those people, so how do I fix it",
+      "so basically I keep forgetting to add a comma after the second item when I write a list of three, so can you go through this essay and add them where they're missing",
+      "our style is to put a comma after the next to last item in a series, for example apples, oranges, and bananas, and the new hires haven't been doing it, so correct this whole document accordingly",
+      "go through the menu copy and make sure all the lists have a comma before the last item"
     ]
   },
   {
@@ -1214,6 +1491,16 @@
     ],
     "non_examples": [
       "use a long dash in the command flag"
+    ],
+    "plain": [
+      "it has dashes in every sentence, tone it down",
+      "replace those long lines with commas or periods",
+      "my draft overuses that horizontal line punctuation in the middle of sentences, so rewrite those bits using normal punctuation",
+      "I noticed I put a dash for every aside and it feels like a tic, can you vary the punctuation so it's less repetitive",
+      "so basically someone told me that too many of those long horizontal marks make writing look generated, so fix all of them in this post",
+      "I've got a long essay and nearly every paragraph has two or three of those sideways lines for interruptions, so keep a couple where they really help and swap the rest for commas, parentheses or separate sentences",
+      "clean up my newsletter and get rid of nearly all the punctuation marks that look like a long line, but keep the content the same",
+      "the draft is full of long horizontal strokes between clauses and it looks overdone, cut it back to a few"
     ]
   },
   {
@@ -1252,6 +1539,14 @@
     ],
     "non_examples": [
       "draw an outline around the button"
+    ],
+    "plain": [
+      "what headings should this article have",
+      "I want to write about remote work for my site and need a rough plan of the parts and main points before I draft anything",
+      "so basically I have a bunch of ideas for my thesis chapter and I want them organized into a list of sections and sub points I can fill in later",
+      "I'm about to write a long guide on setting up a home network and I don't want to ramble, so put together a framework of headings and a line about what each section will cover",
+      "um I'm writing a college admissions essay and I'm lost on where to start, so give me a rough structure for what goes where first, before I do any sentences",
+      "break down the white paper into major sections and the key things each section needs to say, I'll write the actual text myself"
     ]
   },
   {
@@ -1289,6 +1584,14 @@
     ],
     "non_examples": [
       "thread the needle through the fabric"
+    ],
+    "plain": [
+      "my talk has good parts but no unifying idea",
+      "make the whole piece feel like it's about one thing",
+      "I have five stories in my speech and they feel unrelated, so find the single idea that connects them and weave it through",
+      "my essay jumps between topics, can you work out the common theme that holds everything together and make each part point back to it",
+      "my annual letter to shareholders feels like a list of updates, so give me a connecting theme that runs through every section",
+      "my podcast season has ten episodes and I want a single underlying idea that gives the whole run a sense of unity"
     ]
   }
 ]

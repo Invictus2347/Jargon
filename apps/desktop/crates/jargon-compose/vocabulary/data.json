@@ -1,30 +1,856 @@
 [
-  {"term":"cohort","means":"a group of users defined by a shared start point, such as signup month, tracked over time","when":["cohort*","group* by~the~month~they","users~who~signed~up~in","by~signup~month"],"examples":["look at users grouped by the month they signed up","compare users who signed up in january with users who signed up in march","break retention down by cohort"],"non_examples":["list all the users in the table"]},
-  {"term":"funnel","means":"ordered steps users pass through, with the share that drops off at each step","when":["funnel*","where* drop~off","make~it~through each~step","drop* off between~steps"],"unless":["kitchen*","cooking","oil"],"examples":["where do people drop off in the signup flow","how many make it through each step of checkout","build a funnel for the onboarding steps"],"non_examples":["where should we go for lunch"]},
-  {"term":"conversion rate","means":"the share of visitors or users who complete a target action","when":["conversion~rate*","percent* of~visitors","share~of~visitors","fraction~of~visitors","visitors~turn* into~customers","percent* of~users~who"],"examples":["what percent of visitors end up buying","the share of visitors who sign up","what fraction of visitors turn into customers"],"non_examples":["how many visitors came yesterday"]},
-  {"term":"retention curve","means":"the share of a cohort still active at each interval after starting","when":["retention~curve*","retention~rate*","still~active after","still~using~it after","people come* back","users come* back","customers come* back"],"examples":["how many users are still active after 30 days","what share of people come back in the weeks after signup","plot the retention curve for last quarter"],"non_examples":["come back after lunch and we will talk"]},
-  {"term":"churn","means":"the rate at which customers or users stop using or paying for a product","when":["churn*","customers~leaving","users~leaving","customers cancel*","users cancel*","subscribers cancel*","users stop* using"],"examples":["what percent of customers cancel every month","figure out why users stop using the product","how bad is monthly churn"],"non_examples":["how many customers signed up this week"]},
-  {"term":"confounder","means":"a third variable that influences both the cause and the effect, creating a false link","when":["confound*","third~factor","hidden~factor","something~else driv*","something~else caus*","lurking~variable"],"examples":["maybe something else is driving both of these","is there a hidden factor behind the link between sales and ad spend","control for the confounder"],"non_examples":["something else came up so i am late"]},
-  {"term":"Simpson's paradox","means":"a trend that appears in each subgroup but reverses when the groups are combined","when":["simpson*","trend~revers*","trend~flips","revers* when~combined","flips* when~combined","opposite* in~each~group","segment* improved overall","group* improved overall"],"examples":["every segment improved but the overall number went down","the trend flips when i combine the groups","could this be simpson's paradox"],"non_examples":["show the overall number for each segment"]},
-  {"term":"statistical significance / p-value","means":"how likely a result at least this extreme would be under pure chance","when":["p~value*","statistical* signific*","statistically~significant","due~to~chance","just~chance","by~chance","random~chance","significant~difference"],"examples":["is this difference real or just chance","was the lift statistically significant","report the p-value for the test"],"non_examples":["what is the most significant event in the report"]},
-  {"term":"confidence interval","means":"a range of plausible values for an estimate, showing its uncertainty","when":["confidence~interval*","margin~of~error","error~bars","plausible~range","range~not~a~single~number","range~instead~of~a~single~number","how~sure~are~we number*","how~sure~are~we estimate*","how~sure~are~we result*"],"examples":["give a range instead of a single number for the estimate","add error bars to the chart","how sure are we about that number"],"non_examples":["how sure are we about dinner on friday"]},
-  {"term":"statistical power / sample size","means":"how much data is needed to reliably detect an effect of a given size","when":["sample~size*","power~analysis","statistical~power","underpowered","how~many~users need*","how~long run* test*","too~small~to~tell","enough~data detect*","enough~users detect*"],"examples":["how many users do we need before we can trust this test","do we have enough data to detect a small lift","is the sample too small to tell"],"non_examples":["how many users do we have right now"]},
-  {"term":"A/B test","means":"a randomized experiment comparing a control version against a variant","when":["a~b~test*","a~b~testing","split~test*","control~group*","half~of~users~see","half~the~users","randomly~assign*","compare~two~versions"],"examples":["run an a/b test on the pricing page","show half the users the old page and half the new one","compare two versions of the signup page"],"non_examples":["make the pricing page look better"]},
-  {"term":"novelty effect","means":"a temporary change in behavior caused by newness that fades over time","when":["novelty~effect*","because~it~s~new","spike* wear* off","bump* wear* off","lift* wear* off","bump* fad*","spike* fad*"],"examples":["the lift might just be because it's new","the early spike could wear off after a few weeks","watch for a novelty effect"],"non_examples":["buy a novelty mug for my brother"]},
-  {"term":"survivorship bias","means":"drawing conclusions only from the cases that survived, ignoring those that dropped out","when":["survivorship*","ones~that~made~it","ones~that~survived","ignor* failures"],"examples":["we are only looking at the ones that made it","ignoring the failures skews the analysis","check this for survivorship bias"],"non_examples":["tell me about people who survived the shipwreck"]},
-  {"term":"selection bias","means":"a sample that is not representative because of how its members were chosen","when":["selection~bias","not representative*","unrepresentative","self~selected","biased~sample","only~people~who~respond*"],"examples":["the survey only reaches people who respond, so it may not be representative","these users self-selected into the beta","watch for selection bias"],"non_examples":["pick a representative to lead the meeting"]},
-  {"term":"data leakage","means":"information from outside the training data, such as the answer, leaking into the model","when":["leakage","model* seen~the~answer","model* saw~the~answer","future~data in~training","target~leak*"],"examples":["the model must have seen the answer during training","accuracy is suspiciously high, check for leakage","target leakage from the future columns"],"non_examples":["the pipe has a leak under the sink"]},
-  {"term":"train/test split","means":"holding out part of the data, unseen in training, to evaluate the model honestly","when":["train~test*","train~and~test","test~set*","holdout*","hold~back data","held~out","never~seen data","validation~set*"],"examples":["hold back 20 percent of the data to check the model","evaluate on data it has never seen","split into train and test sets"],"non_examples":["split the dataset into two columns"]},
-  {"term":"overfitting","means":"a model that memorizes training noise and performs worse on new data","when":["overfit*","memoriz* training~data","memoriz* the~data","fits~the~noise","worse~on~new~data","training bad* new~data"],"examples":["the model memorizes the training data and falls over on new data","it scores great on training but badly on new data","check for overfitting"],"non_examples":["does this jacket fit me well"]},
-  {"term":"window function","means":"a SQL calculation across related rows without collapsing them, like a running total or rank","when":["window~function*","running~total*","partition~by","rank* within~each","rank* within~group*","top~n~per","previous~row","moving~average","row~number"],"examples":["show a running total of sales by day","rank customers within each region","compare each row to the previous row"],"non_examples":["what is the total sales for each region"]},
-  {"term":"grain of the table","means":"what a single row represents, such as one order line or one user per day","when":["grain~of~the~table","table~grain","one~row~per","what~each~row~is","what~each~row~represents","what~one~row~represents","granularity"],"examples":["make sure we know what one row represents in this table","one row per customer per day","the granularity is unclear here"],"non_examples":["add a row to the table"]},
-  {"term":"join fan-out","means":"a join on a non-unique key multiplies rows and inflates sums or counts","when":["join* double~count*","join* duplicat*","after~join* doubled","after~join* more~rows","double~counting","double~counts","join* count* twice","join* multipl*"],"examples":["after joining orders to customers the revenue doubled","the join is counting some orders twice","duplicate rows after the join"],"non_examples":["join the two tables on customer id"]},
-  {"term":"dimension vs metric","means":"dimensions are the attributes you slice by; metrics are the numbers you measure","when":["slice* by","slice~and~dice","dimension* metric*","dimensions~and~measures"],"examples":["let me slice the numbers by region and plan","which things do i slice by and which do i measure","separate the dimension and metric columns"],"non_examples":["slice the cake into eight pieces"]},
-  {"term":"seasonality","means":"a regular pattern repeating over a fixed period such as week or year","when":["seasonality","seasonal~pattern*","seasonal~effect*","same~week~last~year","year~over~year","holiday~spike*","weekly~pattern*","weekend~dip*"],"examples":["sales spike every december, is that just seasonality","compare to the same week last year","there is a weekend dip in usage"],"non_examples":["what season does the show come out"]},
-  {"term":"outlier","means":"a data point far from the rest that can distort averages and models","when":["outlier*","extreme~values","skew* average","skew* mean","anomalous","anomalies"],"examples":["a few huge orders are skewing the average","flag the extreme values in this column","remove the outliers before fitting"],"non_examples":["calculate the average order value"]},
-  {"term":"imputation","means":"filling in missing values with estimates such as the median or a model prediction","when":["imput*","fill* missing","missing~values","missing~data"],"examples":["fill in the missing ages with something sensible","what to do about missing values in this column","impute the blanks"],"non_examples":["fill in my address on the form"]},
-  {"term":"deduplication","means":"identifying and removing repeated records for the same entity","when":["dedup*","duplicate~record*","duplicate~row*","duplicate~entries","duplicates~in~the~data","same~customer* twice","remove~duplicate*"],"examples":["the same customer shows up twice, clean that up","remove duplicate rows","dedupe the customer list"],"non_examples":["duplicate this slide for the next section"]},
-  {"term":"north star metric","means":"the single metric that best captures the value delivered, guiding the whole team","when":["north~star*","one~number~that~matters","one~metric~that~matters","single~metric~that~matters","most~important~metric","the~one~metric","only~one~metric","only~one~number"],"examples":["pick the single metric that matters most for this team","what is our north star","if we could track only one number which would it be"],"non_examples":["which star is the north star in the sky tonight"],"unless":["sky","constellation*"]},
-  {"term":"leading vs lagging indicator","means":"leading indicators move before the outcome; lagging ones confirm it afterward","when":["leading~indicator*","lagging~indicator*","leading~metric*","lagging~metric*","early~warning~sign*","early~signal*","moves~before~revenue","metric~that~moves~first"],"examples":["which metric moves before revenue does, so we get an early signal","find an early warning sign that churn is coming","is this a leading indicator"],"non_examples":["who is the leading actor in the film"]},
-  {"term":"attribution","means":"assigning credit for a conversion to the channels or touchpoints that influenced it","when":["marketing~attribution","attribution~model*","attribution~window*","which~channel* credit","credit~for~the~sale*","credit~for~the~signup*","last~click","first~touch","multi~touch","which~campaign* drove","which~ad* drove","which~channel* drove"],"examples":["which channel gets credit for each signup","figure out which ad drove the sale","compare last click and first touch"],"non_examples":["add an attribution line under the photo"]}
+  {
+    "term": "cohort",
+    "means": "a group of users defined by a shared start point, such as signup month, tracked over time",
+    "when": [
+      "cohort*",
+      "group* by~the~month~they",
+      "users~who~signed~up~in",
+      "by~signup~month"
+    ],
+    "examples": [
+      "look at users grouped by the month they signed up",
+      "compare users who signed up in january with users who signed up in march",
+      "break retention down by cohort"
+    ],
+    "non_examples": [
+      "list all the users in the table"
+    ],
+    "plain": [
+      "compare people by when they joined",
+      "how did the march crowd behave versus january",
+      "track each batch of new users separately",
+      "i want to see whether people who started using the app in the spring stick around longer than the ones who arrived in the fall",
+      "break down usage by the period each customer first showed up",
+      "so basically the older customers seem happier than the newer ones, but i can't tell because they're all lumped together, so split everyone by when they first started and follow each group",
+      "show me a table where each row is a starting month and the columns are weeks since they began, so i can compare like with like",
+      "the new onboarding went live in june, so i want to see if folks who began after that behave differently from those who began before, tracked over time",
+      "group the accounts by the quarter they were created and see how each group's activity looks as the months go by"
+    ]
+  },
+  {
+    "term": "funnel",
+    "means": "ordered steps users pass through, with the share that drops off at each step",
+    "when": [
+      "funnel*",
+      "where* drop~off",
+      "make~it~through each~step",
+      "drop* off between~steps"
+    ],
+    "unless": [
+      "kitchen*",
+      "cooking",
+      "oil"
+    ],
+    "examples": [
+      "where do people drop off in the signup flow",
+      "how many make it through each step of checkout",
+      "build a funnel for the onboarding steps"
+    ],
+    "non_examples": [
+      "where should we go for lunch"
+    ],
+    "plain": [
+      "which step loses the most shoppers",
+      "i want to see how many people start the application form versus how many actually submit it, and where they bail along the way",
+      "um can you walk through each screen of onboarding and tell me the share that reach the next one",
+      "figure out at which point in the booking process most visitors quit",
+      "so basically a thousand people land on the pricing page, some click start trial, some enter a card, some finish, and i want the numbers at every stage so i know which one is leaking",
+      "the signup is five screens long and i suspect one of them scares people off, so measure how many make it from one to the next"
+    ]
+  },
+  {
+    "term": "conversion rate",
+    "means": "the share of visitors or users who complete a target action",
+    "when": [
+      "conversion~rate*",
+      "percent* of~visitors",
+      "share~of~visitors",
+      "fraction~of~visitors",
+      "visitors~turn* into~customers",
+      "percent* of~users~who"
+    ],
+    "examples": [
+      "what percent of visitors end up buying",
+      "the share of visitors who sign up",
+      "what fraction of visitors turn into customers"
+    ],
+    "non_examples": [
+      "how many visitors came yesterday"
+    ],
+    "plain": [
+      "out of everyone who opens the newsletter, i want the proportion that actually clicks through and buys something",
+      "um what's the success percentage on the pricing page for getting people to sign up",
+      "calculate how often a visit leads to a purchase on the shop site",
+      "so basically traffic is up but sales seem flat, so i need to know what portion of the people arriving are completing a purchase and how that has moved this quarter",
+      "how effective is the checkout at turning browsing sessions into orders, compared with last month"
+    ]
+  },
+  {
+    "term": "retention curve",
+    "means": "the share of a cohort still active at each interval after starting",
+    "when": [
+      "retention~curve*",
+      "retention~rate*",
+      "still~active after",
+      "still~using~it after",
+      "people come* back",
+      "users come* back",
+      "customers come* back"
+    ],
+    "examples": [
+      "how many users are still active after 30 days",
+      "what share of people come back in the weeks after signup",
+      "plot the retention curve for last quarter"
+    ],
+    "non_examples": [
+      "come back after lunch and we will talk"
+    ],
+    "plain": [
+      "how many are still using it a month later",
+      "plot how engagement fades by week",
+      "um chart how many remain engaged over time since they first joined",
+      "what's the shape of the drop in usage after the first day",
+      "is there a point where the fall-off stops and the remaining users become loyal, based on how many are active at various weeks after start",
+      "show how quickly we lose people after they download the app, as a line over days since install"
+    ]
+  },
+  {
+    "term": "churn",
+    "means": "the rate at which customers or users stop using or paying for a product",
+    "when": [
+      "churn*",
+      "customers~leaving",
+      "users~leaving",
+      "customers cancel*",
+      "users cancel*",
+      "subscribers cancel*",
+      "users stop* using"
+    ],
+    "examples": [
+      "what percent of customers cancel every month",
+      "figure out why users stop using the product",
+      "how bad is monthly churn"
+    ],
+    "non_examples": [
+      "how many customers signed up this week"
+    ],
+    "plain": [
+      "how fast are we losing subscribers",
+      "why do people drop the service",
+      "um predict which clients are about to walk away",
+      "figure out how many people we lose each quarter and why",
+      "so basically revenue is growing but it feels like we're leaking customers out the back, so measure the rate at which people stop paying and see what's behind it",
+      "i need a monthly number for how many subscribers ended their membership divided by how many we started with, and a look at the common reasons",
+      "find the early behavior that shows someone is about to quit using our product, like less logins or fewer messages sent",
+      "gym members keep not renewing, so work out what fraction leave each year and which kind of members are most likely to go"
+    ]
+  },
+  {
+    "term": "confounder",
+    "means": "a third variable that influences both the cause and the effect, creating a false link",
+    "when": [
+      "confound*",
+      "third~factor",
+      "hidden~factor",
+      "something~else driv*",
+      "something~else caus*",
+      "lurking~variable"
+    ],
+    "examples": [
+      "maybe something else is driving both of these",
+      "is there a hidden factor behind the link between sales and ad spend",
+      "control for the confounder"
+    ],
+    "non_examples": [
+      "something else came up so i am late"
+    ],
+    "plain": [
+      "maybe both come from the same cause",
+      "is something else behind this link",
+      "sales rise whenever we run ads, but we also run ads in busy seasons, so i can't tell what's causing what",
+      "um could there be another variable making these two things look connected",
+      "the correlation might be fake because some outside thing is pushing both numbers up",
+      "how do i separate the real effect of the coupon from the fact that loyal customers are more likely to use coupons anyway",
+      "i see the two charts moving together, but i worry a third thing that i'm not looking at is quietly driving both of them"
+    ]
+  },
+  {
+    "term": "Simpson's paradox",
+    "means": "a trend that appears in each subgroup but reverses when the groups are combined",
+    "when": [
+      "simpson*",
+      "trend~revers*",
+      "trend~flips",
+      "revers* when~combined",
+      "flips* when~combined",
+      "opposite* in~each~group",
+      "segment* improved overall",
+      "group* improved overall"
+    ],
+    "examples": [
+      "every segment improved but the overall number went down",
+      "the trend flips when i combine the groups",
+      "could this be simpson's paradox"
+    ],
+    "non_examples": [
+      "show the overall number for each segment"
+    ],
+    "plain": [
+      "each team improved but the total got worse",
+      "the numbers say the opposite once combined",
+      "um how can every department's score improve while the company average falls",
+      "the story reverses depending on whether i look at the groups or the whole",
+      "so basically drug a beats drug b in men and in women separately, but when i pool everyone, drug b looks better, and i can't figure out how that's possible",
+      "our win rate is better against both easy and hard opponents this season, yet our overall record is worse than last year, explain that"
+    ]
+  },
+  {
+    "term": "statistical significance / p-value",
+    "means": "how likely a result at least this extreme would be under pure chance",
+    "when": [
+      "p~value*",
+      "statistical* signific*",
+      "statistically~significant",
+      "due~to~chance",
+      "just~chance",
+      "by~chance",
+      "random~chance",
+      "significant~difference"
+    ],
+    "examples": [
+      "is this difference real or just chance",
+      "was the lift statistically significant",
+      "report the p-value for the test"
+    ],
+    "non_examples": [
+      "what is the most significant event in the report"
+    ],
+    "plain": [
+      "is this gap real or a fluke",
+      "could the lift be a coincidence",
+      "can we trust this difference",
+      "um what are the odds i'd see a gap this big if nothing was actually different",
+      "tell me whether the improvement is bigger than what random noise would produce",
+      "so basically the average went from 4.1 to 4.3 after the change, and my boss wants to know if that's a genuine improvement or just wobble in the numbers",
+      "i ran the experiment and the new design is ahead, but i want a number that tells me how surprising this result would be if the design made no difference",
+      "run a check on whether the difference between these two groups is likely to have happened accidentally, and report the probability",
+      "is the drop in complaints after our change a real effect, or is it within the ordinary ups and downs we always see"
+    ]
+  },
+  {
+    "term": "confidence interval",
+    "means": "a range of plausible values for an estimate, showing its uncertainty",
+    "when": [
+      "confidence~interval*",
+      "margin~of~error",
+      "error~bars",
+      "plausible~range",
+      "range~not~a~single~number",
+      "range~instead~of~a~single~number",
+      "how~sure~are~we number*",
+      "how~sure~are~we estimate*",
+      "how~sure~are~we result*"
+    ],
+    "examples": [
+      "give a range instead of a single number for the estimate",
+      "add error bars to the chart",
+      "how sure are we about that number"
+    ],
+    "non_examples": [
+      "how sure are we about dinner on friday"
+    ],
+    "plain": [
+      "give me a low and high guess",
+      "how precise is that number",
+      "show the uncertainty around the average",
+      "um can the chart show how wobbly each estimate is",
+      "report the estimate with a band around it so people see how much to trust it",
+      "so basically the survey says 54 percent approve, but with only 200 respondents i know that's shaky, so express it as a lower and upper bound that we're fairly sure contains the truth",
+      "the executives only see one number for revenue growth and treat it as exact, so add a spread that shows what values are reasonable",
+      "i need the forecast to include the lowest and highest values it might reasonably land on, instead of a single line",
+      "compute the average response time and attach a range that reflects how sure we are, given the number of samples we have"
+    ]
+  },
+  {
+    "term": "statistical power / sample size",
+    "means": "how much data is needed to reliably detect an effect of a given size",
+    "when": [
+      "sample~size*",
+      "power~analysis",
+      "statistical~power",
+      "underpowered",
+      "how~many~users need*",
+      "how~long run* test*",
+      "too~small~to~tell",
+      "enough~data detect*",
+      "enough~users detect*"
+    ],
+    "examples": [
+      "how many users do we need before we can trust this test",
+      "do we have enough data to detect a small lift",
+      "is the sample too small to tell"
+    ],
+    "non_examples": [
+      "how many users do we have right now"
+    ],
+    "plain": [
+      "how many people do i need to test",
+      "is my test too small to show anything",
+      "how long should the experiment run",
+      "we only have about a hundred visitors per day, and i need to know if that's enough to spot a two percent improvement",
+      "um how big a group do i need before the result means something",
+      "work out the amount of traffic required to notice a small change reliably",
+      "so basically we ran it for three days and saw nothing, but i'm not sure we collected enough to be able to see an effect even if one existed, so how much would we need",
+      "before we launch the experiment, calculate how many users per version we have to have so we don't waste weeks and end up inconclusive",
+      "my boss wants results by friday, but with this little traffic i doubt we could see a real difference even if there was one, so check that",
+      "what's the minimum number of people we must show each version to be able to catch a five percent bump with decent confidence"
+    ]
+  },
+  {
+    "term": "A/B test",
+    "means": "a randomized experiment comparing a control version against a variant",
+    "when": [
+      "a~b~test*",
+      "a~b~testing",
+      "split~test*",
+      "control~group*",
+      "half~of~users~see",
+      "half~the~users",
+      "randomly~assign*",
+      "compare~two~versions"
+    ],
+    "examples": [
+      "run an a/b test on the pricing page",
+      "show half the users the old page and half the new one",
+      "compare two versions of the signup page"
+    ],
+    "non_examples": [
+      "make the pricing page look better"
+    ],
+    "plain": [
+      "try two versions on different visitors",
+      "compare the old checkout to the new one live",
+      "um set up a head to head between the current landing page and my redesign",
+      "so basically i don't want to just launch the new pricing for everyone and hope, i want a portion of people to see it while the rest keep the old one so we can tell what the change really did",
+      "how do i run a fair side by side trial of two email subject lines, so that who gets which one is decided by chance",
+      "we're redesigning the home screen, so before rolling it out i'd like to expose a slice of users to it and compare their behavior to those on the current screen",
+      "split incoming traffic between the existing signup page and the new one at random, and measure which does better"
+    ]
+  },
+  {
+    "term": "novelty effect",
+    "means": "a temporary change in behavior caused by newness that fades over time",
+    "when": [
+      "novelty~effect*",
+      "because~it~s~new",
+      "spike* wear* off",
+      "bump* wear* off",
+      "lift* wear* off",
+      "bump* fad*",
+      "spike* fad*"
+    ],
+    "examples": [
+      "the lift might just be because it's new",
+      "the early spike could wear off after a few weeks",
+      "watch for a novelty effect"
+    ],
+    "non_examples": [
+      "buy a novelty mug for my brother"
+    ],
+    "plain": [
+      "will the bump last or fade",
+      "engagement jumped right after we launched the redesign, but i suspect it's just folks poking at something shiny",
+      "um how do i tell if the lift is permanent or just excitement that dies down",
+      "wait a few more weeks before judging the new feature's results",
+      "so basically the first week looked amazing, and i'm worried everyone was just trying it out because it was different, and in a month the numbers will fall back to normal",
+      "returning users are clicking the new button a lot, but is that because it's better or only because it caught their eye for the first time",
+      "i want to check whether the improvement holds up over time rather than being a short burst of interest from people seeing something unfamiliar",
+      "how long should we watch the numbers after a big visual change before believing the results, since people tend to poke at new stuff at first"
+    ]
+  },
+  {
+    "term": "survivorship bias",
+    "means": "drawing conclusions only from the cases that survived, ignoring those that dropped out",
+    "when": [
+      "survivorship*",
+      "ones~that~made~it",
+      "ones~that~survived",
+      "ignor* failures"
+    ],
+    "examples": [
+      "we are only looking at the ones that made it",
+      "ignoring the failures skews the analysis",
+      "check this for survivorship bias"
+    ],
+    "non_examples": [
+      "tell me about people who survived the shipwreck"
+    ],
+    "plain": [
+      "what about the ones who disappeared",
+      "the data leaves out everyone who quit",
+      "i'm looking at what the successful startups did, but i never see the ones that tried the same thing and folded",
+      "the old planes that came back have bullet holes, but what about the ones that never returned",
+      "we analyzed the accounts that are still open today and found they all did x, but maybe the closed ones did x too and we can't see them",
+      "can we be sure our conclusions aren't skewed because only the cases that lasted made it into the dataset"
+    ]
+  },
+  {
+    "term": "selection bias",
+    "means": "a sample that is not representative because of how its members were chosen",
+    "when": [
+      "selection~bias",
+      "not representative*",
+      "unrepresentative",
+      "self~selected",
+      "biased~sample",
+      "only~people~who~respond*"
+    ],
+    "examples": [
+      "the survey only reaches people who respond, so it may not be representative",
+      "these users self-selected into the beta",
+      "watch for selection bias"
+    ],
+    "non_examples": [
+      "pick a representative to lead the meeting"
+    ],
+    "plain": [
+      "only the happy ones answered the poll",
+      "the people in our test aren't like everyone else",
+      "the feedback form only gets filled in by people who are really angry or really happy, so it can't show how everyone feels",
+      "um our sample came from one app store review page, so is that fair to the whole customer base",
+      "the study recruited people at the gym to ask about exercise habits, and i'm worried that skews everything toward the already active",
+      "the users who opted in to the new feature were already our most enthusiastic ones, so comparing them to everybody else isn't a fair comparison"
+    ]
+  },
+  {
+    "term": "data leakage",
+    "means": "information from outside the training data, such as the answer, leaking into the model",
+    "when": [
+      "leakage",
+      "model* seen~the~answer",
+      "model* saw~the~answer",
+      "future~data in~training",
+      "target~leak*"
+    ],
+    "examples": [
+      "the model must have seen the answer during training",
+      "accuracy is suspiciously high, check for leakage",
+      "target leakage from the future columns"
+    ],
+    "non_examples": [
+      "the pipe has a leak under the sink"
+    ],
+    "plain": [
+      "the accuracy is too good to be true",
+      "the model got a peek at the answer",
+      "something from the future slipped into the training set",
+      "um one of the columns is basically a copy of the thing i'm trying to predict",
+      "check whether any input accidentally contains information that wouldn't be known at prediction time",
+      "the model's scores jumped after i added a new field, and i'm worried the field is derived from the outcome rather than being a real signal",
+      "why does my model perform brilliantly in the notebook and terribly on live data, is some hidden information giving it an unfair advantage"
+    ]
+  },
+  {
+    "term": "train/test split",
+    "means": "holding out part of the data, unseen in training, to evaluate the model honestly",
+    "when": [
+      "train~test*",
+      "train~and~test",
+      "test~set*",
+      "holdout*",
+      "hold~back data",
+      "held~out",
+      "never~seen data",
+      "validation~set*"
+    ],
+    "examples": [
+      "hold back 20 percent of the data to check the model",
+      "evaluate on data it has never seen",
+      "split into train and test sets"
+    ],
+    "non_examples": [
+      "split the dataset into two columns"
+    ],
+    "plain": [
+      "keep some rows aside to check the model",
+      "set aside a chunk for the final score",
+      "i want to fit the model on most of my rows and then judge it on a slice it never touched so the score is honest",
+      "um should i reserve a part of the spreadsheet to grade the predictions at the end",
+      "divide the dataset so one portion teaches the model and another portion examines it",
+      "so basically if i score the model on the same rows it learned from, the number will be inflated, so i need to separate a portion beforehand and only look at it once at the very end",
+      "i've got ten thousand labeled photos, and i want to figure out how to separate them so i can fairly report how well the classifier works",
+      "randomly pick twenty percent of the records, don't let the model see them, and use them afterwards to check how well it generalizes"
+    ]
+  },
+  {
+    "term": "overfitting",
+    "means": "a model that memorizes training noise and performs worse on new data",
+    "when": [
+      "overfit*",
+      "memoriz* training~data",
+      "memoriz* the~data",
+      "fits~the~noise",
+      "worse~on~new~data",
+      "training bad* new~data"
+    ],
+    "examples": [
+      "the model memorizes the training data and falls over on new data",
+      "it scores great on training but badly on new data",
+      "check for overfitting"
+    ],
+    "non_examples": [
+      "does this jacket fit me well"
+    ],
+    "plain": [
+      "it's perfect on old data and bad on new",
+      "the model learned the quirks instead of the pattern",
+      "works great in training, flops in real life",
+      "um why does adding more complexity keep making the real-world results worse",
+      "so basically the validation score peaks early and then drops while the training score keeps climbing, so it's clearly latching onto noise, and i want to fix that",
+      "a tiny dataset and a huge network, and i'm getting perfect scores on what it saw but terrible ones on anything fresh, so how do i make it generalize"
+    ]
+  },
+  {
+    "term": "window function",
+    "means": "a SQL calculation across related rows without collapsing them, like a running total or rank",
+    "when": [
+      "window~function*",
+      "running~total*",
+      "partition~by",
+      "rank* within~each",
+      "rank* within~group*",
+      "top~n~per",
+      "previous~row",
+      "moving~average",
+      "row~number"
+    ],
+    "examples": [
+      "show a running total of sales by day",
+      "rank customers within each region",
+      "compare each row to the previous row"
+    ],
+    "non_examples": [
+      "what is the total sales for each region"
+    ],
+    "plain": [
+      "add a cumulative sum column",
+      "show each customer's rank in their country",
+      "i want a column that keeps adding up the sales as the dates go on, without squashing the table into fewer rows",
+      "um how do i get the three highest orders for every region in one query",
+      "give every row the average of the last seven days next to it",
+      "so basically i have daily revenue per store, and i want each row to show the difference from the prior day for that same store, while keeping all the original rows intact",
+      "what's the right way to get the share of each order versus its customer's total while still showing every order separately"
+    ]
+  },
+  {
+    "term": "grain of the table",
+    "means": "what a single row represents, such as one order line or one user per day",
+    "when": [
+      "grain~of~the~table",
+      "table~grain",
+      "one~row~per",
+      "what~each~row~is",
+      "what~each~row~represents",
+      "what~one~row~represents",
+      "granularity"
+    ],
+    "examples": [
+      "make sure we know what one row represents in this table",
+      "one row per customer per day",
+      "the granularity is unclear here"
+    ],
+    "non_examples": [
+      "add a row to the table"
+    ],
+    "plain": [
+      "what does each line in this table stand for",
+      "before we build anything, let's agree on whether a row is a customer, a purchase, or a single product in a purchase",
+      "um is this table one line per person or one line per person per day",
+      "so basically the numbers look doubled and i think it's because some tables have a line for every item while others have a line for every order, so figure out the level each one is at",
+      "document what a single entry in the events table represents, because analysts keep guessing and getting different results",
+      "i can't tell if the sessions table has one entry per visit or one per page view, and it changes how i should count things"
+    ]
+  },
+  {
+    "term": "join fan-out",
+    "means": "a join on a non-unique key multiplies rows and inflates sums or counts",
+    "when": [
+      "join* double~count*",
+      "join* duplicat*",
+      "after~join* doubled",
+      "after~join* more~rows",
+      "double~counting",
+      "double~counts",
+      "join* count* twice",
+      "join* multipl*"
+    ],
+    "examples": [
+      "after joining orders to customers the revenue doubled",
+      "the join is counting some orders twice",
+      "duplicate rows after the join"
+    ],
+    "non_examples": [
+      "join the two tables on customer id"
+    ],
+    "plain": [
+      "the totals went up after i connected the tables",
+      "why does each order show up several times",
+      "um after attaching the tags table, my row count exploded",
+      "counts looked right until i brought in the second table, and now they're much too high",
+      "so basically each customer has multiple addresses, and when i merged that in, the sum of purchases got multiplied by the number of addresses, which is obviously wrong",
+      "i matched the users to their events and some users now appear dozens of times, which is wrecking my averages, so how do i fix it",
+      "the sums are wrong once i combine these two tables because one side has several matching rows for each key"
+    ]
+  },
+  {
+    "term": "dimension vs metric",
+    "means": "dimensions are the attributes you slice by; metrics are the numbers you measure",
+    "when": [
+      "slice* by",
+      "slice~and~dice",
+      "dimension* metric*",
+      "dimensions~and~measures"
+    ],
+    "examples": [
+      "let me slice the numbers by region and plan",
+      "which things do i slice by and which do i measure",
+      "separate the dimension and metric columns"
+    ],
+    "non_examples": [
+      "slice the cake into eight pieces"
+    ],
+    "plain": [
+      "break the sales down by country and product",
+      "let me cut the numbers a bunch of ways",
+      "i want a dashboard where i can pick how to group things, like by region or plan, and see numbers like revenue and orders",
+      "um what's the difference between the categories i split by and the values i total",
+      "i need to explain to a new analyst the difference between the things you can filter and group by and the numbers you measure"
+    ]
+  },
+  {
+    "term": "seasonality",
+    "means": "a regular pattern repeating over a fixed period such as week or year",
+    "when": [
+      "seasonality",
+      "seasonal~pattern*",
+      "seasonal~effect*",
+      "same~week~last~year",
+      "year~over~year",
+      "holiday~spike*",
+      "weekly~pattern*",
+      "weekend~dip*"
+    ],
+    "examples": [
+      "sales spike every december, is that just seasonality",
+      "compare to the same week last year",
+      "there is a weekend dip in usage"
+    ],
+    "non_examples": [
+      "what season does the show come out"
+    ],
+    "plain": [
+      "compare this month with the same month last year",
+      "traffic dips every weekend, is that normal",
+      "sales look down since january, but maybe that's just what always happens after the holidays and not a real drop",
+      "um is the spike in orders a yearly thing or something new",
+      "our ice cream shop always has a busy july, so how do i tell whether this july was better than a normal july, not better than a normal march",
+      "forecast next quarter while accounting for the fact that every tuesday is slow and every payday is busy"
+    ]
+  },
+  {
+    "term": "outlier",
+    "means": "a data point far from the rest that can distort averages and models",
+    "when": [
+      "outlier*",
+      "extreme~values",
+      "skew* average",
+      "skew* mean",
+      "anomalous",
+      "anomalies"
+    ],
+    "examples": [
+      "a few huge orders are skewing the average",
+      "flag the extreme values in this column",
+      "remove the outliers before fitting"
+    ],
+    "non_examples": [
+      "calculate the average order value"
+    ],
+    "plain": [
+      "one giant order is wrecking the average",
+      "find the rows that don't look like the rest",
+      "the typical customer spends about thirty dollars, but one person spent nine thousand and that makes the overall figure meaningless",
+      "um should i keep the data points that are way far from everything else",
+      "flag the entries that sit unusually far from the pack in this column",
+      "so basically the chart's scale is ruined by a single point way off to the side, and i don't know whether it's a typo or a real record that i should keep or drop",
+      "my model keeps getting pulled by a handful of crazy values, so detect them and decide how to handle them before i train anything",
+      "the average load time looks terrible, but i bet it's two or three super slow requests dragging it up, so show me the typical value instead"
+    ]
+  },
+  {
+    "term": "imputation",
+    "means": "filling in missing values with estimates such as the median or a model prediction",
+    "when": [
+      "imput*",
+      "fill* missing",
+      "missing~values",
+      "missing~data"
+    ],
+    "examples": [
+      "fill in the missing ages with something sensible",
+      "what to do about missing values in this column",
+      "impute the blanks"
+    ],
+    "non_examples": [
+      "fill in my address on the form"
+    ],
+    "plain": [
+      "some rows have empty age cells",
+      "what should i put where values are blank",
+      "plug the holes in the dataset sensibly",
+      "about fifteen percent of the income column is empty, and i don't want to throw those people away, so guess reasonable numbers for them",
+      "um how do i handle blanks in the survey without losing half my rows",
+      "use the typical value from similar rows to patch the gaps",
+      "so basically the sensors dropped out a few times and left empty readings, and i want to estimate what they probably would have said based on the nearby readings instead of deleting them",
+      "the customer table has lots of rows without a zip code, so work out a decent way to complete them using other columns we have",
+      "what's the least harmful way to deal with the blank entries in the income field before running the regression"
+    ]
+  },
+  {
+    "term": "deduplication",
+    "means": "identifying and removing repeated records for the same entity",
+    "when": [
+      "dedup*",
+      "duplicate~record*",
+      "duplicate~row*",
+      "duplicate~entries",
+      "duplicates~in~the~data",
+      "same~customer* twice",
+      "remove~duplicate*"
+    ],
+    "examples": [
+      "the same customer shows up twice, clean that up",
+      "remove duplicate rows",
+      "dedupe the customer list"
+    ],
+    "non_examples": [
+      "duplicate this slide for the next section"
+    ],
+    "plain": [
+      "john smith appears three times in the list",
+      "merge the repeated contacts",
+      "clean out the doubles in my customer file",
+      "the crm has the same person under slightly different spellings and emails, and i want those collapsed into one record each",
+      "um how do i find rows that are really the same entity even if the names aren't exactly equal",
+      "so basically we merged two systems and now plenty of companies are listed twice, one with inc and one without, and i need a way to spot and combine them without losing information",
+      "every order seems to have been uploaded two times from a retry, so tell me how to keep one copy of each and drop the rest",
+      "our mailing list has people showing up multiple times with typos in the name, so match them up and keep a single clean entry per person",
+      "write a script that decides which rows describe the same real world thing and then keeps only one of them"
+    ]
+  },
+  {
+    "term": "north star metric",
+    "means": "the single metric that best captures the value delivered, guiding the whole team",
+    "when": [
+      "north~star*",
+      "one~number~that~matters",
+      "one~metric~that~matters",
+      "single~metric~that~matters",
+      "most~important~metric",
+      "the~one~metric",
+      "only~one~metric",
+      "only~one~number"
+    ],
+    "examples": [
+      "pick the single metric that matters most for this team",
+      "what is our north star",
+      "if we could track only one number which would it be"
+    ],
+    "non_examples": [
+      "which star is the north star in the sky tonight"
+    ],
+    "unless": [
+      "sky",
+      "constellation*"
+    ],
+    "plain": [
+      "pick the one number we should all chase",
+      "what's the best sign that customers get value",
+      "boil our success down to a single figure",
+      "um what number should the whole company rally around",
+      "find the one measure that best says people are getting what they came for",
+      "so basically the sales team wants more signups, the product team wants more clicks, and nobody is aligned, so i need a single guiding figure that ties together everything we're doing",
+      "for a meditation app, would minutes meditated per week be the right headline number to guide the whole team, or is there something better",
+      "i need to decide which single statistic captures the value we deliver to users so every team can plan their work around it"
+    ]
+  },
+  {
+    "term": "leading vs lagging indicator",
+    "means": "leading indicators move before the outcome; lagging ones confirm it afterward",
+    "when": [
+      "leading~indicator*",
+      "lagging~indicator*",
+      "leading~metric*",
+      "lagging~metric*",
+      "early~warning~sign*",
+      "early~signal*",
+      "moves~before~revenue",
+      "metric~that~moves~first"
+    ],
+    "examples": [
+      "which metric moves before revenue does, so we get an early signal",
+      "find an early warning sign that churn is coming",
+      "is this a leading indicator"
+    ],
+    "non_examples": [
+      "who is the leading actor in the film"
+    ],
+    "plain": [
+      "what warns us before revenue drops",
+      "which number moves first",
+      "find a signal that predicts cancellations early",
+      "um what could we watch today that tells us how next quarter will go",
+      "so basically by the time the monthly sales number drops it's too late, so what earlier things like demo requests or trial usage could foreshadow it",
+      "we want to catch problems before they show up in the financials, so what behavior in the product comes ahead of the outcomes we care about",
+      "which activity early in a customer's life tends to forecast whether they'll still be paying a year later"
+    ]
+  },
+  {
+    "term": "attribution",
+    "means": "assigning credit for a conversion to the channels or touchpoints that influenced it",
+    "when": [
+      "marketing~attribution",
+      "attribution~model*",
+      "attribution~window*",
+      "which~channel* credit",
+      "credit~for~the~sale*",
+      "credit~for~the~signup*",
+      "last~click",
+      "first~touch",
+      "multi~touch",
+      "which~campaign* drove",
+      "which~ad* drove",
+      "which~channel* drove"
+    ],
+    "examples": [
+      "which channel gets credit for each signup",
+      "figure out which ad drove the sale",
+      "compare last click and first touch"
+    ],
+    "non_examples": [
+      "add an attribution line under the photo"
+    ],
+    "plain": [
+      "which ad deserves the credit for this sale",
+      "who should get the win, email or social",
+      "what brought this customer in",
+      "um how do i know which of our marketing efforts is actually producing customers",
+      "figure out which source sent each new signup, the first one or the last one they touched",
+      "so basically we spend money on five different channels and people typically touch two or three before buying, so i need to assign each sale to the right ones so we know where to invest",
+      "the customer clicked a newsletter link on monday and a paid search ad on friday before buying, and i can't decide which one earned the sale",
+      "set up the reporting so that we can see how much of the revenue each campaign is responsible for when people interact with several before buying",
+      "work out which of our promotions actually caused the purchases instead of just being the last thing someone saw"
+    ]
+  }
 ]

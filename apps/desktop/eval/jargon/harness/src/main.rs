@@ -100,17 +100,20 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         protocol: Default::default(),
     }
     .validate()?;
-    // MEANING_MODEL=dir (holding tokenizer.json and model.safetensors) turns on meaning-based cue
-    // matching for this run, exactly as the app does once a model is downloaded and selected.
+    // MEANING_MODEL=dir (holding tokenizer.json and model.safetensors) with MEANING_HEAD=file (its
+    // trained classifier, from crates/jargon-bundled-rewrite/src/meaning_heads) turns on
+    // meaning-based cue matching for this run, exactly as the app does once a model is selected.
     let meaning_id = match std::env::var_os("MEANING_MODEL") {
         Some(dir) => {
             let dir = Path::new(&dir);
+            let head = std::env::var_os("MEANING_HEAD").ok_or("MEANING_MODEL needs MEANING_HEAD")?;
             let model = jargon_compose::meaning::StaticModel::from_files(
                 &fs::read(dir.join("tokenizer.json"))?,
                 &fs::read(dir.join("model.safetensors"))?,
             )?;
             let id = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
-            jargon_compose::meaning::install(std::sync::Arc::new(jargon_compose::meaning::MeaningIndex::new(id.clone(), model)));
+            let index = jargon_compose::meaning::MeaningIndex::new(id.clone(), model, &fs::read(head)?)?;
+            jargon_compose::meaning::install(std::sync::Arc::new(index));
             Some(id)
         }
         None => None,

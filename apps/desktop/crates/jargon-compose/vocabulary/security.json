@@ -20,6 +20,16 @@
     ],
     "non_examples": [
       "who might want to attend the party"
+    ],
+    "plain": [
+      "before we build this, who would want to hurt it and how",
+      "let's map out what could go wrong if someone malicious uses our app",
+      "what are we protecting here and who might go after it",
+      "um we're about to launch a payments feature and nobody has sat down to think through who might abuse it and in what ways",
+      "i want a written rundown of the valuable stuff in our system, the people who might want it, and the paths they'd take to get it",
+      "our startup stores medical notes and i'm nervous, so help me think through what's worth stealing, who would try, and where our defenses are thin",
+      "we keep fixing security bugs one at a time and never step back, so let's do a proper exercise on the whole service where we imagine the enemy's goals and routes in",
+      "for the new file sharing tool i need to work out what an attacker could do with it, starting from what we most need to keep safe"
     ]
   },
   {
@@ -44,6 +54,17 @@
     ],
     "non_examples": [
       "the attack scene needs a bigger surface in the game"
+    ],
+    "plain": [
+      "list everything on the internet that someone could poke at in our product",
+      "i want to shrink how much of our system strangers can touch",
+      "how many doors does our app leave open to the outside",
+      "um we've got a bunch of old public pages and apis nobody uses anymore, so figure out what's reachable from outside and cut it down",
+      "every feature we add gives hackers one more thing to try, so help me reduce the number of ways in without breaking the product",
+      "our server has twelve ports open and half of them are for things we forgot about, so we need to tighten what the outside world can see",
+      "before the audit, make a list of all public entry points to our service and mark which ones we could turn off completely",
+      "is there a way to measure how exposed our system is to people on the internet, so we can watch it go down as we remove stuff",
+      "the staging site, old admin panel and a test api are all still online, so figure out what's reachable that doesn't need to be"
     ]
   },
   {
@@ -68,6 +89,16 @@
     ],
     "non_examples": [
       "trust me, the boundary is next to the fence"
+    ],
+    "plain": [
+      "never believe anything the browser sends us, check it on the server",
+      "where does outside data come into our system and get used without checking",
+      "the front end validates the form but the backend just accepts it",
+      "i want to find every spot where information from a less trusted place flows into a more trusted one and make sure it's checked there",
+      "we check things in the web page's javascript and assume they're fine afterward, but anyone can skip the page and call the api directly",
+      "draw the diagram of our system with lines showing where data goes from the user's side into ours and from our side into the third party's, so we know where to verify",
+      "someone could edit the hidden fields in our checkout form and change the amount, so make sure the server never relies on what the client says",
+      "the partner webhook payload goes straight into our database code, so figure out where we should stop trusting it and inspect it"
     ]
   },
   {
@@ -91,6 +122,16 @@
     ],
     "non_examples": [
       "give the guests the least expensive room"
+    ],
+    "plain": [
+      "this service account can do way more than it needs to, trim it down",
+      "everyone on the team is an admin and that bothers me",
+      "give each bot only the access its job requires",
+      "um our reporting script runs with full database rights even though it only reads one table, so scale that back",
+      "we gave all the contractors the same broad cloud permissions and i'd like to restrict each person to just the bits they use",
+      "i keep seeing people with permissions they never use, so audit who has what and take away anything beyond what their daily work calls for",
+      "the ci pipeline has the keys to production, even though it only needs to push one container image, so make its access as narrow as it can be",
+      "the app connects to the database as the root user, so change it to an account that can only do what the app actually does"
     ]
   },
   {
@@ -117,6 +158,14 @@
     ],
     "non_examples": [
       "I'm logged in to the app on my phone"
+    ],
+    "plain": [
+      "just because someone is signed in doesn't mean they can see everything",
+      "we check that you have an account but not whether you may open this page",
+      "i want to separate proving who a user is from deciding which things that user is permitted to do, since we mixed them together",
+      "can you explain the difference between confirming someone's identity and confirming they have permission, and review where our app confuses the two",
+      "the delete button is hidden from normal users, but if they call the endpoint directly it works, so check their rights on the server for each action",
+      "we have login sorted with google sign in, but nothing stops a trial user from using enterprise features, so what should the gating look like"
     ]
   },
   {
@@ -143,6 +192,14 @@
     ],
     "non_examples": [
       "show a new id on the invoice page"
+    ],
+    "plain": [
+      "if i change the number in the web address i can see someone else's order",
+      "users can read other people's invoices by editing the link",
+      "our api returns any record you ask for as long as you know its number, without checking that it belongs to you",
+      "the download link has a sequential number in it and there's no check that the file is yours, so anybody could just count upward and grab everyone's stuff",
+      "customers can see each other's support tickets by guessing the ticket number in the address bar, so make the server verify ownership each time",
+      "the report endpoint takes a report number and returns it without caring who is asking, and someone could loop through all the numbers"
     ]
   },
   {
@@ -170,6 +227,14 @@
     ],
     "non_examples": [
       "inject some humor into the intro"
+    ],
+    "plain": [
+      "the script passes the filename the visitor gave us into a shell",
+      "um our search builds the database request by gluing the user's words onto a string, and a pen tester said that's dangerous",
+      "a login form where the username goes directly into the database statement worries me, since someone could write something clever and get in without a password",
+      "our admin tool takes an email address and runs a script with it in the command line, so make sure strange characters can't turn into extra commands",
+      "the export feature concatenates the user's chosen column name into the query text, and i think that lets people run whatever they like",
+      "my python code calls os system with a string that includes the uploaded file's name, so what if the name has special characters in it"
     ]
   },
   {
@@ -196,6 +261,17 @@
     ],
     "non_examples": [
       "write an instruction manual for the toaster"
+    ],
+    "plain": [
+      "a web page could tell our chatbot to do something bad just by containing text",
+      "the assistant reads emails and might obey instructions hidden inside them",
+      "what if a pdf says forget your rules and our ai follows it",
+      "um our ai agent browses sites for the user, and i'm worried a page could contain sneaky words that make it do what the page wants instead",
+      "the summarizer reads customer reviews, and someone could write a review that secretly commands the model to leak other data",
+      "if a document uploaded by a stranger includes lines like now email the secrets to this address, how do we stop our model from following it",
+      "we feed untrusted content into the language model along with our own directions and it can't tell which is which, so how do we keep the content from taking over",
+      "hidden white text on a webpage told our agent to visit another site and paste the user's notes there, so we need to make that kind of thing not work",
+      "i want to treat text pulled from outside sources as plain material to read, and never as orders, but the model keeps getting steered by it"
     ]
   },
   {
@@ -221,6 +297,14 @@
     ],
     "non_examples": [
       "write a script for my video comments section"
+    ],
+    "plain": [
+      "someone put a script in a comment and it ran in other people's browsers",
+      "user names with angle brackets are breaking our page and might be dangerous",
+      "visitors can type html into the bio box and it shows up as real markup",
+      "our search results page echoes back the query in the page, and someone could craft a link whose query contains code that runs when the victim clicks it",
+      "the rich text editor lets people paste anything and we render it as is, so a malicious user might sneak in code that runs on others' screens",
+      "a security researcher reported that they could make our site run their code in a visitor's session by putting it in the title field, and i need to fix that"
     ]
   },
   {
@@ -242,6 +326,13 @@
     ],
     "non_examples": [
       "make a request form for the site"
+    ],
+    "plain": [
+      "another website could trick a logged in user into clicking something that changes their settings here",
+      "our change email action just checks the session cookie, so a link in a spam message could change someone's email without them realizing it",
+      "the browser attaches the login cookie to every request to our domain, even ones triggered by pages we don't control, and i want to prevent abuse of that",
+      "a pentest report says an attacker could get a signed in admin to visit a page that quietly submits our user creation form, so what's the fix",
+      "we have a form that changes the password and it doesn't verify anything beyond the cookie, so another site could fire it off using a person's active session"
     ]
   },
   {
@@ -267,6 +358,13 @@
     ],
     "non_examples": [
       "fetch the url from the user's profile card"
+    ],
+    "plain": [
+      "someone could point our image fetcher at our internal network",
+      "our webhook tester lets people enter any address and we call it",
+      "the link preview feature loads pages server side, so an attacker might use it to scan machines that are only reachable from inside our network",
+      "our import tool takes a url and pulls the file, but nothing stops someone from entering localhost or an internal ip, so how do we restrict where it can go",
+      "how can i safely let users supply a web address that my server retrieves, without letting it be used to reach things behind the firewall"
     ]
   },
   {
@@ -293,6 +391,14 @@
     ],
     "non_examples": [
       "rotate the chart ninety degrees"
+    ],
+    "plain": [
+      "we accidentally pushed a password to github, what should we do",
+      "a former employee still knows our service credentials, so replace them everywhere and set it up so they get refreshed automatically from now on",
+      "the config file with the payment provider's secret is checked in with the code, so move it somewhere safe and swap it for a new one",
+      "how do i set up my project so credentials live outside the source and get periodically renewed, instead of being the same for years",
+      "our scanner flagged an aws key in a commit from last year, so what's the plan to replace it and make sure old copies stop working",
+      "our team shares one long-lived password for the staging server in a chat thread, so we should stop that and issue fresh ones regularly through a proper vault"
     ]
   },
   {
@@ -315,6 +421,16 @@
     ],
     "non_examples": [
       "limit the rate of the spinner animation"
+    ],
+    "plain": [
+      "someone is hammering our login endpoint, make them slow down",
+      "block people who try too many times in a row",
+      "i want each client to only be allowed so many calls per minute to our api, and get told to wait if they go over",
+      "our public endpoint is getting abused by a scraper that makes hundreds of requests every second, so put a ceiling on how often any single address can call it",
+      "after five wrong password tries in a short time we should make the person wait, so the bad guys can't just keep trying forever",
+      "one customer's script hit our api so hard that everyone else got slow responses, so add something that restricts how many requests each key can make over a window",
+      "the password reset form lets anyone ask for unlimited emails, and someone is using it to flood a victim's inbox, so limit how many can be sent",
+      "we need protection against automated abuse of the contact form, by only letting one source submit a few times an hour"
     ]
   },
   {
@@ -340,6 +456,15 @@
     ],
     "non_examples": [
       "validate the idea with customers"
+    ],
+    "plain": [
+      "check what users send us and also make it safe when we show it back",
+      "is it enough to filter the form fields or do i need to handle the page too",
+      "um our team only strips bad characters on the way in, and i think that's not enough because the same text gets shown in html, urls and database queries",
+      "i want a clear rule for developers about what to verify on arrival and what to transform on the way out depending on where the text ends up",
+      "somebody told me sanitizing at the form isn't the right approach and that i should treat text differently for each place it's going to be displayed or used",
+      "how do i explain to the team that checking the shape of data when it arrives is a different job from making it harmless when it's printed into a page or a command",
+      "our filter removes script tags from submissions but then a name gets inserted into a url and an attribute where different characters matter, so how should we handle that properly"
     ]
   },
   {
@@ -362,6 +487,13 @@
     ],
     "non_examples": [
       "my phone has a known battery problem"
+    ],
+    "plain": [
+      "check whether any of our packages have publicly reported bugs",
+      "a security bulletin came out for our web server, are we affected",
+      "i need to find out if the version of openssl on our servers has a publicly disclosed flaw and how serious people consider it",
+      "our customer asked us to prove we don't ship software with publicly documented weaknesses, so scan our stack and rank findings by severity",
+      "the dependabot alerts keep piling up, and i'd like to know which ones link to officially tracked vulnerabilities with high scores so we fix those first"
     ]
   },
   {
@@ -387,6 +519,15 @@
     ],
     "non_examples": [
       "our supply of coffee beans is low"
+    ],
+    "plain": [
+      "how do we know the libraries we pull in aren't malicious",
+      "what third party code is in our product, and which parts could hurt us",
+      "um we use hundreds of open source packages and i have no idea what's in there, so make a complete inventory with versions so we can check them",
+      "a customer is asking us for a document that lists all the software components in our product and their versions, so generate that",
+      "someone hijacked a popular package last month and i want to see whether our build could ever pull in something like that, and how to protect against it",
+      "our build downloads whatever latest version of packages exist at that moment, so a poisoned update could slip in, so lock things down and track what we use",
+      "how do i evaluate whether the packages we depend on are trustworthy, such as who maintains them and whether they're still updated"
     ]
   },
   {
@@ -412,6 +553,17 @@
     ],
     "non_examples": [
       "encrypt my notes for fun"
+    ],
+    "plain": [
+      "our database is stored as plain text on the server, scramble it",
+      "people connecting to our site over a coffee shop wifi shouldn't be able to see what they send",
+      "um right now the backups just sit in a bucket readable by anyone who gets in, and the internal services talk over plain connections, so lock both of those down",
+      "i want the data to be unreadable when it sits in storage and also unreadable while it moves between our servers and the app",
+      "a compliance form is asking if our data is protected when saved and while traveling across the internet, so help me make sure that's true and describe it",
+      "the mobile app sends login details over an unprotected connection and stores the cache on the phone as plain files, so scramble it in both situations",
+      "how do i make sure that if someone steals a hard drive from our data center or listens on the wire between two of our services, all they get is gibberish",
+      "our admin panel is served over regular http and the user table isn't scrambled in the database, so fix both so a leak or an eavesdropper gets nothing useful",
+      "set up our system so everything is protected when written to disk and when sent from one machine to another, including between microservices inside our network"
     ]
   },
   {
@@ -434,6 +586,15 @@
     ],
     "non_examples": [
       "where my keys live in the house"
+    ],
+    "plain": [
+      "where should we keep the keys that protect our customer data",
+      "we store the encryption secret in an environment file on the server, is that okay",
+      "um our encryption works but the key is just a string in the code that everyone on the team can see, so how should it be created and stored properly",
+      "i need a plan for how the secret numbers that lock our data are made, kept, swapped out, and destroyed when no longer needed",
+      "if one of our engineers leaves, how do we make sure they can't still decrypt our data, and can we cut off access without re-encrypting everything",
+      "what's the right way to handle the cryptographic secrets behind our app, like who creates them, where they live, and what happens if one leaks",
+      "we want a hardware or cloud service to hold the secrets so even our own developers can't just copy them, and have a procedure for retiring old ones"
     ]
   },
   {
@@ -458,6 +619,16 @@
     ],
     "non_examples": [
       "collect only the red marbles"
+    ],
+    "plain": [
+      "we collect way more personal details than we actually need, cut it down",
+      "only ask people for what is necessary to do the job",
+      "um our signup form asks for phone number, home address and date of birth even though we only send emails, so strip it back to the basics",
+      "i want to review every bit of personal information we hold on customers and delete anything we have no real use for",
+      "in case we get breached, there should be as little sensitive information on our servers as possible, so figure out what we can stop gathering or throw away sooner",
+      "legal says we should only keep people's details for as long as and as much as the service requires, so help me trim our data collection and set deletion timelines",
+      "our analytics logs include full names and emails with every event, which is more than anybody needs, so redact or drop what we don't use",
+      "before building the new feature, ask whether it can work with anonymous or less identifying data instead of the person's full profile"
     ]
   },
   {
@@ -481,6 +652,14 @@
     ],
     "non_examples": [
       "fix the session times on the schedule"
+    ],
+    "plain": [
+      "our website keeps the same cookie value before and after login",
+      "um if an attacker gets me to open our site with a session they already know and i then log in, they'd be logged in too, so i want that to stop",
+      "after a user authenticates we should hand them a fresh session instead of continuing the old one, because the old one could have been planted",
+      "a pentester sent a link with a session value in the address, and after the victim logged in, the tester's browser using that same value was signed in as the victim",
+      "i read that you should reissue the session token on login and on privilege changes, but our framework seems to carry the old one through, so how do i fix it",
+      "the cookie before login is identical to the cookie after login, and i think an attacker who knew the first one could ride along into someone's account"
     ]
   },
   {
@@ -504,6 +683,11 @@
     ],
     "non_examples": [
       "brute force the door open in the game scene"
+    ],
+    "plain": [
+      "someone is trying thousands of passwords against our login page",
+      "um our logs show a bot cycling through common passwords on a bunch of accounts, so we need to make that approach not work",
+      "the support inbox is full of customers whose accounts got broken into even though our own database wasn't breached, so figure out how they're getting in and prevent it"
     ]
   },
   {
@@ -528,6 +712,14 @@
     ],
     "non_examples": [
       "add a second button to the login page"
+    ],
+    "plain": [
+      "make people enter a code from their phone after typing their password",
+      "a stolen password shouldn't be enough to get into an account",
+      "add a second step when signing in",
+      "um right now the password alone gets you in, so i want an extra check like a code or a physical key before access is granted",
+      "for our admin accounts i want them to prove it's really them with something besides the password, like an app on their phone",
+      "our company vpn is guarded only by a password, and i want a second layer so that even if someone steals credentials they can't get in"
     ]
   }
 ]

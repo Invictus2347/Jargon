@@ -302,7 +302,7 @@ const meaning: MeaningSnapshot = {
     {
       id: "potion-base-8m-v1",
       name: "Small",
-      summary: "Quick to download. Catches most rephrasings",
+      summary: "Quick to download. Recognizes some rephrased terms",
       license: "MIT",
       download_bytes: 30_920_426,
       memory_bytes: 8_000_000,
@@ -312,7 +312,7 @@ const meaning: MeaningSnapshot = {
     {
       id: "potion-base-32m-v1",
       name: "Large",
-      summary: "Larger vocabulary. Closer matches on rarer terms",
+      summary: "Recognizes more rephrased terms than Small",
       license: "MIT",
       download_bytes: 130_703_606,
       memory_bytes: 32_000_000,

@@ -276,7 +276,8 @@ the idea when the request describes it in other words. It is off by default.
 
 - Two models, both from Minish Lab and MIT-licensed: **Small** (`potion-base-8M`, about 31 MB
   download, about 8 MB in memory) and **Large** (`potion-base-32M`, about 131 MB download, about
-  32 MB in memory). Both are lookup tables that run on any Mac without a GPU.
+  32 MB in memory). Both are lookup tables that run on any Mac without a GPU; classifying a
+  request takes well under a millisecond.
 - A model downloads only when the user clicks Download; the files are pinned by revision, size
   and SHA-256 and stored with their license text. Download then turns that model on.
 - The user can switch between downloaded models, turn term matching off, or delete a download.
@@ -285,6 +286,14 @@ the idea when the request describes it in other words. It is off by default.
 - The row shows Downloading (with progress), Loading, In use, or the reason it failed (damaged
   files, a model that would not load, no download). A failure is never hidden: term matching is
   then off and the row says why.
+- How it decides: the request's content words become one vector, and a classifier trained for
+  that model on each term's examples, definition and plain paraphrases (against requests that
+  should get no term) adds the single most likely term when its probability is at least 0.5
+  (Small) or 0.4 (Large). Trigger matches come first; an `unless` trigger still vetoes. On
+  held-back synthetic paraphrases that avoid every trigger word, Small adds the right term to
+  about 9% and a wrong one to about 3%; Large adds the right term to about 13% and a wrong one to
+  about 5%. Both added a term to about 1% of requests that needed none. It is a modest aid, not
+  a replacement for the trigger words.
 - Once loaded it applies to every route (on-device, local server, API keys, OpenRouter, signed-in
   and command-line tools), because it only chooses which terms the compiled request names. The
   request text never leaves the Mac for this.

@@ -164,40 +164,30 @@ pub(crate) fn select_from<'a>(cues: &'a [(Pack, Cue)], request: &str) -> Vec<&'a
 }
 
 /// Trigger matches first; then, when a meaning index built over the same
-/// `cues` is given, up to `meaning::MAX_ADDED` more cues whose similarity
-/// clears `meaning::THRESHOLD`, best first. An `unless` trigger still vetoes.
+/// `cues` is given, the cue its classifier finds most likely, if that clears
+/// the classifier's threshold and is not already named. An `unless` trigger
+/// still vetoes it.
 pub(crate) fn select_with<'a>(
     cues: &'a [(Pack, Cue)],
     request: &str,
     meaning: Option<&crate::meaning::MeaningIndex>,
 ) -> Vec<&'a Cue> {
     let mut out = select_exact(cues, request);
-    let Some(index) = meaning else {
+    let Some(cue) = meaning
+        .and_then(|index| index.best(request))
+        .and_then(|i| cues.get(i))
+        .map(|(_, cue)| cue)
+    else {
         return out;
     };
-    let words = words(request);
-    let scores = index.scores(request);
-    let mut ranked: Vec<(usize, f32)> = scores
-        .iter()
-        .copied()
-        .enumerate()
-        .filter(|&(_, s)| s >= crate::meaning::THRESHOLD)
-        .collect();
-    // Highest similarity first; ties keep file order, so the result is stable.
-    ranked.sort_by(|a, b| b.1.total_cmp(&a.1).then(a.0.cmp(&b.0)));
-    let mut added = 0;
-    for (i, _) in ranked {
-        if out.len() == MAX_CUES || added == crate::meaning::MAX_ADDED {
-            break;
-        }
-        let cue = &cues[i].1;
-        if out.iter().any(|c| c.term.eq_ignore_ascii_case(&cue.term))
-            || cue.unless.iter().any(|t| trigger_matches(t, &words))
-        {
-            continue;
-        }
+    if out.len() < MAX_CUES
+        && !out.iter().any(|c| c.term.eq_ignore_ascii_case(&cue.term))
+        && !cue
+            .unless
+            .iter()
+            .any(|t| trigger_matches(t, &words(request)))
+    {
         out.push(cue);
-        added += 1;
     }
     out
 }

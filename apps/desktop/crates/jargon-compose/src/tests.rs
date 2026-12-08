@@ -4,6 +4,7 @@ mod cue_cases;
 mod destination_cases;
 mod golden_cases;
 mod lexicon_cases;
+mod meaning_cases;
 mod schema_cases;
 struct TestBudget;
 impl WireBudget for TestBudget {
