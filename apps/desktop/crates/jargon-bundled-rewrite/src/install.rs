@@ -4,7 +4,7 @@ use crate::{
 };
 use ring::digest::{Context, SHA256};
 use serde::{Deserialize, Serialize};
-fn finish_hash(h: Context) -> String {
+pub(crate) fn finish_hash(h: Context) -> String {
     h.finish()
         .as_ref()
         .iter()

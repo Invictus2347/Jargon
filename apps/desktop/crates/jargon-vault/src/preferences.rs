@@ -155,6 +155,9 @@ pub struct Preferences {
     /// User-authored Prompt-mode roles, selected with `perspective: custom`.
     pub custom_roles: Vec<jargon_compose::CustomRole>,
     pub custom_role_id: Option<String>,
+    /// The downloaded term-matching ("meaning") model the user turned on, by
+    /// catalog id. `None`, the default, leaves cue selection to exact triggers.
+    pub meaning_model_id: Option<String>,
 }
 impl Default for Preferences {
     fn default() -> Self {
@@ -190,6 +193,7 @@ impl Default for Preferences {
             shortcut_defaults_version: SHORTCUT_DEFAULTS_VERSION,
             custom_roles: Vec::new(),
             custom_role_id: None,
+            meaning_model_id: None,
         }
     }
 }
@@ -245,6 +249,15 @@ impl Preferences {
             .as_ref()
             .is_some_and(|key| key.is_empty() || key.len() > 4096 || key.contains('\0'))
         {
+            return Err(VaultError::InvalidInput);
+        }
+        if self.meaning_model_id.as_ref().is_some_and(|id| {
+            id.is_empty()
+                || id.len() > 64
+                || !id
+                    .bytes()
+                    .all(|b| b.is_ascii_lowercase() || b.is_ascii_digit() || b == b'-')
+        }) {
             return Err(VaultError::InvalidInput);
         }
         if ![1, 7, 30].contains(&self.history_days) || self.style_rules.len() > 100 {

@@ -65,7 +65,8 @@
       "mistral-7b-instruct-v0_3-q4km-v1",
       "qwen25-7b-instruct-q4km-v1"
     ],
-    "license_review": "Artifact URLs, hashes and upstream license metadata are pinned in crates/jargon-speech/src/catalog.rs and crates/jargon-bundled-rewrite/src/catalog.rs. Weights are downloaded or imported by the user and are never included in the app or the repository."
+    "meaning_downloaded_by_app": ["potion-base-8m-v1", "potion-base-32m-v1"],
+    "license_review": "Artifact URLs, hashes and upstream license metadata are pinned in crates/jargon-speech/src/catalog.rs, crates/jargon-bundled-rewrite/src/catalog.rs and crates/jargon-bundled-rewrite/src/meaning_models.rs. Weights are downloaded or imported by the user and are never included in the app or the repository."
   },
   "brand": {
     "source": "../../brand/forest",

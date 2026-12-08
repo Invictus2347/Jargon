@@ -629,6 +629,36 @@ fn context_shortcut_setup_defaults_to_no_capture_and_rejects_invalid_keys() {
 }
 
 #[test]
+fn term_matching_is_off_by_default_and_only_takes_catalog_shaped_ids() {
+    let legacy: Preferences = serde_json::from_str(r#"{"history_days":7}"#).unwrap();
+    assert_eq!(legacy.meaning_model_id, None);
+    assert_eq!(Preferences::default().meaning_model_id, None);
+    let mut prefs = Preferences {
+        meaning_model_id: Some("potion-base-8m-v1".into()),
+        ..Preferences::default()
+    };
+    assert!(prefs.validate().is_ok());
+    for invalid in ["", "Potion", "../x", "a\0b", &"a".repeat(65)] {
+        prefs.meaning_model_id = Some(invalid.into());
+        assert_eq!(prefs.validate(), Err(VaultError::InvalidInput));
+    }
+    let (_dir, path, id, keys) = fixture();
+    let mut vault = Vault::create_new(&path, &id, &keys).unwrap();
+    prefs.meaning_model_id = Some("potion-base-32m-v1".into());
+    vault.save_preferences(&prefs).unwrap();
+    drop(vault);
+    assert_eq!(
+        Vault::open(&path, &id, &keys)
+            .unwrap()
+            .preferences()
+            .unwrap()
+            .meaning_model_id
+            .as_deref(),
+        Some("potion-base-32m-v1")
+    );
+}
+
+#[test]
 fn a_modifier_only_dictation_chord_is_a_storable_preference() {
     let prefs = Preferences {
         dictation_shortcut: "Alt+Super".into(),

@@ -2255,11 +2255,13 @@ dependencies = [
  "libc",
  "reqwest 0.12.28",
  "ring",
+ "schemars 0.8.22",
  "serde",
  "serde_json",
  "tar",
  "tempfile",
  "tokio",
+ "ts-rs",
  "uuid",
 ]
 

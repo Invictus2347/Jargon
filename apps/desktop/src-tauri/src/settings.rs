@@ -434,6 +434,9 @@ pub async fn settings_ipc(
         // Recovery can reopen the preserved original even when the requested
         // restore fails. Publish its new revision so the next save is not stale.
         if let Ok(snapshot) = settings.snapshot() {
+            handle
+                .state::<crate::runtime::Runtime>()
+                .sync_meaning(snapshot.preferences.meaning_model_id.as_deref());
             let _ = handle.emit("settings-changed-v1", snapshot);
         }
         result

@@ -1,3 +1,6 @@
+use jargon_bundled_rewrite::{
+    MeaningCommand, MeaningError, MeaningModelState, MeaningModelStatus, MeaningSnapshot,
+};
 use jargon_capabilities::{
     ArgumentField, CapabilityAvailability, CapabilityDescriptorV1, CapabilityFact, CapabilityKind,
     CapabilityManifestV1, CapabilityProvenance, CapabilityRow, CapabilityScope, CatalogPreview,
@@ -362,6 +365,11 @@ fn generate_second(out: &mut Output) -> Result<(), Box<dyn std::error::Error>> {
         AdapterId,
         Strategy,
         Reason,
+        MeaningError,
+        MeaningModelState,
+        MeaningModelStatus,
+        MeaningSnapshot,
+        MeaningCommand,
     );
     Ok(())
 }
