@@ -74,7 +74,11 @@ impl fmt::Debug for StaticModel {
     }
 }
 
-fn expect_type(value: &Option<serde_json::Value>, want: &str, what: &str) -> Result<(), ModelError> {
+fn expect_type(
+    value: &Option<serde_json::Value>,
+    want: &str,
+    what: &str,
+) -> Result<(), ModelError> {
     let kind = value
         .as_ref()
         .and_then(|v| v.get("type"))
@@ -82,7 +86,9 @@ fn expect_type(value: &Option<serde_json::Value>, want: &str, what: &str) -> Res
     if kind == Some(want) {
         Ok(())
     } else {
-        Err(ModelError::Tokenizer(format!("{what} is {kind:?}, expected {want}")))
+        Err(ModelError::Tokenizer(format!(
+            "{what} is {kind:?}, expected {want}"
+        )))
     }
 }
 
@@ -99,20 +105,25 @@ impl StaticModel {
             .and_then(|n| n.get("lowercase"))
             .and_then(|v| v.as_bool());
         if lowercase != Some(true) {
-            return Err(ModelError::Tokenizer("only lowercasing tokenizers are supported".into()));
+            return Err(ModelError::Tokenizer(
+                "only lowercasing tokenizers are supported".into(),
+            ));
         }
         let wp = tok.model;
         if wp.kind != "WordPiece" {
-            return Err(ModelError::Tokenizer(format!("model is {}, expected WordPiece", wp.kind)));
+            return Err(ModelError::Tokenizer(format!(
+                "model is {}, expected WordPiece",
+                wp.kind
+            )));
         }
-        let unk = *wp
-            .vocab
-            .get(&wp.unk_token)
-            .ok_or_else(|| ModelError::Tokenizer("unknown-token is missing from the vocabulary".into()))?;
+        let unk = *wp.vocab.get(&wp.unk_token).ok_or_else(|| {
+            ModelError::Tokenizer("unknown-token is missing from the vocabulary".into())
+        })?;
 
         let header_len = safetensors
             .get(..8)
-            .map(|b| u64::from_le_bytes(b.try_into().expect("eight bytes")) as usize)
+            .and_then(|b| <[u8; 8]>::try_from(b).ok())
+            .and_then(|b| usize::try_from(u64::from_le_bytes(b)).ok())
             .ok_or_else(|| ModelError::Weights("file is too short".into()))?;
         let header = safetensors
             .get(8..8usize.saturating_add(header_len))
@@ -123,7 +134,9 @@ impl StaticModel {
             .get("embeddings")
             .cloned()
             .ok_or_else(|| ModelError::Weights("no `embeddings` tensor".into()))
-            .and_then(|v| serde_json::from_value(v).map_err(|e| ModelError::Weights(e.to_string())))?;
+            .and_then(|v| {
+                serde_json::from_value(v).map_err(|e| ModelError::Weights(e.to_string()))
+            })?;
         if info.dtype != "F32" || info.shape.len() != 2 {
             return Err(ModelError::Weights(format!(
                 "`embeddings` is {} {:?}, expected a 2-D F32 matrix",
@@ -131,7 +144,10 @@ impl StaticModel {
             )));
         }
         let (n_rows, dims) = (info.shape[0], info.shape[1]);
-        if n_rows != wp.vocab.len() || dims == 0 || wp.vocab.values().any(|&id| id as usize >= n_rows) {
+        if n_rows != wp.vocab.len()
+            || dims == 0
+            || wp.vocab.values().any(|&id| id as usize >= n_rows)
+        {
             return Err(ModelError::Weights(format!(
                 "{n_rows} rows do not match a vocabulary of {}",
                 wp.vocab.len()
@@ -148,12 +164,19 @@ impl StaticModel {
         for r in 0..n_rows {
             for (d, value) in row.iter_mut().enumerate() {
                 let at = (r * dims + d) * 4;
-                *value = f32::from_le_bytes(data[at..at + 4].try_into().expect("four bytes"));
+                *value = f32::from_le_bytes([data[at], data[at + 1], data[at + 2], data[at + 3]]);
             }
             let max = row.iter().fold(0f32, |m, v| m.max(v.abs()));
-            let scale = if max > 0.0 && max.is_finite() { max / 127.0 } else { 1.0 };
+            let scale = if max > 0.0 && max.is_finite() {
+                max / 127.0
+            } else {
+                1.0
+            };
             scales.push(scale);
-            rows.extend(row.iter().map(|v| (v / scale).round().clamp(-127.0, 127.0) as i8));
+            rows.extend(
+                row.iter()
+                    .map(|v| (v / scale).round().clamp(-127.0, 127.0) as i8),
+            );
         }
         Ok(Self {
             vocab: wp.vocab,
@@ -222,7 +245,10 @@ impl StaticModel {
         for &id in ids {
             let r = id as usize;
             let scale = self.scales[r];
-            for (s, q) in sum.iter_mut().zip(&self.rows[r * self.dims..(r + 1) * self.dims]) {
+            for (s, q) in sum
+                .iter_mut()
+                .zip(&self.rows[r * self.dims..(r + 1) * self.dims])
+            {
                 *s += f32::from(*q) * scale;
             }
         }

@@ -244,9 +244,7 @@ pub(crate) fn select_cues_in<'a>(
     }
     // The installed index is built over the bundled cues, so it only applies to them.
     let meaning = crate::meaning::installed();
-    let meaning = meaning
-        .as_deref()
-        .filter(|_| std::ptr::eq(cues, all()));
+    let meaning = meaning.as_deref().filter(|_| std::ptr::eq(cues, all()));
     select_with(cues, request, meaning)
 }
 

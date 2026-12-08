@@ -8,7 +8,10 @@ use jargon_compose::meaning::{MeaningIndex, StaticModel};
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut args = std::env::args().skip(1);
-    let dir = std::path::PathBuf::from(args.next().ok_or("usage: meaning_probe MODEL_DIR [--vectors]")?);
+    let dir = std::path::PathBuf::from(
+        args.next()
+            .ok_or("usage: meaning_probe MODEL_DIR [--vectors]")?,
+    );
     let vectors = args.next().as_deref() == Some("--vectors");
     let started = std::time::Instant::now();
     let model = StaticModel::from_files(
@@ -33,7 +36,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let t = std::time::Instant::now();
         let top = index.closest(&line, 3);
         let took = t.elapsed();
-        let shown: Vec<String> = top.iter().map(|(term, s)| format!("{term} {s:.3}")).collect();
+        let shown: Vec<String> = top
+            .iter()
+            .map(|(term, s)| format!("{term} {s:.3}"))
+            .collect();
         println!("{took:?}\t{line}\t{}", shown.join(" | "));
     }
     Ok(())

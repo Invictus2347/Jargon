@@ -100,6 +100,21 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         protocol: Default::default(),
     }
     .validate()?;
+    // MEANING_MODEL=dir (holding tokenizer.json and model.safetensors) turns on meaning-based cue
+    // matching for this run, exactly as the app does once a model is downloaded and selected.
+    let meaning_id = match std::env::var_os("MEANING_MODEL") {
+        Some(dir) => {
+            let dir = Path::new(&dir);
+            let model = jargon_compose::meaning::StaticModel::from_files(
+                &fs::read(dir.join("tokenizer.json"))?,
+                &fs::read(dir.join("model.safetensors"))?,
+            )?;
+            let id = dir.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
+            jargon_compose::meaning::install(std::sync::Arc::new(jargon_compose::meaning::MeaningIndex::new(id.clone(), model)));
+            Some(id)
+        }
+        None => None,
+    };
     let service = LocalEndpointService::new()?;
     let cancel = CancellationToken::new();
     let signal = cancel.clone();
@@ -136,6 +151,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             "policy_version": policy.built_in_policy_version,
             "perspective_policy_version": policy.perspective_policy_version,
             "probe": probe,
+            "meaning_model": meaning_id,
+            "cues": select_cues(&case.input, perspective).iter().map(|c| c.term.clone()).collect::<Vec<_>>(),
         });
         let mut raw = serde_json::json!({});
         match service.prepare(req, &identity, &policy, cancel.clone()).await {
